@@ -61,6 +61,9 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 
 If you speak [Spanish](translations/Lang.es.resx), [Hebrew](translations/Lang.he.resx), or [Turkish](translations/Lang.tr.resx), you can help review AI-generated translations. Pull requests for even one string are welcome.
 
-1. Find an entry with an `AI-generated` comment in your language file. Compare it with the entry of the same name in [English](translations/Lang.resx).
+> [!NOTE]
+> Some buttons, status displays, and table columns have a fixed width. Keep translations concise and check that the full text fits without clipping, overlapping nearby text, or wrapping onto extra lines. Look for `Fixed width.` in the resource comments for guidance on specific labels.
+
+1. Find an entry marked `[AI-generated]` in your language file. Compare it with the entry of the same name in [English](translations/Lang.resx).
 2. Check that the translation is accurate and sounds natural in context. If needed, edit the `<value>` text. Keep the resource name and any placeholders such as `{0}` intact.
-3. Once you've verified an entry, remove its `<comment>` line marked `AI-generated`, even if the wording was already correct. Leave all other comments in place.
+3. Once you've verified an entry, remove `[AI-generated]` even if the wording was already correct. Keep any layout guidance in the same `<comment>`. If the marker was the entire comment, delete the `<comment>` line.

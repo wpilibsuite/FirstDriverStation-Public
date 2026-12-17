@@ -14,2142 +14,2142 @@
   </resheader>
   <data name="ClickToExit" xml:space="preserve">
     <value>Çıkmak için tıklayın</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AppInitializationError_Message" xml:space="preserve">
     <value>Uygulama başlatılamadı. Bu genellikle Driver Station zaten çalışıyorsa olur. Hata iletisi aşağıda gösteriliyor.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="About_BuiltWith" xml:space="preserve">
     <value>Bu ürün WPI ve FIRST desteğiyle geliştirilmiştir.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="About_ThirdPartyLicenses" xml:space="preserve">
     <value>Ek lisanslar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="About_AppLicense" xml:space="preserve">
     <value>Uygulama lisansı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="MissingInstructionsError_Message" xml:space="preserve">
     <value>İşlemciniz bu uygulamayı çalıştırmak için çok eski. Gerekli komutlardan bazılarını desteklemiyor.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardPermissionError_Message" xml:space="preserve">
     <value>FIRST Driver Station için giriş izleme izni verilmedi. Uygulamanın sistem genelinde tuş vuruşlarını algılayabilmesi için bu izin gereklidir. İzni nasıl vereceğinizi öğrenmek için belgelere bakın veya bir sonraki izin isteğini onaylayın.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardMissingError_Message1" xml:space="preserve">
     <value>Klavye algılanmadı. Bir klavye bağlayıp yeniden deneyin. Klavye girişine izin vermeyen sanal makineler desteklenmez.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardMissingError_Message2" xml:space="preserve">
     <value>Çalıştırılabilir dosyayı input grubuna eklemeniz gerekebilir. Bunun için aşağıdaki komutları çalıştırın.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AspNetPortInUseError_Message" xml:space="preserve">
     <value>ASP.NET sunucusunun ihtiyaç duyduğu 6768 numaralı bağlantı noktası kullanımda. Başka bir Driver Station örneğinin veya uygulamanın bu bağlantı noktasını kullanmadığından emin olun.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ShuttingDown" xml:space="preserve">
     <value>Kapatılıyor… Lütfen bekleyin.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WaitingForConnection" xml:space="preserve">
     <value>Bağlantı bekleniyor</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_NotSupported" xml:space="preserve">
     <value>Bu uygulama roboRIO veya Control Hub ile çalışmaz.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_NoFms" xml:space="preserve">
     <value>Bu işletim sistemi resmî müsabaka maçlarında kullanılamaz. İzin verilen işletim sistemleri ve cihazlar için oyun kılavuzuna bakın.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_EStop" xml:space="preserve">
     <value>Acil durdurma tuşunuz boşluk tuşudur. Çalıştığını doğrulamak için bu tuşa basın.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Versions" xml:space="preserve">
     <value>Sürümler</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the versions panel.</comment>
   </data>
   <data name="AcceptFmsLiteMode" xml:space="preserve">
     <value>FMS Lite modunu kabul et</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this brief enough for the narrow FMS panel on the Driver Hub.</comment>
   </data>
   <data name="FmsConnected" xml:space="preserve">
     <value>FMS bağlı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this brief enough for the narrow FMS panel on the Driver Hub.</comment>
   </data>
   <data name="PleaseFmsLiteMode" xml:space="preserve">
     <value>Robotu kontrol etmek için FMS Lite modunu kabul edin. E-Stop ve A-Stop işlevlerini DS yönetecek.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the full explanation of who controls E-Stop and A-Stops in the narrow FMS panel.</comment>
   </data>
   <data name="AllianceStation" xml:space="preserve">
     <value>İttifak istasyonu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AllianceStation_Red1" xml:space="preserve">
     <value>Kırmızı 1</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="AllianceStation_Red2" xml:space="preserve">
     <value>Kırmızı 2</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="AllianceStation_Red3" xml:space="preserve">
     <value>Kırmızı 3</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="AllianceStation_Blue1" xml:space="preserve">
     <value>Mavi 1</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="AllianceStation_Blue2" xml:space="preserve">
     <value>Mavi 2</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="AllianceStation_Blue3" xml:space="preserve">
     <value>Mavi 3</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="MatchTimeRemaining" xml:space="preserve">
     <value>Kalan maç süresi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="DeviceStatus_Can" xml:space="preserve">
     <value>CAN:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Use a short abbreviation in the device status column.</comment>
   </data>
   <data name="DeviceStatus_Ds" xml:space="preserve">
     <value>DS:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Use a short abbreviation in the device status column.</comment>
   </data>
   <data name="DeviceStatus_Fms" xml:space="preserve">
     <value>FMS:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Use a short abbreviation in the device status column.</comment>
   </data>
   <data name="Battery_Percent" xml:space="preserve">
     <value>%{0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the battery reading on one line, including the percentage.</comment>
   </data>
   <data name="DsBattery_NotAvailable" xml:space="preserve">
     <value>Yok</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Use a short abbreviation for a missing battery reading.</comment>
   </data>
   <data name="DsBattery_ToolTip" xml:space="preserve">
     <value>DS pili: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusDisconnected" xml:space="preserve">
     <value>Wi-Fi bağlı değil</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusConnected" xml:space="preserve">
     <value>Wi-Fi bağlı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusConnectedSignalFormat" xml:space="preserve">
     <value>Wi-Fi bağlı, sinyal: %{0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusConnectedSsidFormat" xml:space="preserve">
     <value>Bağlı Wi-Fi ağı: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusConnectedSsidSignalFormat" xml:space="preserve">
     <value>Bağlı Wi-Fi ağı: {0}, sinyal: %{1}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceStatus_CpuNA" xml:space="preserve">
     <value>CPU: Yok</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Comms_ConnectionStatus" xml:space="preserve">
     <value>Bağlantı durumu (UDP/TCP)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Comms_RobotCodeStatus" xml:space="preserve">
     <value>Robot kodu durumu (başlatıldı/çalışıyor)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Comms_GamepadStatus" xml:space="preserve">
     <value>Oyun kolu bağlantı durumu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Radio" xml:space="preserve">
     <value>Radyo ping süresi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Robot" xml:space="preserve">
     <value>Robot ping süresi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_RobotWiFi" xml:space="preserve">
     <value>Robot Wi-Fi ping süresi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Fms" xml:space="preserve">
     <value>FMS ping süresi. Beyaz nokta UDP paketi alındığını gösterir.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Ds" xml:space="preserve">
     <value>DS</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_DsNoTeam" xml:space="preserve">
     <value>DS (takım numarasını girin)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadUp" xml:space="preserve">
     <value>Yön tuşu yukarı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadDown" xml:space="preserve">
     <value>Yön tuşu aşağı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadLeft" xml:space="preserve">
     <value>Yön tuşu sol</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadRight" xml:space="preserve">
     <value>Yön tuşu sağ</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceUp" xml:space="preserve">
     <value>Üst ön düğme</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceDown" xml:space="preserve">
     <value>Alt ön düğme</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceLeft" xml:space="preserve">
     <value>Sol ön düğme</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceRight" xml:space="preserve">
     <value>Sağ ön düğme</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Back" xml:space="preserve">
     <value>Geri</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Guide" xml:space="preserve">
     <value>Rehber</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Start" xml:space="preserve">
     <value>Başlat</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Touchpad" xml:space="preserve">
     <value>Dokunmatik yüzey</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftBumper" xml:space="preserve">
     <value>Sol omuz düğmesi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftTrigger" xml:space="preserve">
     <value>Sol tetik</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightBumper" xml:space="preserve">
     <value>Sağ omuz düğmesi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightTrigger" xml:space="preserve">
     <value>Sağ tetik</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftPaddle1" xml:space="preserve">
     <value>Sol arka tuş 1</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftPaddle2" xml:space="preserve">
     <value>Sol arka tuş 2</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightPaddle1" xml:space="preserve">
     <value>Sağ arka tuş 1</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightPaddle2" xml:space="preserve">
     <value>Sağ arka tuş 2</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc1" xml:space="preserve">
     <value>Ek tuş 1</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc2" xml:space="preserve">
     <value>Ek tuş 2</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc3" xml:space="preserve">
     <value>Ek tuş 3</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc4" xml:space="preserve">
     <value>Ek tuş 4</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc5" xml:space="preserve">
     <value>Ek tuş 5</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc6" xml:space="preserve">
     <value>Ek tuş 6</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LedIndicator" xml:space="preserve">
     <value>LED göstergesi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_MonoLedIndicator" xml:space="preserve">
     <value>Tek renkli LED göstergesi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftRumble" xml:space="preserve">
     <value>Sol titreşim</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightRumble" xml:space="preserve">
     <value>Sağ titreşim</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftTriggerRumble" xml:space="preserve">
     <value>Sol tetik titreşimi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightTriggerRumble" xml:space="preserve">
     <value>Sağ tetik titreşimi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickView_Buttons" xml:space="preserve">
     <value>Düğmeler</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickView_Axes" xml:space="preserve">
     <value>Eksenler</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickView_Povs" xml:space="preserve">
     <value>Yönler</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargingPercent" xml:space="preserve">
     <value>Şarj oluyor (%{0})</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargedPercent" xml:space="preserve">
     <value>Şarj edildi (%{0})</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Charging" xml:space="preserve">
     <value>Şarj oluyor</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Charged" xml:space="preserve">
     <value>Şarj edildi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_NoBattery" xml:space="preserve">
     <value>Pil yok</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Error" xml:space="preserve">
     <value>Pil hatası</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Unknown" xml:space="preserve">
     <value>Pil durumu bilinmiyor</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ToolTip" xml:space="preserve">
     <value>Kumanda pili: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpMode_Autonomous" xml:space="preserve">
     <value>Otonom</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_TeleOperated" xml:space="preserve">
     <value>Sürücü modu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_Utility" xml:space="preserve">
     <value>Yardımcı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_Header" xml:space="preserve">
     <value>OpMode'lar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line next to the pane toggle.</comment>
   </data>
   <data name="Control_HideOpModes" xml:space="preserve">
     <value>OpMode'ları gizle</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Control_ShowOpModes" xml:space="preserve">
     <value>OpMode'ları göster</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ExitDriverStation" xml:space="preserve">
     <value>Driver Station'dan çık</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ExitQuestion" xml:space="preserve">
     <value>Çıkılsın mı?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ConfirmExit" xml:space="preserve">
     <value>Çıkışı onayla</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_CancelExit" xml:space="preserve">
     <value>Çıkıştan vazgeç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Reporting_OpenControlWindow" xml:space="preserve">
     <value>Kontrol penceresini aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Control_RenewDhcpLease" xml:space="preserve">
     <value>DHCP kirasını yenile</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_GeneralTab" xml:space="preserve">
     <value>Genel</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. The three Settings tabs share one row. Keep this tab name short.</comment>
   </data>
   <data name="Settings_MatchAndTimingTab" xml:space="preserve">
     <value>Maç ve süre</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. The three Settings tabs share one row. Keep this tab name short.</comment>
   </data>
   <data name="Settings_MoreTab" xml:space="preserve">
     <value>Diğer</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. The three Settings tabs share one row. Keep this tab name short.</comment>
   </data>
   <data name="Settings_ForceEnglish" xml:space="preserve">
     <value>İngilizce kullan (Force English)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this switch label short and retain the English hint (Force English).</comment>
   </data>
   <data name="Settings_ForceEnglishRestart" xml:space="preserve">
     <value>Değişikliği uygulamak için Driver Station'ı yeniden başlatın.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_TeamNumber" xml:space="preserve">
     <value>Takım no.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
   <data name="Settings_NoRobotsFound" xml:space="preserve">
     <value>Robot bulunamadı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_TeamNumberRequired" xml:space="preserve">
     <value>Takım numarası gerekli</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_SoundVolume" xml:space="preserve">
     <value>Ses düzeyi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_AllowJoysticksInAuto" xml:space="preserve">
     <value>Otonomda kumandalara izin ver</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_EnableGamepadShortcuts" xml:space="preserve">
     <value>Oyun kolu yuva kısayollarını etkinleştir</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_UseWiFiStaticAddress" xml:space="preserve">
     <value>Wi-Fi için sabit IP kullan</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_AutoEnableTeleop" xml:space="preserve">
     <value>Maçta sürücü kontrolünü otomatik başlat</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_AutoDisableWhenTimerEnds" xml:space="preserve">
     <value>Süre bitince otonom modu durdur</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_WindowMode" xml:space="preserve">
     <value>Pencere modu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_Windowed" xml:space="preserve">
     <value>Pencerede</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_Dock" xml:space="preserve">
     <value>Sabitle</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_Mini" xml:space="preserve">
     <value>Mini</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_GameData" xml:space="preserve">
     <value>Oyun verisi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
   <data name="Settings_EventName" xml:space="preserve">
     <value>Etkinlik adı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
   <data name="Settings_MatchNumber" xml:space="preserve">
     <value>Maç no.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
   <data name="Settings_ApplyMatchInfo" xml:space="preserve">
     <value>Maç bilgilerini uygula</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this button label short enough to fit next to the match type selector.</comment>
   </data>
   <data name="Settings_MatchType" xml:space="preserve">
     <value>Maç türü</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_MatchType_Practice" xml:space="preserve">
     <value>Antrenman</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected match type visible in the dropdown.</comment>
   </data>
   <data name="Settings_MatchType_Qualification" xml:space="preserve">
     <value>Sıralama</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected match type visible in the dropdown.</comment>
   </data>
   <data name="Settings_MatchType_Playoff" xml:space="preserve">
     <value>Playoff</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected match type visible in the dropdown.</comment>
   </data>
   <data name="Settings_MatchType_Test" xml:space="preserve">
     <value>Test</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected match type visible in the dropdown.</comment>
   </data>
   <data name="Settings_DisplayFontSize" xml:space="preserve">
     <value>Ekran yazı boyutu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Three font size labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_ConsoleFontSize" xml:space="preserve">
     <value>Konsol yazı boyutu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Three font size labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_AlertsFontSize" xml:space="preserve">
     <value>Uyarı yazı boyutu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Three font size labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_RestartRobotCode_1" xml:space="preserve">
     <value>Robot kodunu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 1 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_RestartRobotCode_2" xml:space="preserve">
     <value>yeniden başlat</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 2 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_StopRobotCode_1" xml:space="preserve">
     <value>Robot kodunu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 1 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_StopRobotCode_2" xml:space="preserve">
     <value>durdur</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 2 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_RebootRobot" xml:space="preserve">
     <value>Systemcore'u yeniden başlat</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough for one of three buttons in a row.</comment>
   </data>
   <data name="Settings_ResetTimesToFtc_1" xml:space="preserve">
     <value>FTC sürelerini</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 1 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_ResetTimesToFtc_2" xml:space="preserve">
     <value>geri yükle</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 2 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_ResetTimesToFrc_1" xml:space="preserve">
     <value>FRC sürelerini</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 1 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_ResetTimesToFrc_2" xml:space="preserve">
     <value>geri yükle</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 2 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_AboutFirst_1" xml:space="preserve">
     <value>FIRST Driver</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 1 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_AboutFirst_2" xml:space="preserve">
     <value>Station hakkında</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 2 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_KeyboardShortcuts" xml:space="preserve">
     <value>Klavye kısayolları</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
   </data>
   <data name="Settings_StartDelay" xml:space="preserve">
     <value>İlk gecikme</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_AutoTime" xml:space="preserve">
     <value>Oto süresi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleDelay" xml:space="preserve">
     <value>Tele gecikme</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleTime" xml:space="preserve">
     <value>Tele süresi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_ShowDebugGraph" xml:space="preserve">
     <value>Hata ayıklama grafiğini göster</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_OpenLogViewer" xml:space="preserve">
     <value>Günlükleri tarayıcıda aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_OpenLogsFolder" xml:space="preserve">
     <value>Günlük klasörünü aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_SetDeviceClock" xml:space="preserve">
     <value>Cihaz saatini ayarla</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DeviceTime" xml:space="preserve">
     <value>Cihaz saati</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SystemSettings_Title" xml:space="preserve">
     <value>Sistem ayarları</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_Title" xml:space="preserve">
     <value>Ayar eşitleme</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ViewSettings" xml:space="preserve">
     <value>Systemcore ayarlarını göster</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ApplySettings" xml:space="preserve">
     <value>Systemcore Wi-Fi ağına bağlan</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ApplySettingsConfirmation" xml:space="preserve">
     <value>USB üzerinden Systemcore'dan okunan Wi-Fi ağına bağlanılacak. Devam edilsin mi?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ForgetWifiNetworks" xml:space="preserve">
     <value>Wi-Fi ağlarını unut</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworksForgotten" xml:space="preserve">
     <value>Kayıtlı Wi-Fi ağları silindi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_SettingsSavedUnplugUsb" xml:space="preserve">
     <value>Systemcore Wi-Fi ağına bağlanıldı. USB kablosunu çıkarın.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworkAlreadyConnectedFormat" xml:space="preserve">
     <value>Zaten bağlı olunan ağ: {0}.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworkNotInRangeFormat" xml:space="preserve">
     <value>Systemcore Wi-Fi ağı “{0}” kapsama alanı dışında.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiApSsidFormat" xml:space="preserve">
     <value>Wi-Fi erişim noktası SSID'si: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiApPasswordFormat" xml:space="preserve">
     <value>Wi-Fi erişim noktası parolası: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_FrequencyBandFormat" xml:space="preserve">
     <value>Frekans bandı: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ChannelWidthFormat" xml:space="preserve">
     <value>Kanal genişliği: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ChannelFormat" xml:space="preserve">
     <value>Kanal: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_CountryCodeFormat" xml:space="preserve">
     <value>Ülke kodu: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_TeamNumberFormat" xml:space="preserve">
     <value>Takım numarası: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ChannelWidthMhzFormat" xml:space="preserve">
     <value>{0} MHz</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Title" xml:space="preserve">
     <value>Wi-Fi ağları</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_Title" xml:space="preserve">
     <value>Wi-Fi kurulumu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_CurrentNetwork" xml:space="preserve">
     <value>Geçerli ağ</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_Refresh" xml:space="preserve">
     <value>Yenile</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_Disconnected" xml:space="preserve">
     <value>Wi-Fi bağlı değil</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ConnectedFormat" xml:space="preserve">
     <value>Bağlı ağ: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ConnectedSignalFormat" xml:space="preserve">
     <value>Bağlı ağ: {0}, sinyal: %{1}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_RefreshTimedOut" xml:space="preserve">
     <value>Wi-Fi bilgilerini yenileme süresi doldu.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_RefreshFailedFormat" xml:space="preserve">
     <value>Wi-Fi bilgileri yenilenemedi. Ayrıntılar: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetWifiNetworks" xml:space="preserve">
     <value>Tüm Wi-Fi ağlarını unut</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetConfirmation" xml:space="preserve">
     <value>Bu cihazdaki tüm kayıtlı Wi-Fi ağları silinecek. Devam edilsin mi?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetTimedOut" xml:space="preserve">
     <value>Wi-Fi ağlarını silme süresi doldu.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetFailedFormat" xml:space="preserve">
     <value>Wi-Fi ağları silinemedi. Ayrıntılar: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_WifiNetworksForgotten" xml:space="preserve">
     <value>Kayıtlı Wi-Fi ağları silindi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_SyncSettingsOverUsb" xml:space="preserve">
     <value>Ayarları USB ile eşitle</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ConfigureWifi" xml:space="preserve">
     <value>Wi-Fi ayarları</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_KnownWifiNetworks" xml:space="preserve">
     <value>Bilinen Wi-Fi ağları</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Title" xml:space="preserve">
     <value>Bilinen Wi-Fi ağları</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Refresh" xml:space="preserve">
     <value>Yenile</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_NoNetworks" xml:space="preserve">
     <value>Kapsama alanında bilinen Wi-Fi ağı yok.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Active" xml:space="preserve">
     <value>Etkin</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Secured" xml:space="preserve">
     <value>Güvenli</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Open" xml:space="preserve">
     <value>Açık</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Activate" xml:space="preserve">
     <value>Etkinleştir</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
   </data>
   <data name="KnownWifiNetworks_Forget" xml:space="preserve">
     <value>Eşleşmeyi unut</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
   </data>
   <data name="KnownWifiNetworks_LoadTimedOut" xml:space="preserve">
     <value>Bilinen Wi-Fi ağlarını yükleme süresi doldu.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_LoadFailedFormat" xml:space="preserve">
     <value>Bilinen Wi-Fi ağları yüklenemedi. Ayrıntılar: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ActivatingFormat" xml:space="preserve">
     <value>Bağlanılıyor: {0}…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ActivatedFormat" xml:space="preserve">
     <value>Bağlantı kuruldu: {0}.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ActivationTimedOut" xml:space="preserve">
     <value>Wi-Fi eşleşmesini etkinleştirme süresi doldu.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ActivationFailedFormat" xml:space="preserve">
     <value>Wi-Fi eşleşmesi etkinleştirilemedi. Ayrıntılar: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgetConfirmationFormat" xml:space="preserve">
     <value>{0} ({1}) için kayıtlı Wi-Fi eşleşmesi silinecek. Devam edilsin mi?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgettingFormat" xml:space="preserve">
     <value>Kayıt siliniyor: {0}…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgottenFormat" xml:space="preserve">
     <value>{0} için Wi-Fi eşleşmesi silindi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgetTimedOut" xml:space="preserve">
     <value>Wi-Fi eşleşmesini silme süresi doldu.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgetFailedFormat" xml:space="preserve">
     <value>Wi-Fi eşleşmesi silinemedi. Ayrıntılar: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_RefreshNetworks" xml:space="preserve">
     <value>Ağları yenile</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_AvailableNetworks" xml:space="preserve">
     <value>Kullanılabilir ağlar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_NoNetworks" xml:space="preserve">
     <value>Wi-Fi ağı bulunamadı.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Ssid" xml:space="preserve">
     <value>SSID</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_SsidWatermark" xml:space="preserve">
     <value>Ağ adı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Password" xml:space="preserve">
     <value>Parola</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_PasswordWatermark" xml:space="preserve">
     <value>Açık ağda boş bırakın</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Connect" xml:space="preserve">
     <value>Bağlan</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectConfirmationFormat" xml:space="preserve">
     <value>Wi-Fi bağlantısı {0} ağına geçirilecek. Devam edilsin mi?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Secured" xml:space="preserve">
     <value>Güvenli</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Open" xml:space="preserve">
     <value>Açık</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_SignalPercentFormat" xml:space="preserve">
     <value>%{0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ScanTimedOut" xml:space="preserve">
     <value>Wi-Fi ağlarını tarama süresi doldu.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ScanFailedFormat" xml:space="preserve">
     <value>Wi-Fi ağları taranamadı. Ayrıntılar: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectingFormat" xml:space="preserve">
     <value>Bağlanılıyor: {0}…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectedFormat" xml:space="preserve">
     <value>Bağlantı kuruldu: {0}.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectionTimedOut" xml:space="preserve">
     <value>Wi-Fi ağına bağlanma süresi doldu.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectionFailedFormat" xml:space="preserve">
     <value>Wi-Fi ağına bağlanılamadı. Ayrıntılar: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_Title" xml:space="preserve">
     <value>Cihaz saati</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_Date" xml:space="preserve">
     <value>Tarih</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_Time" xml:space="preserve">
     <value>Saat</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_TimeZone" xml:space="preserve">
     <value>Saat dilimi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetDeviceClock" xml:space="preserve">
     <value>Cihaz saatini ayarla</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SelectDateTime" xml:space="preserve">
     <value>Cihaz saatini ayarlamadan önce tarih, saat ve saat dilimini seçin.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetConfirmationFormat" xml:space="preserve">
     <value>Cihaz saati {1} saat diliminde {0} olarak ayarlansın mı?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetSuccessFormat" xml:space="preserve">
     <value>Cihaz saati {1} saat diliminde {0} olarak ayarlandı.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetTimedOut" xml:space="preserve">
     <value>Cihaz saatini ayarlama süresi doldu.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetFailedFormat" xml:space="preserve">
     <value>Cihaz saati ayarlanamadı. Ayrıntılar: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Confirmation_Title" xml:space="preserve">
     <value>İşlemi onayla</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Confirmation_Cancel" xml:space="preserve">
     <value>İptal</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Confirmation_Confirm" xml:space="preserve">
     <value>Onayla</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_ClearLogs" xml:space="preserve">
     <value>Günlükleri temizle</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AlertsPage_PopOut" xml:space="preserve">
     <value>Uyarıları ayrı pencerede aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisplayPage_PopOut" xml:space="preserve">
     <value>Ekranı ayrı pencerede aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PopOut" xml:space="preserve">
     <value>Konsol günlüğünü ayrı pencerede aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotLogMessagesSkipped" xml:space="preserve">
     <value>[Driver Station, robot günlüğündeki {0:N0} iletiyi atladı]</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogWindow_Title" xml:space="preserve">
     <value>Konsol günlüğü</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisplayWindow_Title" xml:space="preserve">
     <value>Ekran</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_WebServerApiKey" xml:space="preserve">
     <value>Web sunucusu API anahtarı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_WebServerApiKey_Tip" xml:space="preserve">
     <value>Web sunucusuna tarayıcıdan erişmek için gereklidir. Bu anahtarı Override Files web arayüzüne kopyalayın.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_WebpageAvailableAt" xml:space="preserve">
     <value>Web sayfasının adresi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Leave room for the address on the same line.</comment>
   </data>
   <data name="Settings_EmbeddedWebpageLocation" xml:space="preserve">
     <value>Web sayfasının adresi: driverhub.local:6768</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_Locked" xml:space="preserve">
     <value>Kilitli</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="JoystickPage_GamepadIdentifiable" xml:space="preserve">
     <value>Oyun kolu benzersiz olarak tanımlanabiliyor</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_ExpandNames" xml:space="preserve">
     <value>Tam adları göster</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_MoveUp" xml:space="preserve">
     <value>Yukarı taşı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_MoveDown" xml:space="preserve">
     <value>Aşağı taşı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_RenameGamepad" xml:space="preserve">
     <value>Oyun kolunu yeniden adlandır</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_ResetGamepadName" xml:space="preserve">
     <value>Oyun kolu adını sıfırla</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_GamepadName" xml:space="preserve">
     <value>Oyun kolu adı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_SaveGamepadName" xml:space="preserve">
     <value>Oyun kolu adını kaydet</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_CancelGamepadRename" xml:space="preserve">
     <value>Ad değişikliğini iptal et</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ControlWindow_Title" xml:space="preserve">
     <value>Kontrol penceresi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ControlWindow_UdpAddress" xml:space="preserve">
     <value>UDP adresi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ControlWindow_HasTcpConnection" xml:space="preserve">
     <value>TCP bağlantısı var</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ControlWindow_HasRobotCodeStarted" xml:space="preserve">
     <value>Robot kodu başlatıldı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ControlWindow_HasRobotCodeReady" xml:space="preserve">
     <value>Robot kodu hazır</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="App_AboutFirstDriverStation" xml:space="preserve">
     <value>FIRST Driver Station hakkında</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="App_KeyboardShortcuts" xml:space="preserve">
     <value>Klavye kısayolları</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Title" xml:space="preserve">
     <value>Klavye kısayolları</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Description" xml:space="preserve">
     <value>FIRST DS aşağıdaki klavye kısayollarını destekler. Bu kısayollar uygulama arka plandayken bile izlenir.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Key" xml:space="preserve">
     <value>Tuş</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_Action" xml:space="preserve">
     <value>İşlem</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Spacebar" xml:space="preserve">
     <value>Boşluk</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_SpacebarDescription" xml:space="preserve">
     <value>Robotu acil durdurur (E-Stop). Yalnızca robot etkinken çalışır.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Backspace" xml:space="preserve">
     <value>Backspace</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_BackspaceDescription" xml:space="preserve">
     <value>Robotu A-Stop ile durdurur. Maç modunda robot otonom dönemin sonuna kadar devre dışı kalır. Otonom modda robotu devre dışı bırakır.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Enter" xml:space="preserve">
     <value>Enter</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_EnterDescription" xml:space="preserve">
     <value>Robotu devre dışı bırakır. Maç modunda maçı da durdurur.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Enable" xml:space="preserve">
     <value>[ + ] + \</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_EnableDescription" xml:space="preserve">
     <value>Robotu etkinleştirir. Maç modunda maçı başlatır.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_LeftControl" xml:space="preserve">
     <value>Sol Ctrl</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_LeftControlDescription" xml:space="preserve">
     <value>Bağlı kumandaların listesini yeniler. Yeni kumandalar normalde yalnızca robot devre dışıyken veya DS oyun kolları ekranındayken algılanır. Bu kısayolla herhangi bir DS ekranından yeniden tarama yapabilirsiniz. Oyun kolları ekranında tarama her zaman yapılır.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_ResetEstop" xml:space="preserve">
     <value>Esc + I</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_ResetEstopDescription" xml:space="preserve">
     <value>E-Stop'u sıfırlamak için 1 saniye basılı tutun.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Control" xml:space="preserve">
     <value>Kontrol</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Gamepads" xml:space="preserve">
     <value>Oyun kolları</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Settings" xml:space="preserve">
     <value>Ayarlar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Reporting" xml:space="preserve">
     <value>Raporlar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Graph" xml:space="preserve">
     <value>Grafik</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Logs" xml:space="preserve">
     <value>Günlükler</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Display" xml:space="preserve">
     <value>Ekran</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep both tab names visible when the OpModes pane is open.</comment>
   </data>
   <data name="Panel_Alerts" xml:space="preserve">
     <value>Uyarılar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep both tab names visible when the OpModes pane is open.</comment>
   </data>
   <data name="Panel_DisplayAlerts" xml:space="preserve">
     <value>Ekran ve uyarılar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AndroidControlPanel_ExpandTabPage" xml:space="preserve">
     <value>Sekmeyi genişlet</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AndroidControlPanel_CollapseTabPage" xml:space="preserve">
     <value>Sekmeyi daralt</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Camera" xml:space="preserve">
     <value>Kamera</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_Title" xml:space="preserve">
     <value>Kullanılabilir kameralar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_PopOut" xml:space="preserve">
     <value>Kamerayı ayrı pencerede aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="CameraWindow_Title" xml:space="preserve">
     <value>Kamera</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_Refresh" xml:space="preserve">
     <value>Yenile</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_ViewCamera" xml:space="preserve">
     <value>Kamerayı göster</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_NoCameras" xml:space="preserve">
     <value>Kamera bulunamadı.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_SystemcoreUpdateRequired" xml:space="preserve">
     <value>Kameraları yüklemek için daha yeni bir Systemcore sistem görüntüsü gerekiyor.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusLoadingCameras" xml:space="preserve">
     <value>Kameralar yükleniyor…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusSelectCamera" xml:space="preserve">
     <value>Görüntülemek için bir kamera seçin.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusFindingAddress" xml:space="preserve">
     <value>Erişilebilir bir kamera adresi aranıyor…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_AddressLookupTimedOut" xml:space="preserve">
     <value>Erişilebilir kamera adresi arama süresi doldu.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_AddressLookupFailedFormat" xml:space="preserve">
     <value>Kamera adresi bulunamadı: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_NoReachableAddress" xml:space="preserve">
     <value>Kamera adreslerinin hiçbirine erişilemiyor.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_NoRobotAddress" xml:space="preserve">
     <value>Kameraları yüklemeden önce bir robota bağlanın.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_RefreshTimedOut" xml:space="preserve">
     <value>Kameraları robottan yükleme süresi doldu.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_RefreshFailedFormat" xml:space="preserve">
     <value>Kameralar robottan yüklenemedi: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_NameFallbackFormat" xml:space="preserve">
     <value>Kamera {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_InstanceFormat" xml:space="preserve">
     <value>Örnek {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusRequestingFrame" xml:space="preserve">
     <value>Kameradan görüntü isteniyor…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusFrameReady" xml:space="preserve">
     <value>Görüntü alındı. Güncellemek için “Yeni kare”yi seçin.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_FrameFailedFormat" xml:space="preserve">
     <value>Kameradan görüntü alınamadı: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_FrameErrorTitle" xml:space="preserve">
     <value>Kamera görüntüsü alınamıyor</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_FrameRetryHint" xml:space="preserve">
     <value>Yeniden denemek için görüntüyü seçin.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_NewFrame" xml:space="preserve">
     <value>Yeni kare</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_UnknownError" xml:space="preserve">
     <value>Bilinmeyen hata</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AStop" xml:space="preserve">
     <value>A-Stop</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Back" xml:space="preserve">
     <value>Geri</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ExitTitle" xml:space="preserve">
     <value>Driver Station'dan çıkılsın mı?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ConfirmYes" xml:space="preserve">
     <value>Evet</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This also appears beside TCP in the device status panel. Keep it short.</comment>
   </data>
   <data name="Exit_CancelNo" xml:space="preserve">
     <value>Hayır</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This also appears beside TCP in the device status panel. Keep it short.</comment>
   </data>
   <data name="ExitButton_Tip" xml:space="preserve">
     <value>Çıkış</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_Title" xml:space="preserve">
     <value>FIRST Robot Simülatörü</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_File" xml:space="preserve">
     <value>Dosya</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_OpenAlertsWindow" xml:space="preserve">
     <value>Uyarı penceresini aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_OpenConsoleWindow" xml:space="preserve">
     <value>Konsol penceresini aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_OpenOpModesWindow" xml:space="preserve">
     <value>OpMode penceresini aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_SoundTest" xml:space="preserve">
     <value>Ses testi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_Close" xml:space="preserve">
     <value>FIRST Robot Simülatörü'nü kapat</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_Help" xml:space="preserve">
     <value>Yardım</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_About" xml:space="preserve">
     <value>FIRST Robot Simülatörü hakkında</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_Battery" xml:space="preserve">
     <value>Pil</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_Team" xml:space="preserve">
     <value>Takım</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_Location" xml:space="preserve">
     <value>Konum</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_ReceiveCount" xml:space="preserve">
     <value>Alınan paket</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_GameData" xml:space="preserve">
     <value>Oyun verisi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this brief enough for the narrow FMS panel on the Driver Hub.</comment>
   </data>
   <data name="MainWindow_StartRobotCode" xml:space="preserve">
     <value>Robot kodunu başlat</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_StopRobotCode" xml:space="preserve">
     <value>Robot kodunu durdur</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this button label short enough to fit next to the icon on the Driver Hub.</comment>
   </data>
   <data name="CrashPage_CloseCrashLog" xml:space="preserve">
     <value>Çökme günlüğünü kapat</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this button label short enough to fit next to the icon on the Driver Hub.</comment>
   </data>
   <data name="CrashPage_PopOut" xml:space="preserve">
     <value>Çökme günlüğünü ayrı pencerede aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_SendTrace" xml:space="preserve">
     <value>İz gönder</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_CrashProgram" xml:space="preserve">
     <value>Programı çökert</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="ConsoleWindow_Title" xml:space="preserve">
     <value>Robot konsolu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Description" xml:space="preserve">
     <value>Bağlı Driver Station'a robot konsolu satırlarını ve hata iletilerini tek tek veya numaralı gruplar hâlinde gönderin.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Message" xml:space="preserve">
     <value>Konsol iletisi:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_ErrorDetails" xml:space="preserve">
     <value>Hata ayrıntıları:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_ErrorLocation" xml:space="preserve">
     <value>Hata konumu:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_ErrorCode" xml:space="preserve">
     <value>Hata kodu:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_IsError" xml:space="preserve">
     <value>Hata olarak gönder (işaretli değilse uyarı gönderilir)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_LineCount" xml:space="preserve">
     <value>İleti sayısı:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Delay" xml:space="preserve">
     <value>İleti başına gecikme (ms):</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_SendLine" xml:space="preserve">
     <value>Satır gönder</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_StartSpam" xml:space="preserve">
     <value>Toplu gönder</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_SendError" xml:space="preserve">
     <value>Hata gönder</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_StartErrorSpam" xml:space="preserve">
     <value>Toplu hata gönder</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_StopSpam" xml:space="preserve">
     <value>Durdur</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_LinesSent" xml:space="preserve">
     <value>ileti gönderildi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AlertsWindow_Title" xml:space="preserve">
     <value>Uyarılar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="CrashWindow_Title" xml:space="preserve">
     <value>Çökme günlüğü</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_ColGroup" xml:space="preserve">
     <value>Grup</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="Alerts_ColText" xml:space="preserve">
     <value>Metin</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_ColLevel" xml:space="preserve">
     <value>Düzey</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="Alerts_ColActive" xml:space="preserve">
     <value>Etkin</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="Alerts_LabelGroup" xml:space="preserve">
     <value>Grup:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_LabelText" xml:space="preserve">
     <value>Metin:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_LabelLevel" xml:space="preserve">
     <value>Düzey:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_LevelLow" xml:space="preserve">
     <value>Düşük</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this level name short enough for the alert dropdown.</comment>
   </data>
   <data name="Alerts_LevelMedium" xml:space="preserve">
     <value>Orta</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this level name short enough for the alert dropdown.</comment>
   </data>
   <data name="Alerts_LevelHigh" xml:space="preserve">
     <value>Yüksek</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this level name short enough for the alert dropdown.</comment>
   </data>
   <data name="Alerts_Add" xml:space="preserve">
     <value>Ekle</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_Remove" xml:space="preserve">
     <value>Kaldır</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModesWindow_Title" xml:space="preserve">
     <value>OpMode'lar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_ColGroup" xml:space="preserve">
     <value>Grup</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColName" xml:space="preserve">
     <value>Ad</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColDescription" xml:space="preserve">
     <value>Açıklama</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_ColMode" xml:space="preserve">
     <value>Mod</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColHash" xml:space="preserve">
     <value>Özet</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColForeground" xml:space="preserve">
     <value>Ön plan</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColBackground" xml:space="preserve">
     <value>Arka plan</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_LabelGroup" xml:space="preserve">
     <value>Grup:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelName" xml:space="preserve">
     <value>Ad:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelDescription" xml:space="preserve">
     <value>Açıklama:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelMode" xml:space="preserve">
     <value>Mod:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelHash" xml:space="preserve">
     <value>Özet:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelForeground" xml:space="preserve">
     <value>Ön plan:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelBackground" xml:space="preserve">
     <value>Arka plan:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_Add" xml:space="preserve">
     <value>Ekle</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_Remove" xml:space="preserve">
     <value>Kaldır</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_SendOpModes" xml:space="preserve">
     <value>OpMode'ları gönder</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_Press" xml:space="preserve">
     <value>Boşluk tuşuna</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Spacebar" xml:space="preserve">
     <value>basın</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Requesting" xml:space="preserve">
     <value>İstenen mod:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_FmsLiteMode" xml:space="preserve">
     <value>FMS Lite</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_NoRadio" xml:space="preserve">
     <value>Radyo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_NoRobot" xml:space="preserve">
     <value>Robot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Connection" xml:space="preserve">
     <value>bağlantısı yok</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Communication" xml:space="preserve">
     <value>iletişimi yok</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_UdpError" xml:space="preserve">
     <value>UDP hatası</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_UdpErrorCodePrefix" xml:space="preserve">
     <value>Kod </value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_No" xml:space="preserve">
     <value>Eksik:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_RobotCode" xml:space="preserve">
     <value>Robot kodu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OnBotOverride" xml:space="preserve">
     <value>OnBot denetimi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_OverrideEnabled" xml:space="preserve">
     <value>OnBot devrede</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OverrideDisabled" xml:space="preserve">
     <value>OnBot devre dışı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_DsEnabled" xml:space="preserve">
     <value>DS etkin</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_DsDisabled" xml:space="preserve">
     <value>DS devre dışı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_DsEStopped" xml:space="preserve">
     <value>DS acil durdu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_WaitingFor" xml:space="preserve">
     <value>Bekleniyor:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OpModes" xml:space="preserve">
     <value>OpMode'lar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_HeadRef" xml:space="preserve">
     <value>Başhakem</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_EStopped" xml:space="preserve">
     <value>acil durdurdu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_ResetEStopTip" xml:space="preserve">
     <value>E-Stop'u sıfırlamak için Esc + I tuşlarını 1 saniye basılı tutun</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_Emergency" xml:space="preserve">
     <value>Acil</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Stopped" xml:space="preserve">
     <value>Durduruldu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_RobotShowingEmergencyStopped1" xml:space="preserve">
     <value>Robot acil durdu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_RobotShowingEmergencyStopped2" xml:space="preserve">
     <value>Robot ve DS'yi yeniden başlat</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Robot" xml:space="preserve">
     <value>Robot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_BrownedOut" xml:space="preserve">
     <value>Gerilim düştü</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Watchdog" xml:space="preserve">
     <value>Watchdog</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_NotFed" xml:space="preserve">
     <value>yenilenmedi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Select" xml:space="preserve">
     <value>Seçin:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_MatchTimes" xml:space="preserve">
     <value>Maç süreleri</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectUtility" xml:space="preserve">
     <value>Yardımcı OpMode</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OpMode" xml:space="preserve">
     <value>seçin</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectAuto" xml:space="preserve">
     <value>Otonom OpMode</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectTeleop" xml:space="preserve">
     <value>Sürüş OpMode'u</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Unknown" xml:space="preserve">
     <value>Bilinmeyen</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_State" xml:space="preserve">
     <value>durum</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Utility" xml:space="preserve">
     <value>Yardımcı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Autonomous" xml:space="preserve">
     <value>Otonom</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_TeleOperated" xml:space="preserve">
     <value>Sürücü kontrolü</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Enabled" xml:space="preserve">
     <value>Etkin</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Disabled" xml:space="preserve">
     <value>Devre dışı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Bypassed" xml:space="preserve">
     <value>Atlandı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Countdown" xml:space="preserve">
     <value>Geri sayım</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Waiting" xml:space="preserve">
     <value>Bekliyor</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this short enough for both the enable button and the robot status display.</comment>
   </data>
   <data name="About_TitleFormat" xml:space="preserve">
     <value>{0} hakkında</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="About_LicenseTitle" xml:space="preserve">
     <value>Lisans</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="About_ThirdPartyLicensesTitle" xml:space="preserve">
     <value>Üçüncü taraf lisansları</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_NoPageSelected" xml:space="preserve">
     <value>Sayfa seçilmedi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Status_NoFms" xml:space="preserve">
     <value>FMS yok</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this indicator short so the text stays readable when scaled down.</comment>
   </data>
   <data name="Control_Tele" xml:space="preserve">
     <value>Sürüş</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Auto" xml:space="preserve">
     <value>Oto</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Util" xml:space="preserve">
     <value>Araç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Match" xml:space="preserve">
     <value>Maç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Simulation" xml:space="preserve">
     <value>Simülasyon</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the address status on one line.</comment>
   </data>
   <data name="Control_UnknownIp" xml:space="preserve">
     <value>IP: Bilinmiyor</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the address status on one line.</comment>
   </data>
   <data name="Control_NotReady" xml:space="preserve">
     <value>Hazır değil</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_EnableTele" xml:space="preserve">
     <value>Sürüşü aç</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Enable" xml:space="preserve">
     <value>Etkinleştir</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Enabled" xml:space="preserve">
     <value>Etkin</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Disabled" xml:space="preserve">
     <value>Devre dışı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Abort" xml:space="preserve">
     <value>İptal et</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Disable" xml:space="preserve">
     <value>Devre dışı bırak</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="OpMode_Bypass" xml:space="preserve">
     <value>Yok (etkinleştirmez)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_BypassDescription" xml:space="preserve">
     <value>Etkinleştirme sinyali veya OpMode göndermeden otonom dönemi atlar.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_EmergencyStopped" xml:space="preserve">
     <value>durdurma</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DisableWifi" xml:space="preserve">
     <value>Wi-Fi'ı kapat</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_PayloadCrc" xml:space="preserve">
     <value>Veri CRC hatası</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_HeaderCrc" xml:space="preserve">
     <value>Başlık CRC hatası</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_BadVersion" xml:space="preserve">
     <value>Sürüm hatası</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_MultipleDs" xml:space="preserve">
     <value>Birden çok DS</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_WriteFailure" xml:space="preserve">
     <value>Yazma hatası</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DsBadVersion" xml:space="preserve">
     <value>DS sürüm hatası</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DsPayloadCrc" xml:space="preserve">
     <value>DS veri CRC hatası</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DsHeaderCrc" xml:space="preserve">
     <value>DS başlık CRC hatası</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="Plot_LostPackets" xml:space="preserve">
     <value>Kayıp</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_Delay" xml:space="preserve">
     <value>Gecikme</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_LoopDelta" xml:space="preserve">
     <value>Döngü Δ</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_UiLoopDelta" xml:space="preserve">
     <value>Arayüz Δ</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_Loop" xml:space="preserve">
     <value>Döngü</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_UiLoop" xml:space="preserve">
     <value>Arayüz</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DashboardYearFormat" xml:space="preserve">
     <value>Panel (yıl: {0})</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Leave room for the dashboard selector next to the year.</comment>
   </data>
   <data name="Settings_DashboardNone" xml:space="preserve">
     <value>Yok</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DashboardLaunchFailedFormat" xml:space="preserve">
     <value>{0} paneli {1} ile başlatılamadı: {2}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Unknown" xml:space="preserve">
     <value>Bilinmiyor</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Version_Unknown" xml:space="preserve">
     <value>Bilinmiyor</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_NameFormat" xml:space="preserve">
     <value>Ad: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_SerialFormat" xml:space="preserve">
     <value>Seri no: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_JoystickTypeFormat" xml:space="preserve">
     <value>Kumanda türü: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_GamepadTypeFormat" xml:space="preserve">
     <value>Kol türü: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_OutputsFormat" xml:space="preserve">
     <value>Çıkışlar: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_TypeFormat" xml:space="preserve">
     <value>Tür: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_PathFormat" xml:space="preserve">
     <value>Yol: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_MappingFormat" xml:space="preserve">
     <value>Eşleme: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_Empty" xml:space="preserve">
     <value>Boş</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_Gamepad" xml:space="preserve">
     <value>Oyun kolu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_EmergencyStopped" xml:space="preserve">
     <value>ACİL DURDURMA</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this status on one line in the simulator.</comment>
   </data>
   <data name="LogPage_Warning" xml:space="preserve">
     <value>Uyarı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Keyboard_Space" xml:space="preserve">
     <value>Boşluk</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Keyboard_CapsOn" xml:space="preserve">
     <value>AÇIK</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_CorrectStation" xml:space="preserve">
     <value>Doğru istasyon</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_UnknownStation" xml:space="preserve">
     <value>Bilinmeyen istasyon</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_MoveToFormat" xml:space="preserve">
     <value>Şuraya geçin: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_Waiting" xml:space="preserve">
     <value>Bekleniyor…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_InvalidTeam" xml:space="preserve">
     <value>Geçersiz takım no.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_UnexpectedStatus" xml:space="preserve">
     <value>Beklenmeyen durum</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_UnsupportedVersionFormat" xml:space="preserve">
     <value>FMS'den desteklenmeyen iletişim sürümüne ({0}) sahip bir UDP paketi alındı.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceStatus_BatteryFormat" xml:space="preserve">
     <value>Pil: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the battery reading on one line, including the percentage.</comment>
   </data>
   <data name="LogPage_Error" xml:space="preserve">
     <value>Hata</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PingResult" xml:space="preserve">
     <value>Ping sonucu: </value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_Good" xml:space="preserve">
     <value>İyi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_Bad" xml:space="preserve">
     <value>Kötü</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotRadio" xml:space="preserve">
     <value>Robot radyosu (.1)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_FieldAp" xml:space="preserve">
     <value>Saha erişim noktası (.4)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotWifi" xml:space="preserve">
     <value>Robot Wi-Fi ağı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotUsb" xml:space="preserve">
     <value>Robot USB bağlantısı</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PreferencesNoPath" xml:space="preserve">
     <value>Tercihler kaydedilemedi. Güvenli bir dosya yolu ayarlanmadı.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PreferencesFailedFormat" xml:space="preserve">
     <value>Tercihler kaydedilemedi: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_OpenFolderFailedFormat" xml:space="preserve">
     <value>{0} günlük klasörü açılamadı: {1}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_OpenFolderRejected" xml:space="preserve">
     <value>işletim sistemi isteği kabul etmedi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_DisableReasonFormat" xml:space="preserve">
     <value>Devre dışı bırakılma nedeni: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_Button" xml:space="preserve">
     <value>Düğme</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_RestartCodeButton" xml:space="preserve">
     <value>Kodu yeniden başlatma düğmesi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_RebootButton" xml:space="preserve">
     <value>Yeniden başlatma düğmesi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_ModeSwitch" xml:space="preserve">
     <value>Mod değişikliği</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_Keyboard" xml:space="preserve">
     <value>Klavye</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_EStopped" xml:space="preserve">
     <value>Acil durdurma</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_FmsConnected" xml:space="preserve">
     <value>FMS bağlantısı kuruldu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_FmsDisconnected" xml:space="preserve">
     <value>FMS bağlantısı kesildi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_MatchEnded" xml:space="preserve">
     <value>Maç sona erdi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_MatchPhaseSwitch" xml:space="preserve">
     <value>Maç aşaması değişti</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_RobotRequest" xml:space="preserve">
     <value>Robot isteği</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_AStopped" xml:space="preserve">
     <value>A-Stop</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_GameBar" xml:space="preserve">
     <value>Oyun çubuğu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_AutoTimerExpired" xml:space="preserve">
     <value>Otonom süre doldu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_StopCodeButton" xml:space="preserve">
     <value>Kodu durdurma düğmesi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_SimulationConnected" xml:space="preserve">
     <value>Simülasyon bağlantısı kuruldu</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_SimulationDisconnected" xml:space="preserve">
     <value>Simülasyon bağlantısı kesildi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftStick" xml:space="preserve">
     <value>Sol çubuk</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightStick" xml:space="preserve">
     <value>Sağ çubuk</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
 </root>

@@ -14,2142 +14,2142 @@
   </resheader>
   <data name="ClickToExit" xml:space="preserve">
     <value>Haz clic para salir</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AppInitializationError_Message" xml:space="preserve">
     <value>No se pudo iniciar la aplicación. Es posible que Driver Station ya esté en ejecución. A continuación se muestra el mensaje de error.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="About_BuiltWith" xml:space="preserve">
     <value>Este producto se desarrolla con el apoyo de WPI y FIRST.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="About_ThirdPartyLicenses" xml:space="preserve">
     <value>Otras licencias</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="About_AppLicense" xml:space="preserve">
     <value>Licencia de la app</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="MissingInstructionsError_Message" xml:space="preserve">
     <value>El procesador es demasiado antiguo para ejecutar esta aplicación. Le faltan instrucciones esenciales.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardPermissionError_Message" xml:space="preserve">
     <value>FIRST Driver Station necesita permiso de monitorización de entrada para detectar las pulsaciones de teclas en todo el sistema. Consulta la documentación para saber cómo concederlo o acepta la solicitud la próxima vez que aparezca.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardMissingError_Message1" xml:space="preserve">
     <value>No se detectó ningún teclado. Conecta uno e inténtalo de nuevo. Las máquinas virtuales que no admiten la entrada de teclado no son compatibles.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardMissingError_Message2" xml:space="preserve">
     <value>Es posible que debas añadir el ejecutable al grupo «input». Para ello, ejecuta los siguientes comandos</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AspNetPortInUseError_Message" xml:space="preserve">
     <value>El puerto que necesita el servidor ASP.NET (6768) está ocupado. Comprueba que ninguna otra instancia de Driver Station ni otra aplicación lo esté usando.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ShuttingDown" xml:space="preserve">
     <value>Cerrando… Espera un momento.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WaitingForConnection" xml:space="preserve">
     <value>Esperando conexión</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_NotSupported" xml:space="preserve">
     <value>Esta aplicación no es compatible con roboRIO ni con Control Hub.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_NoFms" xml:space="preserve">
     <value>Este sistema operativo no se admite en partidas oficiales. Consulta los sistemas y dispositivos permitidos en el manual del juego.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_EStop" xml:space="preserve">
     <value>La barra espaciadora activa la parada de emergencia. Púlsala para comprobar que funciona.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Versions" xml:space="preserve">
     <value>Versiones</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the versions panel.</comment>
   </data>
   <data name="AcceptFmsLiteMode" xml:space="preserve">
     <value>Aceptar FMS Lite</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this brief enough for the narrow FMS panel on the Driver Hub.</comment>
   </data>
   <data name="FmsConnected" xml:space="preserve">
     <value>FMS conectado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this brief enough for the narrow FMS panel on the Driver Hub.</comment>
   </data>
   <data name="PleaseFmsLiteMode" xml:space="preserve">
     <value>Acepta el modo FMS Lite para controlar el robot. La DS gestionará las paradas E-Stop y A-Stop.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the full explanation of who controls E-Stop and A-Stops in the narrow FMS panel.</comment>
   </data>
   <data name="AllianceStation" xml:space="preserve">
     <value>Estación de la alianza</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AllianceStation_Red1" xml:space="preserve">
     <value>Roja 1</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="AllianceStation_Red2" xml:space="preserve">
     <value>Roja 2</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="AllianceStation_Red3" xml:space="preserve">
     <value>Roja 3</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="AllianceStation_Blue1" xml:space="preserve">
     <value>Azul 1</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="AllianceStation_Blue2" xml:space="preserve">
     <value>Azul 2</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="AllianceStation_Blue3" xml:space="preserve">
     <value>Azul 3</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the station number visible in the alliance selector.</comment>
   </data>
   <data name="MatchTimeRemaining" xml:space="preserve">
     <value>Tiempo restante</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="DeviceStatus_Can" xml:space="preserve">
     <value>CAN:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Use a short abbreviation in the device status column.</comment>
   </data>
   <data name="DeviceStatus_Ds" xml:space="preserve">
     <value>DS:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Use a short abbreviation in the device status column.</comment>
   </data>
   <data name="DeviceStatus_Fms" xml:space="preserve">
     <value>FMS:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Use a short abbreviation in the device status column.</comment>
   </data>
   <data name="Battery_Percent" xml:space="preserve">
     <value>{0}%</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the battery reading on one line, including the percentage.</comment>
   </data>
   <data name="DsBattery_NotAvailable" xml:space="preserve">
     <value>N/D</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Use a short abbreviation for a missing battery reading.</comment>
   </data>
   <data name="DsBattery_ToolTip" xml:space="preserve">
     <value>Batería de la DS: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusDisconnected" xml:space="preserve">
     <value>Wi-Fi desconectado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusConnected" xml:space="preserve">
     <value>Wi-Fi conectado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusConnectedSignalFormat" xml:space="preserve">
     <value>Wi-Fi conectado. Señal: {0}%</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusConnectedSsidFormat" xml:space="preserve">
     <value>Wi-Fi conectado a {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusConnectedSsidSignalFormat" xml:space="preserve">
     <value>Wi-Fi conectado a {0}. Señal: {1}%</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceStatus_CpuNA" xml:space="preserve">
     <value>CPU: N/D</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Comms_ConnectionStatus" xml:space="preserve">
     <value>Estado de la conexión (UDP/TCP)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Comms_RobotCodeStatus" xml:space="preserve">
     <value>Estado del código del robot (iniciado/en ejecución)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Comms_GamepadStatus" xml:space="preserve">
     <value>Estado de conexión del mando</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Radio" xml:space="preserve">
     <value>Ping de la radio</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Robot" xml:space="preserve">
     <value>Ping del robot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_RobotWiFi" xml:space="preserve">
     <value>Ping del robot por Wi-Fi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Fms" xml:space="preserve">
     <value>Ping del FMS. El punto blanco indica que se reciben paquetes UDP</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Ds" xml:space="preserve">
     <value>DS</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_DsNoTeam" xml:space="preserve">
     <value>DS (indica el número de equipo)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadUp" xml:space="preserve">
     <value>Cruceta arriba</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadDown" xml:space="preserve">
     <value>Cruceta abajo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadLeft" xml:space="preserve">
     <value>Cruceta izq.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadRight" xml:space="preserve">
     <value>Cruceta der.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceUp" xml:space="preserve">
     <value>Botón superior</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceDown" xml:space="preserve">
     <value>Botón inferior</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceLeft" xml:space="preserve">
     <value>Botón izq.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceRight" xml:space="preserve">
     <value>Botón der.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Back" xml:space="preserve">
     <value>Atrás</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Guide" xml:space="preserve">
     <value>Guía</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Start" xml:space="preserve">
     <value>Inicio</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Touchpad" xml:space="preserve">
     <value>Panel táctil</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftBumper" xml:space="preserve">
     <value>Lateral izq.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftTrigger" xml:space="preserve">
     <value>Gatillo izquierdo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightBumper" xml:space="preserve">
     <value>Lateral der.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightTrigger" xml:space="preserve">
     <value>Gatillo derecho</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftPaddle1" xml:space="preserve">
     <value>Paleta izq. 1</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftPaddle2" xml:space="preserve">
     <value>Paleta izq. 2</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightPaddle1" xml:space="preserve">
     <value>Paleta der. 1</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightPaddle2" xml:space="preserve">
     <value>Paleta der. 2</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc1" xml:space="preserve">
     <value>Extra 1</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc2" xml:space="preserve">
     <value>Extra 2</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc3" xml:space="preserve">
     <value>Extra 3</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc4" xml:space="preserve">
     <value>Extra 4</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc5" xml:space="preserve">
     <value>Extra 5</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc6" xml:space="preserve">
     <value>Extra 6</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LedIndicator" xml:space="preserve">
     <value>Indicador LED</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_MonoLedIndicator" xml:space="preserve">
     <value>Indicador LED monocromo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftRumble" xml:space="preserve">
     <value>Vibración izquierda</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightRumble" xml:space="preserve">
     <value>Vibración derecha</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftTriggerRumble" xml:space="preserve">
     <value>Vibración del gatillo izquierdo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightTriggerRumble" xml:space="preserve">
     <value>Vibración del gatillo derecho</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickView_Buttons" xml:space="preserve">
     <value>Botones</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickView_Axes" xml:space="preserve">
     <value>Ejes</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickView_Povs" xml:space="preserve">
     <value>POV</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargingPercent" xml:space="preserve">
     <value>Cargando al {0}%</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargedPercent" xml:space="preserve">
     <value>Carga completa ({0}%)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Charging" xml:space="preserve">
     <value>Cargando</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Charged" xml:space="preserve">
     <value>Carga completa</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_NoBattery" xml:space="preserve">
     <value>Sin batería</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Error" xml:space="preserve">
     <value>Error de batería</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Unknown" xml:space="preserve">
     <value>Estado de batería desconocido</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ToolTip" xml:space="preserve">
     <value>Batería del joystick: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpMode_Autonomous" xml:space="preserve">
     <value>Autónomo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_TeleOperated" xml:space="preserve">
     <value>Teleoperado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_Utility" xml:space="preserve">
     <value>Utilidad</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_Header" xml:space="preserve">
     <value>OpModes</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line next to the pane toggle.</comment>
   </data>
   <data name="Control_HideOpModes" xml:space="preserve">
     <value>Ocultar OpModes</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Control_ShowOpModes" xml:space="preserve">
     <value>Mostrar OpModes</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ExitDriverStation" xml:space="preserve">
     <value>Salir de Driver Station</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ExitQuestion" xml:space="preserve">
     <value>¿Salir?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ConfirmExit" xml:space="preserve">
     <value>Confirmar salida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_CancelExit" xml:space="preserve">
     <value>Cancelar salida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Reporting_OpenControlWindow" xml:space="preserve">
     <value>Abrir ventana de control</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Control_RenewDhcpLease" xml:space="preserve">
     <value>Renovar concesión DHCP</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_GeneralTab" xml:space="preserve">
     <value>General</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. The three Settings tabs share one row. Keep this tab name short.</comment>
   </data>
   <data name="Settings_MatchAndTimingTab" xml:space="preserve">
     <value>Partida y tiempos</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. The three Settings tabs share one row. Keep this tab name short.</comment>
   </data>
   <data name="Settings_MoreTab" xml:space="preserve">
     <value>Más</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. The three Settings tabs share one row. Keep this tab name short.</comment>
   </data>
   <data name="Settings_ForceEnglish" xml:space="preserve">
     <value>Usar inglés (Force English)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this switch label short and retain the English hint (Force English).</comment>
   </data>
   <data name="Settings_ForceEnglishRestart" xml:space="preserve">
     <value>Reinicia Driver Station para aplicar el cambio.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_TeamNumber" xml:space="preserve">
     <value>Número de equipo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
   <data name="Settings_NoRobotsFound" xml:space="preserve">
     <value>No se encontraron robots</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_TeamNumberRequired" xml:space="preserve">
     <value>Número de equipo obligatorio</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_SoundVolume" xml:space="preserve">
     <value>Volumen</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_AllowJoysticksInAuto" xml:space="preserve">
     <value>Permitir joysticks en modo autónomo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_EnableGamepadShortcuts" xml:space="preserve">
     <value>Activar atajos para asignar mandos</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_UseWiFiStaticAddress" xml:space="preserve">
     <value>Usar IP fija para Wi-Fi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_AutoEnableTeleop" xml:space="preserve">
     <value>Activar TeleOp automáticamente en partida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_AutoDisableWhenTimerEnds" xml:space="preserve">
     <value>Detener el modo autónomo al agotarse el tiempo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_WindowMode" xml:space="preserve">
     <value>Modo de ventana</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_Windowed" xml:space="preserve">
     <value>Ventana</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_Dock" xml:space="preserve">
     <value>Acoplada</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_Mini" xml:space="preserve">
     <value>Mini</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_GameData" xml:space="preserve">
     <value>Datos del juego</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
   <data name="Settings_EventName" xml:space="preserve">
     <value>Nombre del evento</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
   <data name="Settings_MatchNumber" xml:space="preserve">
     <value>Número de partida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
   <data name="Settings_ApplyMatchInfo" xml:space="preserve">
     <value>Aplicar datos</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this button label short enough to fit next to the match type selector.</comment>
   </data>
   <data name="Settings_MatchType" xml:space="preserve">
     <value>Tipo de partida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_MatchType_Practice" xml:space="preserve">
     <value>Práctica</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected match type visible in the dropdown.</comment>
   </data>
   <data name="Settings_MatchType_Qualification" xml:space="preserve">
     <value>Clasificación</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected match type visible in the dropdown.</comment>
   </data>
   <data name="Settings_MatchType_Playoff" xml:space="preserve">
     <value>Eliminatoria</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected match type visible in the dropdown.</comment>
   </data>
   <data name="Settings_MatchType_Test" xml:space="preserve">
     <value>Prueba</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected match type visible in the dropdown.</comment>
   </data>
   <data name="Settings_DisplayFontSize" xml:space="preserve">
     <value>Letra de pantalla</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Three font size labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_ConsoleFontSize" xml:space="preserve">
     <value>Letra de consola</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Three font size labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_AlertsFontSize" xml:space="preserve">
     <value>Letra de alertas</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Three font size labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_RestartRobotCode_1" xml:space="preserve">
     <value>Reiniciar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 1 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_RestartRobotCode_2" xml:space="preserve">
     <value>código del robot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 2 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_StopRobotCode_1" xml:space="preserve">
     <value>Detener</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 1 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_StopRobotCode_2" xml:space="preserve">
     <value>código del robot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 2 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_RebootRobot" xml:space="preserve">
     <value>Reiniciar Systemcore</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough for one of three buttons in a row.</comment>
   </data>
   <data name="Settings_ResetTimesToFtc_1" xml:space="preserve">
     <value>Restablecer</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 1 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_ResetTimesToFtc_2" xml:space="preserve">
     <value>tiempos de FTC</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 2 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_ResetTimesToFrc_1" xml:space="preserve">
     <value>Restablecer</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 1 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_ResetTimesToFrc_2" xml:space="preserve">
     <value>tiempos de FRC</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 2 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_AboutFirst_1" xml:space="preserve">
     <value>Acerca de FIRST</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 1 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_AboutFirst_2" xml:space="preserve">
     <value>Driver Station</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This is line 2 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_KeyboardShortcuts" xml:space="preserve">
     <value>Atajos de teclado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
   </data>
   <data name="Settings_StartDelay" xml:space="preserve">
     <value>Espera inicial</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_AutoTime" xml:space="preserve">
     <value>Autónomo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleDelay" xml:space="preserve">
     <value>Pausa Tele</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleTime" xml:space="preserve">
     <value>TeleOp</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_ShowDebugGraph" xml:space="preserve">
     <value>Mostrar gráfica de depuración</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_OpenLogViewer" xml:space="preserve">
     <value>Ver registros en el navegador</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_OpenLogsFolder" xml:space="preserve">
     <value>Abrir carpeta de registros</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_SetDeviceClock" xml:space="preserve">
     <value>Ajustar reloj</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DeviceTime" xml:space="preserve">
     <value>Hora del dispositivo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SystemSettings_Title" xml:space="preserve">
     <value>Ajustes del sistema</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_Title" xml:space="preserve">
     <value>Sincronizar ajustes</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ViewSettings" xml:space="preserve">
     <value>Ver ajustes de Systemcore</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ApplySettings" xml:space="preserve">
     <value>Conectar al Wi-Fi de Systemcore</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ApplySettingsConfirmation" xml:space="preserve">
     <value>Se usará la red Wi-Fi que Systemcore indicó por USB. ¿Continuar?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ForgetWifiNetworks" xml:space="preserve">
     <value>Olvidar redes Wi-Fi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworksForgotten" xml:space="preserve">
     <value>Se olvidaron las redes Wi-Fi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_SettingsSavedUnplugUsb" xml:space="preserve">
     <value>Conexión al Wi-Fi de Systemcore establecida. Desconecta el cable USB.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworkAlreadyConnectedFormat" xml:space="preserve">
     <value>Ya hay conexión a {0}.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworkNotInRangeFormat" xml:space="preserve">
     <value>La red Wi-Fi «{0}» de Systemcore está fuera de alcance.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiApSsidFormat" xml:space="preserve">
     <value>SSID del punto de acceso: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiApPasswordFormat" xml:space="preserve">
     <value>Contraseña del punto de acceso: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_FrequencyBandFormat" xml:space="preserve">
     <value>Banda de frecuencia: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ChannelWidthFormat" xml:space="preserve">
     <value>Ancho del canal: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ChannelFormat" xml:space="preserve">
     <value>Canal: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_CountryCodeFormat" xml:space="preserve">
     <value>Código de país: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_TeamNumberFormat" xml:space="preserve">
     <value>Número de equipo: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ChannelWidthMhzFormat" xml:space="preserve">
     <value>{0} MHz</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Title" xml:space="preserve">
     <value>Redes Wi-Fi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_Title" xml:space="preserve">
     <value>Ajustes de Wi-Fi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_CurrentNetwork" xml:space="preserve">
     <value>Red actual</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_Refresh" xml:space="preserve">
     <value>Actualizar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_Disconnected" xml:space="preserve">
     <value>Wi-Fi desconectado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ConnectedFormat" xml:space="preserve">
     <value>Conectado a {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ConnectedSignalFormat" xml:space="preserve">
     <value>Conectado a {0}. Señal: {1}%</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_RefreshTimedOut" xml:space="preserve">
     <value>Se agotó el tiempo para actualizar los datos de Wi-Fi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_RefreshFailedFormat" xml:space="preserve">
     <value>No se pudieron actualizar los datos de Wi-Fi. Detalles: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetWifiNetworks" xml:space="preserve">
     <value>Olvidar todas las redes Wi-Fi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetConfirmation" xml:space="preserve">
     <value>Se olvidarán todas las redes Wi-Fi guardadas en este dispositivo. ¿Continuar?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetTimedOut" xml:space="preserve">
     <value>Se agotó el tiempo para olvidar las redes Wi-Fi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetFailedFormat" xml:space="preserve">
     <value>No se pudieron olvidar las redes Wi-Fi. Detalles: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_WifiNetworksForgotten" xml:space="preserve">
     <value>Se olvidaron las redes Wi-Fi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_SyncSettingsOverUsb" xml:space="preserve">
     <value>Sincronizar ajustes por USB</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ConfigureWifi" xml:space="preserve">
     <value>Configurar Wi-Fi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_KnownWifiNetworks" xml:space="preserve">
     <value>Redes Wi-Fi conocidas</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Title" xml:space="preserve">
     <value>Redes Wi-Fi conocidas</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Refresh" xml:space="preserve">
     <value>Actualizar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_NoNetworks" xml:space="preserve">
     <value>No hay redes Wi-Fi conocidas al alcance.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Active" xml:space="preserve">
     <value>Activa</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Secured" xml:space="preserve">
     <value>Protegida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Open" xml:space="preserve">
     <value>Abierta</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_Activate" xml:space="preserve">
     <value>Conectar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
   </data>
   <data name="KnownWifiNetworks_Forget" xml:space="preserve">
     <value>Olvidar red</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
   </data>
   <data name="KnownWifiNetworks_LoadTimedOut" xml:space="preserve">
     <value>Se agotó el tiempo para cargar las redes Wi-Fi conocidas.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_LoadFailedFormat" xml:space="preserve">
     <value>No se pudieron cargar las redes Wi-Fi conocidas. Detalles: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ActivatingFormat" xml:space="preserve">
     <value>Conectando a {0}…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ActivatedFormat" xml:space="preserve">
     <value>Conectado a {0}.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ActivationTimedOut" xml:space="preserve">
     <value>Se agotó el tiempo para activar la conexión Wi-Fi guardada.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ActivationFailedFormat" xml:space="preserve">
     <value>No se pudo activar la conexión Wi-Fi guardada. Detalles: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgetConfirmationFormat" xml:space="preserve">
     <value>Se olvidará la conexión Wi-Fi guardada de {0} ({1}). ¿Continuar?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgettingFormat" xml:space="preserve">
     <value>Olvidando {0}…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgottenFormat" xml:space="preserve">
     <value>Se olvidó la conexión Wi-Fi de {0}.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgetTimedOut" xml:space="preserve">
     <value>Se agotó el tiempo para olvidar la conexión Wi-Fi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgetFailedFormat" xml:space="preserve">
     <value>No se pudo olvidar la conexión Wi-Fi. Detalles: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_RefreshNetworks" xml:space="preserve">
     <value>Actualizar redes</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_AvailableNetworks" xml:space="preserve">
     <value>Redes disponibles</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_NoNetworks" xml:space="preserve">
     <value>No se encontraron redes Wi-Fi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Ssid" xml:space="preserve">
     <value>SSID</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_SsidWatermark" xml:space="preserve">
     <value>Nombre de la red</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Password" xml:space="preserve">
     <value>Contraseña</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_PasswordWatermark" xml:space="preserve">
     <value>Vacío si la red es abierta</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Connect" xml:space="preserve">
     <value>Conectar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectConfirmationFormat" xml:space="preserve">
     <value>La conexión Wi-Fi cambiará a {0}. ¿Continuar?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Secured" xml:space="preserve">
     <value>Protegida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Open" xml:space="preserve">
     <value>Abierta</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_SignalPercentFormat" xml:space="preserve">
     <value>{0}%</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ScanTimedOut" xml:space="preserve">
     <value>Se agotó el tiempo para buscar redes Wi-Fi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ScanFailedFormat" xml:space="preserve">
     <value>No se pudieron buscar redes Wi-Fi. Detalles: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectingFormat" xml:space="preserve">
     <value>Conectando a {0}…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectedFormat" xml:space="preserve">
     <value>Conectado a {0}.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectionTimedOut" xml:space="preserve">
     <value>Se agotó el tiempo para conectarse al Wi-Fi.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectionFailedFormat" xml:space="preserve">
     <value>No se pudo establecer la conexión Wi-Fi. Detalles: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_Title" xml:space="preserve">
     <value>Reloj del dispositivo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_Date" xml:space="preserve">
     <value>Fecha</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_Time" xml:space="preserve">
     <value>Hora</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_TimeZone" xml:space="preserve">
     <value>Zona horaria</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetDeviceClock" xml:space="preserve">
     <value>Ajustar reloj</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SelectDateTime" xml:space="preserve">
     <value>Selecciona la fecha, la hora y la zona horaria antes de ajustar el reloj.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetConfirmationFormat" xml:space="preserve">
     <value>¿Ajustar el reloj del dispositivo a {0} en {1}?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetSuccessFormat" xml:space="preserve">
     <value>Reloj del dispositivo ajustado a {0} en {1}.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetTimedOut" xml:space="preserve">
     <value>Se agotó el tiempo para ajustar el reloj.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetFailedFormat" xml:space="preserve">
     <value>No se pudo ajustar el reloj del dispositivo. Detalles: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Confirmation_Title" xml:space="preserve">
     <value>Confirmar acción</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Confirmation_Cancel" xml:space="preserve">
     <value>Cancelar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Confirmation_Confirm" xml:space="preserve">
     <value>Confirmar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_ClearLogs" xml:space="preserve">
     <value>Borrar registros</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AlertsPage_PopOut" xml:space="preserve">
     <value>Abrir alertas en otra ventana</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisplayPage_PopOut" xml:space="preserve">
     <value>Abrir pantalla en otra ventana</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PopOut" xml:space="preserve">
     <value>Abrir consola en otra ventana</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotLogMessagesSkipped" xml:space="preserve">
     <value>[Driver Station omitió {0:N0} mensajes del registro del robot]</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogWindow_Title" xml:space="preserve">
     <value>Registro de consola</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisplayWindow_Title" xml:space="preserve">
     <value>Pantalla</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_WebServerApiKey" xml:space="preserve">
     <value>Clave de API del servidor web</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_WebServerApiKey_Tip" xml:space="preserve">
     <value>Necesaria para acceder al servidor web desde un navegador. Copia la clave en la interfaz web de Override Files.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_WebpageAvailableAt" xml:space="preserve">
     <value>Página web disponible en</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Leave room for the address on the same line.</comment>
   </data>
   <data name="Settings_EmbeddedWebpageLocation" xml:space="preserve">
     <value>Página web disponible en driverhub.local:6768</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_Locked" xml:space="preserve">
     <value>Bloqueado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="JoystickPage_GamepadIdentifiable" xml:space="preserve">
     <value>El mando tiene un identificador único</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_ExpandNames" xml:space="preserve">
     <value>Ampliar nombres</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_MoveUp" xml:space="preserve">
     <value>Subir</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_MoveDown" xml:space="preserve">
     <value>Bajar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_RenameGamepad" xml:space="preserve">
     <value>Cambiar nombre del mando</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_ResetGamepadName" xml:space="preserve">
     <value>Restablecer nombre del mando</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_GamepadName" xml:space="preserve">
     <value>Nombre del mando</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_SaveGamepadName" xml:space="preserve">
     <value>Guardar nombre del mando</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_CancelGamepadRename" xml:space="preserve">
     <value>Cancelar cambio de nombre</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ControlWindow_Title" xml:space="preserve">
     <value>Ventana de control</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ControlWindow_UdpAddress" xml:space="preserve">
     <value>Dirección UDP</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ControlWindow_HasTcpConnection" xml:space="preserve">
     <value>Conexión TCP establecida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ControlWindow_HasRobotCodeStarted" xml:space="preserve">
     <value>Código del robot iniciado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ControlWindow_HasRobotCodeReady" xml:space="preserve">
     <value>Código del robot listo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="App_AboutFirstDriverStation" xml:space="preserve">
     <value>Acerca de FIRST Driver Station</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="App_KeyboardShortcuts" xml:space="preserve">
     <value>Atajos de teclado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Title" xml:space="preserve">
     <value>Atajos de teclado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Description" xml:space="preserve">
     <value>FIRST Driver Station reconoce estos atajos de teclado incluso cuando la aplicación está en segundo plano.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Key" xml:space="preserve">
     <value>Tecla</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_Action" xml:space="preserve">
     <value>Acción</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Spacebar" xml:space="preserve">
     <value>Barra espaciadora</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_SpacebarDescription" xml:space="preserve">
     <value>Activa la parada de emergencia (E-Stop). Solo funciona si el robot está activo.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Backspace" xml:space="preserve">
     <value>Retroceso</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_BackspaceDescription" xml:space="preserve">
     <value>Activa la parada autónoma (A-Stop). En modo de partida, desactiva el robot durante el resto de la fase autónoma. En modo autónomo, desactiva el robot.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Enter" xml:space="preserve">
     <value>Intro</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_EnterDescription" xml:space="preserve">
     <value>Desactiva el robot. En modo de partida, también detiene la partida.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Enable" xml:space="preserve">
     <value>[ + ] + \</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_EnableDescription" xml:space="preserve">
     <value>Activa el robot. En modo de partida, inicia la partida.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_LeftControl" xml:space="preserve">
     <value>Ctrl izquierdo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_LeftControlDescription" xml:space="preserve">
     <value>Actualiza la lista de joysticks desde cualquier pantalla de la DS. Normalmente, la DS solo detecta nuevos joysticks cuando el robot está desactivado o la pantalla de mandos está abierta. En esa pantalla, la detección es continua.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_ResetEstop" xml:space="preserve">
     <value>Esc + I</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_ResetEstopDescription" xml:space="preserve">
     <value>Mantén pulsadas ambas teclas durante un segundo para restablecer la parada de emergencia (E-Stop).</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Control" xml:space="preserve">
     <value>Control</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Gamepads" xml:space="preserve">
     <value>Mandos</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Settings" xml:space="preserve">
     <value>Ajustes</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Reporting" xml:space="preserve">
     <value>Diagnóstico</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Graph" xml:space="preserve">
     <value>Gráfica</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Logs" xml:space="preserve">
     <value>Registros</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Display" xml:space="preserve">
     <value>Pantalla</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep both tab names visible when the OpModes pane is open.</comment>
   </data>
   <data name="Panel_Alerts" xml:space="preserve">
     <value>Alertas</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep both tab names visible when the OpModes pane is open.</comment>
   </data>
   <data name="Panel_DisplayAlerts" xml:space="preserve">
     <value>Pantalla y alertas</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AndroidControlPanel_ExpandTabPage" xml:space="preserve">
     <value>Ampliar pestaña</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AndroidControlPanel_CollapseTabPage" xml:space="preserve">
     <value>Contraer pestaña</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Camera" xml:space="preserve">
     <value>Cámara</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_Title" xml:space="preserve">
     <value>Cámaras disponibles</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_PopOut" xml:space="preserve">
     <value>Abrir cámara en otra ventana</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="CameraWindow_Title" xml:space="preserve">
     <value>Cámara</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_Refresh" xml:space="preserve">
     <value>Actualizar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_ViewCamera" xml:space="preserve">
     <value>Ver cámara</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_NoCameras" xml:space="preserve">
     <value>No se encontraron cámaras.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_SystemcoreUpdateRequired" xml:space="preserve">
     <value>Para cargar las cámaras se necesita una imagen más reciente de Systemcore.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusLoadingCameras" xml:space="preserve">
     <value>Cargando cámaras…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusSelectCamera" xml:space="preserve">
     <value>Selecciona una cámara para verla.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusFindingAddress" xml:space="preserve">
     <value>Buscando una dirección de cámara accesible…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_AddressLookupTimedOut" xml:space="preserve">
     <value>Se agotó el tiempo para buscar una dirección de cámara accesible.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_AddressLookupFailedFormat" xml:space="preserve">
     <value>No se pudo obtener la dirección de la cámara: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_NoReachableAddress" xml:space="preserve">
     <value>No se puede acceder a ninguna dirección de la cámara.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_NoRobotAddress" xml:space="preserve">
     <value>Conéctate a un robot para cargar las cámaras.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_RefreshTimedOut" xml:space="preserve">
     <value>Se agotó el tiempo para cargar las cámaras del robot.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_RefreshFailedFormat" xml:space="preserve">
     <value>No se pudieron cargar las cámaras del robot: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_NameFallbackFormat" xml:space="preserve">
     <value>Cámara {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_InstanceFormat" xml:space="preserve">
     <value>Instancia {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusRequestingFrame" xml:space="preserve">
     <value>Solicitando imagen…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusFrameReady" xml:space="preserve">
     <value>Imagen capturada. Pulsa «Nueva imagen» para actualizarla.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_FrameFailedFormat" xml:space="preserve">
     <value>No se pudo obtener una imagen de la cámara: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_FrameErrorTitle" xml:space="preserve">
     <value>Imagen no disponible</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_FrameRetryHint" xml:space="preserve">
     <value>Selecciona la imagen para volver a intentarlo.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_NewFrame" xml:space="preserve">
     <value>Nueva imagen</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_UnknownError" xml:space="preserve">
     <value>Error desconocido</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AStop" xml:space="preserve">
     <value>A-Stop</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Back" xml:space="preserve">
     <value>Atrás</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ExitTitle" xml:space="preserve">
     <value>¿Salir de Driver Station?</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ConfirmYes" xml:space="preserve">
     <value>Sí</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This also appears beside TCP in the device status panel. Keep it short.</comment>
   </data>
   <data name="Exit_CancelNo" xml:space="preserve">
     <value>No</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. This also appears beside TCP in the device status panel. Keep it short.</comment>
   </data>
   <data name="ExitButton_Tip" xml:space="preserve">
     <value>Salir</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_Title" xml:space="preserve">
     <value>FIRST Robot Simulator</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_File" xml:space="preserve">
     <value>Archivo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_OpenAlertsWindow" xml:space="preserve">
     <value>Abrir alertas</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_OpenConsoleWindow" xml:space="preserve">
     <value>Abrir consola</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_OpenOpModesWindow" xml:space="preserve">
     <value>Abrir OpModes</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_SoundTest" xml:space="preserve">
     <value>Probar sonido</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_Close" xml:space="preserve">
     <value>Cerrar FIRST Robot Simulator</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_Help" xml:space="preserve">
     <value>Ayuda</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_About" xml:space="preserve">
     <value>Acerca de FIRST Robot Simulator</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_Battery" xml:space="preserve">
     <value>Batería</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_Team" xml:space="preserve">
     <value>Equipo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_Location" xml:space="preserve">
     <value>Ubicación</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_ReceiveCount" xml:space="preserve">
     <value>Paquetes recibidos</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_GameData" xml:space="preserve">
     <value>Datos del juego</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this brief enough for the narrow FMS panel on the Driver Hub.</comment>
   </data>
   <data name="MainWindow_StartRobotCode" xml:space="preserve">
     <value>Iniciar código</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_StopRobotCode" xml:space="preserve">
     <value>Detener código</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this button label short enough to fit next to the icon on the Driver Hub.</comment>
   </data>
   <data name="CrashPage_CloseCrashLog" xml:space="preserve">
     <value>Cerrar registro</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this button label short enough to fit next to the icon on the Driver Hub.</comment>
   </data>
   <data name="CrashPage_PopOut" xml:space="preserve">
     <value>Abrir registro de fallos en otra ventana</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_SendTrace" xml:space="preserve">
     <value>Enviar traza</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_CrashProgram" xml:space="preserve">
     <value>Forzar fallo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="ConsoleWindow_Title" xml:space="preserve">
     <value>Consola del robot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Description" xml:space="preserve">
     <value>Envía líneas de consola y mensajes de error del robot a la Driver Station conectada, uno por uno o en lotes numerados.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Message" xml:space="preserve">
     <value>Mensaje de consola:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_ErrorDetails" xml:space="preserve">
     <value>Detalles del error:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_ErrorLocation" xml:space="preserve">
     <value>Ubicación del error:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_ErrorCode" xml:space="preserve">
     <value>Código de error:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_IsError" xml:space="preserve">
     <value>Error (si se desmarca, se envía un aviso)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_LineCount" xml:space="preserve">
     <value>Cantidad:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Delay" xml:space="preserve">
     <value>Intervalo por mensaje (ms):</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_SendLine" xml:space="preserve">
     <value>Enviar línea</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_StartSpam" xml:space="preserve">
     <value>Enviar lote de líneas</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_SendError" xml:space="preserve">
     <value>Enviar error</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_StartErrorSpam" xml:space="preserve">
     <value>Enviar lote de errores</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_StopSpam" xml:space="preserve">
     <value>Detener</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_LinesSent" xml:space="preserve">
     <value>mensajes enviados</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="AlertsWindow_Title" xml:space="preserve">
     <value>Alertas</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="CrashWindow_Title" xml:space="preserve">
     <value>Registro de fallos</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_ColGroup" xml:space="preserve">
     <value>Grupo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="Alerts_ColText" xml:space="preserve">
     <value>Texto</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_ColLevel" xml:space="preserve">
     <value>Nivel</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="Alerts_ColActive" xml:space="preserve">
     <value>Activa</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="Alerts_LabelGroup" xml:space="preserve">
     <value>Grupo:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_LabelText" xml:space="preserve">
     <value>Texto:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_LabelLevel" xml:space="preserve">
     <value>Nivel:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_LevelLow" xml:space="preserve">
     <value>Bajo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this level name short enough for the alert dropdown.</comment>
   </data>
   <data name="Alerts_LevelMedium" xml:space="preserve">
     <value>Medio</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this level name short enough for the alert dropdown.</comment>
   </data>
   <data name="Alerts_LevelHigh" xml:space="preserve">
     <value>Alto</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this level name short enough for the alert dropdown.</comment>
   </data>
   <data name="Alerts_Add" xml:space="preserve">
     <value>Añadir</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_Remove" xml:space="preserve">
     <value>Quitar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModesWindow_Title" xml:space="preserve">
     <value>OpModes</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_ColGroup" xml:space="preserve">
     <value>Grupo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColName" xml:space="preserve">
     <value>Nombre</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColDescription" xml:space="preserve">
     <value>Descripción</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_ColMode" xml:space="preserve">
     <value>Modo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColHash" xml:space="preserve">
     <value>Hash</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColForeground" xml:space="preserve">
     <value>Texto</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColBackground" xml:space="preserve">
     <value>Fondo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_LabelGroup" xml:space="preserve">
     <value>Grupo:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelName" xml:space="preserve">
     <value>Nombre:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelDescription" xml:space="preserve">
     <value>Descripción:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelMode" xml:space="preserve">
     <value>Modo:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelHash" xml:space="preserve">
     <value>Hash:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelForeground" xml:space="preserve">
     <value>Texto:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelBackground" xml:space="preserve">
     <value>Fondo:</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_Add" xml:space="preserve">
     <value>Añadir</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_Remove" xml:space="preserve">
     <value>Quitar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_SendOpModes" xml:space="preserve">
     <value>Enviar OpModes</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_Press" xml:space="preserve">
     <value>Pulsa la barra</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Spacebar" xml:space="preserve">
     <value>espaciadora</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Requesting" xml:space="preserve">
     <value>Solicitando</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_FmsLiteMode" xml:space="preserve">
     <value>modo FMS Lite</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_NoRadio" xml:space="preserve">
     <value>Radio sin</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_NoRobot" xml:space="preserve">
     <value>Robot sin</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Connection" xml:space="preserve">
     <value>conexión</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Communication" xml:space="preserve">
     <value>comunicación</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_UdpError" xml:space="preserve">
     <value>Error UDP</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_UdpErrorCodePrefix" xml:space="preserve">
     <value>Código </value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_No" xml:space="preserve">
     <value>Sin</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_RobotCode" xml:space="preserve">
     <value>código del robot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OnBotOverride" xml:space="preserve">
     <value>Control OnBot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_OverrideEnabled" xml:space="preserve">
     <value>OnBot activo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OverrideDisabled" xml:space="preserve">
     <value>OnBot inactivo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_DsEnabled" xml:space="preserve">
     <value>DS habilitada</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_DsDisabled" xml:space="preserve">
     <value>DS deshabilitada</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_DsEStopped" xml:space="preserve">
     <value>DS en E-Stop</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_WaitingFor" xml:space="preserve">
     <value>Esperando</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OpModes" xml:space="preserve">
     <value>OpModes</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_HeadRef" xml:space="preserve">
     <value>Árbitro principal</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_EStopped" xml:space="preserve">
     <value>activó E-Stop</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_ResetEStopTip" xml:space="preserve">
     <value>Mantén pulsadas Esc + I durante un segundo para restablecer el E-Stop</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_Emergency" xml:space="preserve">
     <value>Parada de</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Stopped" xml:space="preserve">
     <value>Detenido</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_RobotShowingEmergencyStopped1" xml:space="preserve">
     <value>Robot en E-Stop</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_RobotShowingEmergencyStopped2" xml:space="preserve">
     <value>Reinicia robot y DS</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Robot" xml:space="preserve">
     <value>Robot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_BrownedOut" xml:space="preserve">
     <value>con bajo voltaje</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Watchdog" xml:space="preserve">
     <value>Watchdog</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_NotFed" xml:space="preserve">
     <value>sin respuesta</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Select" xml:space="preserve">
     <value>Selecciona</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_MatchTimes" xml:space="preserve">
     <value>tiempos de partida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectUtility" xml:space="preserve">
     <value>Elige utilidad</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OpMode" xml:space="preserve">
     <value>(OpMode)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectAuto" xml:space="preserve">
     <value>Elige autónomo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectTeleop" xml:space="preserve">
     <value>Elige TeleOp</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Unknown" xml:space="preserve">
     <value>Estado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_State" xml:space="preserve">
     <value>desconocido</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Utility" xml:space="preserve">
     <value>Modo de utilidad</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Autonomous" xml:space="preserve">
     <value>Autónomo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_TeleOperated" xml:space="preserve">
     <value>Teleoperado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Enabled" xml:space="preserve">
     <value>Activado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Disabled" xml:space="preserve">
     <value>Desactivado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Bypassed" xml:space="preserve">
     <value>Omitido</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Countdown" xml:space="preserve">
     <value>Cuenta atrás</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Waiting" xml:space="preserve">
     <value>En espera</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this short enough for both the enable button and the robot status display.</comment>
   </data>
   <data name="About_TitleFormat" xml:space="preserve">
     <value>Acerca de {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="About_LicenseTitle" xml:space="preserve">
     <value>Licencia</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="About_ThirdPartyLicensesTitle" xml:space="preserve">
     <value>Licencias de terceros</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_NoPageSelected" xml:space="preserve">
     <value>Ninguna página seleccionada</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Status_NoFms" xml:space="preserve">
     <value>Sin FMS</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this indicator short so the text stays readable when scaled down.</comment>
   </data>
   <data name="Control_Tele" xml:space="preserve">
     <value>Tele</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Auto" xml:space="preserve">
     <value>Auto</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Util" xml:space="preserve">
     <value>Util.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Match" xml:space="preserve">
     <value>Partida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Simulation" xml:space="preserve">
     <value>Simulación</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the address status on one line.</comment>
   </data>
   <data name="Control_UnknownIp" xml:space="preserve">
     <value>IP: desconocida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the address status on one line.</comment>
   </data>
   <data name="Control_NotReady" xml:space="preserve">
     <value>No disponible</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_EnableTele" xml:space="preserve">
     <value>Activar Tele</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Enable" xml:space="preserve">
     <value>Activar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Enabled" xml:space="preserve">
     <value>Activo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Disabled" xml:space="preserve">
     <value>Inactivo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Abort" xml:space="preserve">
     <value>Cancelar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Disable" xml:space="preserve">
     <value>Desactivar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="OpMode_Bypass" xml:space="preserve">
     <value>Omitir (sin activar)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_BypassDescription" xml:space="preserve">
     <value>Omite la fase autónoma sin enviar una señal de activación ni un OpMode.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_EmergencyStopped" xml:space="preserve">
     <value>emergencia</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DisableWifi" xml:space="preserve">
     <value>Desactiva el Wi-Fi</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_PayloadCrc" xml:space="preserve">
     <value>CRC de datos</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_HeaderCrc" xml:space="preserve">
     <value>CRC de cabecera</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_BadVersion" xml:space="preserve">
     <value>Versión incorrecta</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_MultipleDs" xml:space="preserve">
     <value>Varias DS</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_WriteFailure" xml:space="preserve">
     <value>Error de escritura</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DsBadVersion" xml:space="preserve">
     <value>Versión DS errónea</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DsPayloadCrc" xml:space="preserve">
     <value>CRC de datos de DS</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DsHeaderCrc" xml:space="preserve">
     <value>CRC de cabecera DS</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="Plot_LostPackets" xml:space="preserve">
     <value>Pérdidas</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_Delay" xml:space="preserve">
     <value>Retardo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_LoopDelta" xml:space="preserve">
     <value>Ciclo D</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_UiLoopDelta" xml:space="preserve">
     <value>IU D</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_Loop" xml:space="preserve">
     <value>Ciclo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_UiLoop" xml:space="preserve">
     <value>IU</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DashboardYearFormat" xml:space="preserve">
     <value>Panel (año: {0})</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Leave room for the dashboard selector next to the year.</comment>
   </data>
   <data name="Settings_DashboardNone" xml:space="preserve">
     <value>Ninguno</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DashboardLaunchFailedFormat" xml:space="preserve">
     <value>No se pudo abrir el panel {0} con {1}: {2}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Unknown" xml:space="preserve">
     <value>Desconocido</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Version_Unknown" xml:space="preserve">
     <value>Desconocida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_NameFormat" xml:space="preserve">
     <value>Nombre: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_SerialFormat" xml:space="preserve">
     <value>Serie: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_JoystickTypeFormat" xml:space="preserve">
     <value>Tipo de joystick: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_GamepadTypeFormat" xml:space="preserve">
     <value>Tipo de mando: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_OutputsFormat" xml:space="preserve">
     <value>Salidas: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_TypeFormat" xml:space="preserve">
     <value>Tipo: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_PathFormat" xml:space="preserve">
     <value>Ruta: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_MappingFormat" xml:space="preserve">
     <value>Asignación: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_Empty" xml:space="preserve">
     <value>Vacío</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_Gamepad" xml:space="preserve">
     <value>Mando</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_EmergencyStopped" xml:space="preserve">
     <value>PARADA DE EMERGENCIA</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep this status on one line in the simulator.</comment>
   </data>
   <data name="LogPage_Warning" xml:space="preserve">
     <value>Aviso</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Keyboard_Space" xml:space="preserve">
     <value>Espacio</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Keyboard_CapsOn" xml:space="preserve">
     <value>SÍ</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_CorrectStation" xml:space="preserve">
     <value>Estación correcta</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_UnknownStation" xml:space="preserve">
     <value>Estación desconocida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_MoveToFormat" xml:space="preserve">
     <value>Ve a {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_Waiting" xml:space="preserve">
     <value>Esperando…</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_InvalidTeam" xml:space="preserve">
     <value>Número de equipo no válido</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_UnexpectedStatus" xml:space="preserve">
     <value>Estado inesperado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_UnsupportedVersionFormat" xml:space="preserve">
     <value>Se recibió un paquete UDP del FMS con una versión de comunicación no compatible ({0}).</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceStatus_BatteryFormat" xml:space="preserve">
     <value>BAT: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated] Fixed width. Keep the battery reading on one line, including the percentage.</comment>
   </data>
   <data name="LogPage_Error" xml:space="preserve">
     <value>Error</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PingResult" xml:space="preserve">
     <value>Resultado del ping: </value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_Good" xml:space="preserve">
     <value>Correcto</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_Bad" xml:space="preserve">
     <value>Fallido</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotRadio" xml:space="preserve">
     <value>Radio del robot (.1)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_FieldAp" xml:space="preserve">
     <value>Punto de acceso del campo (.4)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotWifi" xml:space="preserve">
     <value>Wi-Fi del robot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotUsb" xml:space="preserve">
     <value>USB del robot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PreferencesNoPath" xml:space="preserve">
     <value>No se guardaron las preferencias porque no hay una ruta segura definida.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PreferencesFailedFormat" xml:space="preserve">
     <value>No se pudieron guardar las preferencias: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_OpenFolderFailedFormat" xml:space="preserve">
     <value>No se pudo abrir la carpeta de registros {0}: {1}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_OpenFolderRejected" xml:space="preserve">
     <value>el sistema operativo rechazó la solicitud.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_DisableReasonFormat" xml:space="preserve">
     <value>Motivo de desactivación: {0}</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_Button" xml:space="preserve">
     <value>botón de desactivación</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_RestartCodeButton" xml:space="preserve">
     <value>reinicio del código</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_RebootButton" xml:space="preserve">
     <value>reinicio del sistema</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_ModeSwitch" xml:space="preserve">
     <value>cambio de modo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_Keyboard" xml:space="preserve">
     <value>teclado</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_EStopped" xml:space="preserve">
     <value>parada de emergencia (E-Stop)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_FmsConnected" xml:space="preserve">
     <value>conexión al FMS</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_FmsDisconnected" xml:space="preserve">
     <value>desconexión del FMS</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_MatchEnded" xml:space="preserve">
     <value>fin de la partida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_MatchPhaseSwitch" xml:space="preserve">
     <value>cambio de fase de la partida</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_RobotRequest" xml:space="preserve">
     <value>solicitud del robot</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_AStopped" xml:space="preserve">
     <value>parada autónoma (A-Stop)</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_GameBar" xml:space="preserve">
     <value>Game Bar</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_AutoTimerExpired" xml:space="preserve">
     <value>fin del tiempo autónomo</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_StopCodeButton" xml:space="preserve">
     <value>detención del código</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_SimulationConnected" xml:space="preserve">
     <value>conexión al simulador</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_SimulationDisconnected" xml:space="preserve">
     <value>desconexión del simulador</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftStick" xml:space="preserve">
     <value>Palanca izq.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightStick" xml:space="preserve">
     <value>Palanca der.</value>
-    <comment>AI-generated. Remove this comment after verifying the translation.</comment>
+    <comment>[AI-generated]</comment>
   </data>
 </root>
