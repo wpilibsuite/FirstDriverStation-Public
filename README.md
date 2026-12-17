@@ -67,3 +67,20 @@ If you speak [Spanish](translations/Lang.es.resx), [Hebrew](translations/Lang.he
 1. Find an entry marked `[AI-generated]` in your language file. Compare it with the entry of the same name in [English](translations/Lang.resx).
 2. Check that the translation is accurate and sounds natural in context. If needed, edit the `<value>` text. Keep the resource name and any placeholders such as `{0}` intact.
 3. Once you've verified an entry, remove `[AI-generated]` even if the wording was already correct. Keep any layout guidance in the same `<comment>`. If the marker was the entire comment, delete the `<comment>` line.
+
+### Compare translations by key
+
+From the repository root, run the following command with Python 3. Replace `Panel_Settings` with the exact, case-sensitive `name` of a `<data>` entry.
+
+```sh
+python3 translations/lookup.py Panel_Settings
+```
+
+```text
+en  Settings
+es  Ajustes
+he  הגדרות
+tr  Ayarlar
+```
+
+The script shows English first, followed by each `Lang.*.resx` file in the `translations` folder. A language shows `<missing>` if its file lacks the key.
