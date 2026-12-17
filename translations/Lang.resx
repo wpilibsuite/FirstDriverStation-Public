@@ -1,0 +1,1620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ClickToExit" xml:space="preserve">
+    <value>Click to Exit</value>
+  </data>
+  <data name="AppInitializationError_Message" xml:space="preserve">
+    <value>The app failed to initialize properly. This often happens due to an existing instance of a Driver Station running. Below is the actual error message.</value>
+  </data>
+  <data name="About_BuiltWith" xml:space="preserve">
+    <value>This product is built with the support of WPI and FIRST.</value>
+  </data>
+  <data name="About_ThirdPartyLicenses" xml:space="preserve">
+    <value>Extra Licenses</value>
+  </data>
+  <data name="About_AppLicense" xml:space="preserve">
+    <value>App License</value>
+  </data>
+  <data name="MissingInstructionsError_Message" xml:space="preserve">
+    <value>Your CPU is too old to run this application, and is missing critical instructions.</value>
+  </data>
+  <data name="KeyboardPermissionError_Message" xml:space="preserve">
+    <value>Error: Input Monitoring Permissions for FIRST Driver Station not granted. These permissions must be granted to enable global keyboard hooks. Please refer to the documentation on how to grant the necessary permissions for keyboard input to work properly, or click yes the next time the prompt appears.</value>
+  </data>
+  <data name="KeyboardMissingError_Message1" xml:space="preserve">
+    <value>The keyboard is missing. Please ensure a keyboard is connected and try again. Note that some virtual machines may not support keyboard input, and are not supported.</value>
+  </data>
+  <data name="KeyboardMissingError_Message2" xml:space="preserve">
+    <value>You likely need to make the executable be a part of the input group. You can do this by running the following commands</value>
+  </data>
+  <data name="AspNetPortInUseError_Message" xml:space="preserve">
+    <value>Error: The port required by the ASP.NET server (6768) is already in use. Please ensure no other instances of the Driver Station or other applications are using this port.</value>
+  </data>
+  <data name="ShuttingDown" xml:space="preserve">
+    <value>Shutting down... Please wait.</value>
+  </data>
+  <data name="WaitingForConnection" xml:space="preserve">
+    <value>Waiting for Connection</value>
+  </data>
+  <data name="Startup_NotSupported" xml:space="preserve">
+    <value>This application does not support the roboRIO or Control Hub.</value>
+  </data>
+  <data name="Startup_NoFms" xml:space="preserve">
+    <value>This Operating System does not support being used for official Competition Matches. See the Game Manual for legal operating systems and devices.</value>
+  </data>
+  <data name="Startup_EStop" xml:space="preserve">
+    <value>The spacebar is your Emergency Stop. Please press it to verify functionality.</value>
+  </data>
+  <data name="Versions" xml:space="preserve">
+    <value>Versions</value>
+  </data>
+  <data name="AcceptFmsLiteMode" xml:space="preserve">
+    <value>Accept FMS Lite Mode</value>
+  </data>
+  <data name="FmsConnected" xml:space="preserve">
+    <value>FMS Connected</value>
+  </data>
+  <data name="PleaseFmsLiteMode" xml:space="preserve">
+    <value>Please accept FMS Lite Mode to enable robot control. Your E-Stop and A-Stops will be controlled by the DS.</value>
+  </data>
+  <data name="AllianceStation" xml:space="preserve">
+    <value>Alliance Station</value>
+  </data>
+  <data name="AllianceStation_Red1" xml:space="preserve">
+    <value>Red 1</value>
+  </data>
+  <data name="AllianceStation_Red2" xml:space="preserve">
+    <value>Red 2</value>
+  </data>
+  <data name="AllianceStation_Red3" xml:space="preserve">
+    <value>Red 3</value>
+  </data>
+  <data name="AllianceStation_Blue1" xml:space="preserve">
+    <value>Blue 1</value>
+  </data>
+  <data name="AllianceStation_Blue2" xml:space="preserve">
+    <value>Blue 2</value>
+  </data>
+  <data name="AllianceStation_Blue3" xml:space="preserve">
+    <value>Blue 3</value>
+  </data>
+  <data name="MatchTimeRemaining" xml:space="preserve">
+    <value>Match Time Remaining</value>
+  </data>
+  <data name="DeviceStatus_Can" xml:space="preserve">
+    <value>CAN:</value>
+  </data>
+  <data name="DeviceStatus_Ds" xml:space="preserve">
+    <value>DS:</value>
+  </data>
+  <data name="DeviceStatus_Fms" xml:space="preserve">
+    <value>FMS:</value>
+  </data>
+  <data name="Battery_Percent" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="DsBattery_NotAvailable" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="DsBattery_ToolTip" xml:space="preserve">
+    <value>DS battery: {0}</value>
+  </data>
+  <data name="Wireless_StatusDisconnected" xml:space="preserve">
+    <value>Wi-Fi disconnected</value>
+  </data>
+  <data name="Wireless_StatusConnected" xml:space="preserve">
+    <value>Wi-Fi connected</value>
+  </data>
+  <data name="Wireless_StatusConnectedSignalFormat" xml:space="preserve">
+    <value>Wi-Fi connected: {0}% signal</value>
+  </data>
+  <data name="Wireless_StatusConnectedSsidFormat" xml:space="preserve">
+    <value>Wi-Fi connected to {0}</value>
+  </data>
+  <data name="Wireless_StatusConnectedSsidSignalFormat" xml:space="preserve">
+    <value>Wi-Fi connected to {0}: {1}% signal</value>
+  </data>
+  <data name="DeviceStatus_CpuNA" xml:space="preserve">
+    <value>CPU: N/A</value>
+  </data>
+  <data name="Comms_ConnectionStatus" xml:space="preserve">
+    <value>Connection Status (UDP/TCP)</value>
+  </data>
+  <data name="Comms_RobotCodeStatus" xml:space="preserve">
+    <value>Robot Code Status (Started/Running)</value>
+  </data>
+  <data name="Comms_GamepadStatus" xml:space="preserve">
+    <value>Gamepad Connection Status</value>
+  </data>
+  <data name="Ping_Radio" xml:space="preserve">
+    <value>Radio Ping</value>
+  </data>
+  <data name="Ping_Robot" xml:space="preserve">
+    <value>Robot Ping</value>
+  </data>
+  <data name="Ping_RobotWiFi" xml:space="preserve">
+    <value>Robot Wi-Fi Ping</value>
+  </data>
+  <data name="Ping_Fms" xml:space="preserve">
+    <value>FMS Ping; white dot indicates UDP received</value>
+  </data>
+  <data name="Ping_Ds" xml:space="preserve">
+    <value>DS</value>
+  </data>
+  <data name="Ping_DsNoTeam" xml:space="preserve">
+    <value>DS (Please Set Team Number)</value>
+  </data>
+  <data name="Gamepad_DPadUp" xml:space="preserve">
+    <value>DPad Up</value>
+  </data>
+  <data name="Gamepad_DPadDown" xml:space="preserve">
+    <value>DPad Down</value>
+  </data>
+  <data name="Gamepad_DPadLeft" xml:space="preserve">
+    <value>DPad Left</value>
+  </data>
+  <data name="Gamepad_DPadRight" xml:space="preserve">
+    <value>DPad Right</value>
+  </data>
+  <data name="Gamepad_FaceUp" xml:space="preserve">
+    <value>Face Up</value>
+  </data>
+  <data name="Gamepad_FaceDown" xml:space="preserve">
+    <value>Face Down</value>
+  </data>
+  <data name="Gamepad_FaceLeft" xml:space="preserve">
+    <value>Face Left</value>
+  </data>
+  <data name="Gamepad_FaceRight" xml:space="preserve">
+    <value>Face Right</value>
+  </data>
+  <data name="Gamepad_Back" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Gamepad_Guide" xml:space="preserve">
+    <value>Guide</value>
+  </data>
+  <data name="Gamepad_Start" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="Gamepad_Touchpad" xml:space="preserve">
+    <value>Touchpad</value>
+  </data>
+  <data name="Gamepad_LeftBumper" xml:space="preserve">
+    <value>Left Bumper</value>
+  </data>
+  <data name="Gamepad_LeftTrigger" xml:space="preserve">
+    <value>Left Trigger</value>
+  </data>
+  <data name="Gamepad_RightBumper" xml:space="preserve">
+    <value>Right Bumper</value>
+  </data>
+  <data name="Gamepad_RightTrigger" xml:space="preserve">
+    <value>Right Trigger</value>
+  </data>
+  <data name="Gamepad_LeftPaddle1" xml:space="preserve">
+    <value>Left Paddle 1</value>
+  </data>
+  <data name="Gamepad_LeftPaddle2" xml:space="preserve">
+    <value>Left Paddle 2</value>
+  </data>
+  <data name="Gamepad_RightPaddle1" xml:space="preserve">
+    <value>Right Paddle 1</value>
+  </data>
+  <data name="Gamepad_RightPaddle2" xml:space="preserve">
+    <value>Right Paddle 2</value>
+  </data>
+  <data name="Gamepad_Misc1" xml:space="preserve">
+    <value>Misc 1</value>
+  </data>
+  <data name="Gamepad_Misc2" xml:space="preserve">
+    <value>Misc 2</value>
+  </data>
+  <data name="Gamepad_Misc3" xml:space="preserve">
+    <value>Misc 3</value>
+  </data>
+  <data name="Gamepad_Misc4" xml:space="preserve">
+    <value>Misc 4</value>
+  </data>
+  <data name="Gamepad_Misc5" xml:space="preserve">
+    <value>Misc 5</value>
+  </data>
+  <data name="Gamepad_Misc6" xml:space="preserve">
+    <value>Misc 6</value>
+  </data>
+  <data name="Gamepad_LedIndicator" xml:space="preserve">
+    <value>LED Indicator</value>
+  </data>
+  <data name="Gamepad_MonoLedIndicator" xml:space="preserve">
+    <value>Mono LED Indicator</value>
+  </data>
+  <data name="Gamepad_LeftRumble" xml:space="preserve">
+    <value>Left Rumble</value>
+  </data>
+  <data name="Gamepad_RightRumble" xml:space="preserve">
+    <value>Right Rumble</value>
+  </data>
+  <data name="Gamepad_LeftTriggerRumble" xml:space="preserve">
+    <value>Left Trigger Rumble</value>
+  </data>
+  <data name="Gamepad_RightTriggerRumble" xml:space="preserve">
+    <value>Right Trigger Rumble</value>
+  </data>
+  <data name="JoystickView_Buttons" xml:space="preserve">
+    <value>Buttons</value>
+  </data>
+  <data name="JoystickView_Axes" xml:space="preserve">
+    <value>Axes</value>
+  </data>
+  <data name="JoystickView_Povs" xml:space="preserve">
+    <value>POVs</value>
+  </data>
+  <data name="JoystickBattery_ChargingPercent" xml:space="preserve">
+    <value>Charging {0}%</value>
+  </data>
+  <data name="JoystickBattery_ChargedPercent" xml:space="preserve">
+    <value>Charged {0}%</value>
+  </data>
+  <data name="JoystickBattery_Charging" xml:space="preserve">
+    <value>Charging</value>
+  </data>
+  <data name="JoystickBattery_Charged" xml:space="preserve">
+    <value>Charged</value>
+  </data>
+  <data name="JoystickBattery_NoBattery" xml:space="preserve">
+    <value>No battery</value>
+  </data>
+  <data name="JoystickBattery_Error" xml:space="preserve">
+    <value>Battery error</value>
+  </data>
+  <data name="JoystickBattery_Unknown" xml:space="preserve">
+    <value>Battery unknown</value>
+  </data>
+  <data name="JoystickBattery_ToolTip" xml:space="preserve">
+    <value>Joystick battery: {0}</value>
+  </data>
+  <data name="OpMode_Autonomous" xml:space="preserve">
+    <value>Autonomous</value>
+  </data>
+  <data name="OpMode_TeleOperated" xml:space="preserve">
+    <value>TeleOperated</value>
+  </data>
+  <data name="OpMode_Utility" xml:space="preserve">
+    <value>Utility</value>
+  </data>
+  <data name="OpMode_Header" xml:space="preserve">
+    <value>OpModes</value>
+  </data>
+  <data name="Control_HideOpModes" xml:space="preserve">
+    <value>Hide OpModes</value>
+  </data>
+  <data name="Control_ShowOpModes" xml:space="preserve">
+    <value>Show OpModes</value>
+  </data>
+  <data name="Exit_ExitDriverStation" xml:space="preserve">
+    <value>Exit Driver Station</value>
+  </data>
+  <data name="Exit_ExitQuestion" xml:space="preserve">
+    <value>Exit?</value>
+  </data>
+  <data name="Exit_ConfirmExit" xml:space="preserve">
+    <value>Confirm Exit</value>
+  </data>
+  <data name="Exit_CancelExit" xml:space="preserve">
+    <value>Cancel Exit</value>
+  </data>
+  <data name="Reporting_OpenControlWindow" xml:space="preserve">
+    <value>Open Control Window</value>
+  </data>
+  <data name="Control_RenewDhcpLease" xml:space="preserve">
+    <value>Renew DHCP Lease</value>
+  </data>
+  <data name="Settings_GeneralTab" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="Settings_MatchAndTimingTab" xml:space="preserve">
+    <value>Match &amp; Timing</value>
+  </data>
+  <data name="Settings_MoreTab" xml:space="preserve">
+    <value>More</value>
+  </data>
+  <data name="Settings_ForceEnglish" xml:space="preserve">
+    <value>Display language (Force English)</value>
+  </data>
+  <data name="Settings_ForceEnglishRestart" xml:space="preserve">
+    <value>Restart Driver Station to apply the change.</value>
+  </data>
+  <data name="Settings_TeamNumber" xml:space="preserve">
+    <value>Team Number</value>
+  </data>
+  <data name="Settings_NoRobotsFound" xml:space="preserve">
+    <value>No robots found</value>
+  </data>
+  <data name="Settings_TeamNumberRequired" xml:space="preserve">
+    <value>Team Number Required</value>
+  </data>
+  <data name="Settings_SoundVolume" xml:space="preserve">
+    <value>Sound Volume</value>
+  </data>
+  <data name="Settings_AllowJoysticksInAuto" xml:space="preserve">
+    <value>Allow Joysticks in Auto</value>
+  </data>
+  <data name="Settings_EnableGamepadShortcuts" xml:space="preserve">
+    <value>Enable Gamepad Slot Shortcuts</value>
+  </data>
+  <data name="Settings_UseWiFiStaticAddress" xml:space="preserve">
+    <value>Use WiFi Static Address</value>
+  </data>
+  <data name="Settings_AutoEnableTeleop" xml:space="preserve">
+    <value>Automatically Enable Teleop In Match Mode</value>
+  </data>
+  <data name="Settings_AutoDisableWhenTimerEnds" xml:space="preserve">
+    <value>Disable Auto When Timer Ends</value>
+  </data>
+  <data name="Settings_WindowMode" xml:space="preserve">
+    <value>Window Mode</value>
+  </data>
+  <data name="Settings_Windowed" xml:space="preserve">
+    <value>Windowed</value>
+  </data>
+  <data name="Settings_Dock" xml:space="preserve">
+    <value>Dock</value>
+  </data>
+  <data name="Settings_Mini" xml:space="preserve">
+    <value>Mini</value>
+  </data>
+  <data name="Settings_GameData" xml:space="preserve">
+    <value>Game Data</value>
+  </data>
+  <data name="Settings_EventName" xml:space="preserve">
+    <value>Event Name</value>
+  </data>
+  <data name="Settings_MatchNumber" xml:space="preserve">
+    <value>Match Number</value>
+  </data>
+  <data name="Settings_ApplyMatchInfo" xml:space="preserve">
+    <value>Apply Match Info</value>
+  </data>
+  <data name="Settings_MatchType" xml:space="preserve">
+    <value>Match Type</value>
+  </data>
+  <data name="Settings_MatchType_Practice" xml:space="preserve">
+    <value>Practice</value>
+  </data>
+  <data name="Settings_MatchType_Qualification" xml:space="preserve">
+    <value>Qualification</value>
+  </data>
+  <data name="Settings_MatchType_Playoff" xml:space="preserve">
+    <value>Playoff</value>
+  </data>
+  <data name="Settings_MatchType_Test" xml:space="preserve">
+    <value>Test</value>
+  </data>
+  <data name="Settings_DisplayFontSize" xml:space="preserve">
+    <value>Display Font Size</value>
+  </data>
+  <data name="Settings_ConsoleFontSize" xml:space="preserve">
+    <value>Console Font Size</value>
+  </data>
+  <data name="Settings_AlertsFontSize" xml:space="preserve">
+    <value>Alerts Font Size</value>
+  </data>
+  <data name="Settings_RestartRobotCode_1" xml:space="preserve">
+    <value>Restart</value>
+  </data>
+  <data name="Settings_RestartRobotCode_2" xml:space="preserve">
+    <value>Robot Code</value>
+  </data>
+  <data name="Settings_StopRobotCode_1" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="Settings_StopRobotCode_2" xml:space="preserve">
+    <value>Robot Code</value>
+  </data>
+  <data name="Settings_RebootRobot" xml:space="preserve">
+    <value>Reboot Systemcore</value>
+  </data>
+  <data name="Settings_ResetTimesToFtc_1" xml:space="preserve">
+    <value>Reset Times</value>
+  </data>
+  <data name="Settings_ResetTimesToFtc_2" xml:space="preserve">
+    <value>To FTC</value>
+  </data>
+  <data name="Settings_ResetTimesToFrc_1" xml:space="preserve">
+    <value>Reset Times</value>
+  </data>
+  <data name="Settings_ResetTimesToFrc_2" xml:space="preserve">
+    <value>To FRC</value>
+  </data>
+  <data name="Settings_AboutFirst_1" xml:space="preserve">
+    <value>About FIRST</value>
+  </data>
+  <data name="Settings_AboutFirst_2" xml:space="preserve">
+    <value>Driver Station</value>
+  </data>
+  <data name="Settings_KeyboardShortcuts" xml:space="preserve">
+    <value>Keyboard Shortcuts</value>
+  </data>
+  <data name="Settings_StartDelay" xml:space="preserve">
+    <value>Start Delay</value>
+  </data>
+  <data name="Settings_AutoTime" xml:space="preserve">
+    <value>Auto Time</value>
+  </data>
+  <data name="Settings_TeleDelay" xml:space="preserve">
+    <value>Tele Delay</value>
+  </data>
+  <data name="Settings_TeleTime" xml:space="preserve">
+    <value>Tele Time</value>
+  </data>
+  <data name="Settings_ShowDebugGraph" xml:space="preserve">
+    <value>Show Debug Graph</value>
+  </data>
+  <data name="Settings_OpenLogViewer" xml:space="preserve">
+    <value>Open Log Viewer In Browser</value>
+  </data>
+  <data name="Settings_OpenLogsFolder" xml:space="preserve">
+    <value>Open Logs Folder</value>
+  </data>
+  <data name="Settings_SetDeviceClock" xml:space="preserve">
+    <value>Set Device Clock</value>
+  </data>
+  <data name="Settings_DeviceTime" xml:space="preserve">
+    <value>Device Time</value>
+  </data>
+  <data name="SystemSettings_Title" xml:space="preserve">
+    <value>System Settings</value>
+  </data>
+  <data name="SettingsSync_Title" xml:space="preserve">
+    <value>Settings Sync</value>
+  </data>
+  <data name="SettingsSync_ViewSettings" xml:space="preserve">
+    <value>View Settings from Systemcore</value>
+  </data>
+  <data name="SettingsSync_ApplySettings" xml:space="preserve">
+    <value>Connect to Systemcore Wi-Fi</value>
+  </data>
+  <data name="SettingsSync_ApplySettingsConfirmation" xml:space="preserve">
+    <value>This will connect to the Wi-Fi network read from Systemcore over USB. Continue?</value>
+  </data>
+  <data name="SettingsSync_ForgetWifiNetworks" xml:space="preserve">
+    <value>Forget Wi-Fi Networks</value>
+  </data>
+  <data name="SettingsSync_WifiNetworksForgotten" xml:space="preserve">
+    <value>Wi-Fi networks forgotten.</value>
+  </data>
+  <data name="SettingsSync_SettingsSavedUnplugUsb" xml:space="preserve">
+    <value>Connected to Systemcore Wi-Fi. Unplug USB.</value>
+  </data>
+  <data name="SettingsSync_WifiNetworkAlreadyConnectedFormat" xml:space="preserve">
+    <value>Already connected to {0}.</value>
+  </data>
+  <data name="SettingsSync_WifiNetworkNotInRangeFormat" xml:space="preserve">
+    <value>Systemcore Wi-Fi network '{0}' is not in range.</value>
+  </data>
+  <data name="SettingsSync_WifiApSsidFormat" xml:space="preserve">
+    <value>Wi-Fi AP SSID: {0}</value>
+  </data>
+  <data name="SettingsSync_WifiApPasswordFormat" xml:space="preserve">
+    <value>Wi-Fi AP Password: {0}</value>
+  </data>
+  <data name="SettingsSync_FrequencyBandFormat" xml:space="preserve">
+    <value>Frequency Band: {0}</value>
+  </data>
+  <data name="SettingsSync_ChannelWidthFormat" xml:space="preserve">
+    <value>Channel Width: {0}</value>
+  </data>
+  <data name="SettingsSync_ChannelFormat" xml:space="preserve">
+    <value>Channel: {0}</value>
+  </data>
+  <data name="SettingsSync_CountryCodeFormat" xml:space="preserve">
+    <value>Country Code: {0}</value>
+  </data>
+  <data name="SettingsSync_TeamNumberFormat" xml:space="preserve">
+    <value>Team Number: {0}</value>
+  </data>
+  <data name="SettingsSync_ChannelWidthMhzFormat" xml:space="preserve">
+    <value>{0} MHz</value>
+  </data>
+  <data name="WifiSettings_Title" xml:space="preserve">
+    <value>Wi-Fi Networks</value>
+  </data>
+  <data name="WifiInformation_Title" xml:space="preserve">
+    <value>WiFi Setup</value>
+  </data>
+  <data name="WifiInformation_CurrentNetwork" xml:space="preserve">
+    <value>Current Network</value>
+  </data>
+  <data name="WifiInformation_Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="WifiInformation_Disconnected" xml:space="preserve">
+    <value>Wi-Fi disconnected</value>
+  </data>
+  <data name="WifiInformation_ConnectedFormat" xml:space="preserve">
+    <value>Connected to {0}</value>
+  </data>
+  <data name="WifiInformation_ConnectedSignalFormat" xml:space="preserve">
+    <value>Connected to {0}: {1}% signal</value>
+  </data>
+  <data name="WifiInformation_RefreshTimedOut" xml:space="preserve">
+    <value>Timed out refreshing Wi-Fi information.</value>
+  </data>
+  <data name="WifiInformation_RefreshFailedFormat" xml:space="preserve">
+    <value>Error refreshing Wi-Fi information. Details: {0}</value>
+  </data>
+  <data name="WifiInformation_ForgetWifiNetworks" xml:space="preserve">
+    <value>Forget All Wi-Fi Networks</value>
+  </data>
+  <data name="WifiInformation_ForgetConfirmation" xml:space="preserve">
+    <value>This will forget every saved Wi-Fi network on this device. Continue?</value>
+  </data>
+  <data name="WifiInformation_ForgetTimedOut" xml:space="preserve">
+    <value>Timed out forgetting Wi-Fi networks.</value>
+  </data>
+  <data name="WifiInformation_ForgetFailedFormat" xml:space="preserve">
+    <value>Error forgetting Wi-Fi networks. Details: {0}</value>
+  </data>
+  <data name="WifiInformation_WifiNetworksForgotten" xml:space="preserve">
+    <value>Wi-Fi networks forgotten.</value>
+  </data>
+  <data name="WifiInformation_SyncSettingsOverUsb" xml:space="preserve">
+    <value>Sync Settings over USB</value>
+  </data>
+  <data name="WifiInformation_ConfigureWifi" xml:space="preserve">
+    <value>Configure Wi-Fi</value>
+  </data>
+  <data name="WifiInformation_KnownWifiNetworks" xml:space="preserve">
+    <value>Known Wi-Fi Networks</value>
+  </data>
+  <data name="KnownWifiNetworks_Title" xml:space="preserve">
+    <value>Known Wi-Fi Networks</value>
+  </data>
+  <data name="KnownWifiNetworks_Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="KnownWifiNetworks_NoNetworks" xml:space="preserve">
+    <value>No known Wi-Fi networks are in range.</value>
+  </data>
+  <data name="KnownWifiNetworks_Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="KnownWifiNetworks_Secured" xml:space="preserve">
+    <value>Secured</value>
+  </data>
+  <data name="KnownWifiNetworks_Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="KnownWifiNetworks_Activate" xml:space="preserve">
+    <value>Make Active</value>
+  </data>
+  <data name="KnownWifiNetworks_Forget" xml:space="preserve">
+    <value>Forget Pairing</value>
+  </data>
+  <data name="KnownWifiNetworks_LoadTimedOut" xml:space="preserve">
+    <value>Timed out loading known Wi-Fi networks.</value>
+  </data>
+  <data name="KnownWifiNetworks_LoadFailedFormat" xml:space="preserve">
+    <value>Error loading known Wi-Fi networks. Details: {0}</value>
+  </data>
+  <data name="KnownWifiNetworks_ActivatingFormat" xml:space="preserve">
+    <value>Connecting to {0}...</value>
+  </data>
+  <data name="KnownWifiNetworks_ActivatedFormat" xml:space="preserve">
+    <value>Connected to {0}.</value>
+  </data>
+  <data name="KnownWifiNetworks_ActivationTimedOut" xml:space="preserve">
+    <value>Timed out activating Wi-Fi pairing.</value>
+  </data>
+  <data name="KnownWifiNetworks_ActivationFailedFormat" xml:space="preserve">
+    <value>Error activating Wi-Fi pairing. Details: {0}</value>
+  </data>
+  <data name="KnownWifiNetworks_ForgetConfirmationFormat" xml:space="preserve">
+    <value>This will forget the saved Wi-Fi pairing for {0} ({1}). Continue?</value>
+  </data>
+  <data name="KnownWifiNetworks_ForgettingFormat" xml:space="preserve">
+    <value>Forgetting {0}...</value>
+  </data>
+  <data name="KnownWifiNetworks_ForgottenFormat" xml:space="preserve">
+    <value>Forgot Wi-Fi pairing for {0}.</value>
+  </data>
+  <data name="KnownWifiNetworks_ForgetTimedOut" xml:space="preserve">
+    <value>Timed out forgetting Wi-Fi pairing.</value>
+  </data>
+  <data name="KnownWifiNetworks_ForgetFailedFormat" xml:space="preserve">
+    <value>Error forgetting Wi-Fi pairing. Details: {0}</value>
+  </data>
+  <data name="WifiSettings_RefreshNetworks" xml:space="preserve">
+    <value>Refresh Networks</value>
+  </data>
+  <data name="WifiSettings_AvailableNetworks" xml:space="preserve">
+    <value>Available Networks</value>
+  </data>
+  <data name="WifiSettings_NoNetworks" xml:space="preserve">
+    <value>No Wi-Fi networks found.</value>
+  </data>
+  <data name="WifiSettings_Ssid" xml:space="preserve">
+    <value>SSID</value>
+  </data>
+  <data name="WifiSettings_SsidWatermark" xml:space="preserve">
+    <value>Network name</value>
+  </data>
+  <data name="WifiSettings_Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="WifiSettings_PasswordWatermark" xml:space="preserve">
+    <value>Leave blank for open networks</value>
+  </data>
+  <data name="WifiSettings_Connect" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <data name="WifiSettings_ConnectConfirmationFormat" xml:space="preserve">
+    <value>This will change the Wi-Fi connection to {0}. Continue?</value>
+  </data>
+  <data name="WifiSettings_Secured" xml:space="preserve">
+    <value>Secured</value>
+  </data>
+  <data name="WifiSettings_Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="WifiSettings_SignalPercentFormat" xml:space="preserve">
+    <value>{0}%</value>
+  </data>
+  <data name="WifiSettings_ScanTimedOut" xml:space="preserve">
+    <value>Timed out scanning for Wi-Fi networks.</value>
+  </data>
+  <data name="WifiSettings_ScanFailedFormat" xml:space="preserve">
+    <value>Error scanning for Wi-Fi networks. Details: {0}</value>
+  </data>
+  <data name="WifiSettings_ConnectingFormat" xml:space="preserve">
+    <value>Connecting to {0}...</value>
+  </data>
+  <data name="WifiSettings_ConnectedFormat" xml:space="preserve">
+    <value>Connected to {0}.</value>
+  </data>
+  <data name="WifiSettings_ConnectionTimedOut" xml:space="preserve">
+    <value>Timed out connecting to Wi-Fi.</value>
+  </data>
+  <data name="WifiSettings_ConnectionFailedFormat" xml:space="preserve">
+    <value>Error connecting to Wi-Fi. Details: {0}</value>
+  </data>
+  <data name="DeviceClock_Title" xml:space="preserve">
+    <value>Device Clock</value>
+  </data>
+  <data name="DeviceClock_Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="DeviceClock_Time" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="DeviceClock_TimeZone" xml:space="preserve">
+    <value>Time Zone</value>
+  </data>
+  <data name="DeviceClock_SetDeviceClock" xml:space="preserve">
+    <value>Set Device Clock</value>
+  </data>
+  <data name="DeviceClock_SelectDateTime" xml:space="preserve">
+    <value>Select a date, time, and time zone before setting the device clock.</value>
+  </data>
+  <data name="DeviceClock_SetConfirmationFormat" xml:space="preserve">
+    <value>Set the device clock to {0} in {1}?</value>
+  </data>
+  <data name="DeviceClock_SetSuccessFormat" xml:space="preserve">
+    <value>Device clock set to {0} in {1}.</value>
+  </data>
+  <data name="DeviceClock_SetTimedOut" xml:space="preserve">
+    <value>Timed out setting the device clock.</value>
+  </data>
+  <data name="DeviceClock_SetFailedFormat" xml:space="preserve">
+    <value>Error setting the device clock. Details: {0}</value>
+  </data>
+  <data name="Confirmation_Title" xml:space="preserve">
+    <value>Confirm Action</value>
+  </data>
+  <data name="Confirmation_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Confirmation_Confirm" xml:space="preserve">
+    <value>Confirm</value>
+  </data>
+  <data name="LogPage_ClearLogs" xml:space="preserve">
+    <value>Clear logs</value>
+  </data>
+  <data name="AlertsPage_PopOut" xml:space="preserve">
+    <value>Pop out alerts</value>
+  </data>
+  <data name="DisplayPage_PopOut" xml:space="preserve">
+    <value>Pop out display</value>
+  </data>
+  <data name="LogPage_PopOut" xml:space="preserve">
+    <value>Pop out console log</value>
+  </data>
+  <data name="LogPage_RobotLogMessagesSkipped" xml:space="preserve">
+    <value>[{0:N0} robot log messages skipped by Driver Station]</value>
+  </data>
+  <data name="LogWindow_Title" xml:space="preserve">
+    <value>Console Log</value>
+  </data>
+  <data name="DisplayWindow_Title" xml:space="preserve">
+    <value>Display</value>
+  </data>
+  <data name="Settings_WebServerApiKey" xml:space="preserve">
+    <value>Web Server API Key</value>
+  </data>
+  <data name="Settings_WebServerApiKey_Tip" xml:space="preserve">
+    <value>Required when accessing the web server from a browser. Copy this key into the Override Files web UI.</value>
+  </data>
+  <data name="Settings_WebpageAvailableAt" xml:space="preserve">
+    <value>The webpage is accessible at</value>
+  </data>
+  <data name="Settings_EmbeddedWebpageLocation" xml:space="preserve">
+    <value>The webpage is accessible at driverhub.local:6768</value>
+  </data>
+  <data name="JoystickPage_Locked" xml:space="preserve">
+    <value>Locked</value>
+  </data>
+  <data name="JoystickPage_GamepadIdentifiable" xml:space="preserve">
+    <value>Gamepad is uniquely identifiable</value>
+  </data>
+  <data name="JoystickPage_ExpandNames" xml:space="preserve">
+    <value>Expand Names</value>
+  </data>
+  <data name="JoystickPage_MoveUp" xml:space="preserve">
+    <value>Move Up</value>
+  </data>
+  <data name="JoystickPage_MoveDown" xml:space="preserve">
+    <value>Move Down</value>
+  </data>
+  <data name="JoystickPage_RenameGamepad" xml:space="preserve">
+    <value>Rename Gamepad</value>
+  </data>
+  <data name="JoystickPage_ResetGamepadName" xml:space="preserve">
+    <value>Reset Gamepad Name</value>
+  </data>
+  <data name="JoystickPage_GamepadName" xml:space="preserve">
+    <value>Gamepad Name</value>
+  </data>
+  <data name="JoystickPage_SaveGamepadName" xml:space="preserve">
+    <value>Save Gamepad Name</value>
+  </data>
+  <data name="JoystickPage_CancelGamepadRename" xml:space="preserve">
+    <value>Cancel Gamepad Rename</value>
+  </data>
+  <data name="ControlWindow_Title" xml:space="preserve">
+    <value>Control Window</value>
+  </data>
+  <data name="ControlWindow_UdpAddress" xml:space="preserve">
+    <value>UDP Address</value>
+  </data>
+  <data name="ControlWindow_HasTcpConnection" xml:space="preserve">
+    <value>Has TCP Connection</value>
+  </data>
+  <data name="ControlWindow_HasRobotCodeStarted" xml:space="preserve">
+    <value>Has Robot Code Started</value>
+  </data>
+  <data name="ControlWindow_HasRobotCodeReady" xml:space="preserve">
+    <value>Has Robot Code Ready</value>
+  </data>
+  <data name="App_AboutFirstDriverStation" xml:space="preserve">
+    <value>About FIRST Driver Station</value>
+  </data>
+  <data name="App_KeyboardShortcuts" xml:space="preserve">
+    <value>Keyboard Shortcuts</value>
+  </data>
+  <data name="KeyboardShortcuts_Title" xml:space="preserve">
+    <value>Keyboard Shortcuts</value>
+  </data>
+  <data name="KeyboardShortcuts_Description" xml:space="preserve">
+    <value>The FIRST DS supports the following keyboard shortcuts. These shortcuts are monitored even when the app is in the background.</value>
+  </data>
+  <data name="KeyboardShortcuts_Key" xml:space="preserve">
+    <value>Key</value>
+  </data>
+  <data name="KeyboardShortcuts_Action" xml:space="preserve">
+    <value>Action</value>
+  </data>
+  <data name="KeyboardShortcuts_Spacebar" xml:space="preserve">
+    <value>Spacebar</value>
+  </data>
+  <data name="KeyboardShortcuts_SpacebarDescription" xml:space="preserve">
+    <value>E-Stops the robot. This only will take effect if the robot is enabled.</value>
+  </data>
+  <data name="KeyboardShortcuts_Backspace" xml:space="preserve">
+    <value>Backspace</value>
+  </data>
+  <data name="KeyboardShortcuts_BackspaceDescription" xml:space="preserve">
+    <value>A-Stops the robot. In match mode, this will disable the robot for the rest of autonomous. In auto mode, this will disable the robot.</value>
+  </data>
+  <data name="KeyboardShortcuts_Enter" xml:space="preserve">
+    <value>Enter</value>
+  </data>
+  <data name="KeyboardShortcuts_EnterDescription" xml:space="preserve">
+    <value>Disables the robot. If in match mode, will stop the match. Otherwise will just disable the robot.</value>
+  </data>
+  <data name="KeyboardShortcuts_Enable" xml:space="preserve">
+    <value>[ + ] + \</value>
+  </data>
+  <data name="KeyboardShortcuts_EnableDescription" xml:space="preserve">
+    <value>Enables the robot. In match mode, will start the match.</value>
+  </data>
+  <data name="KeyboardShortcuts_LeftControl" xml:space="preserve">
+    <value>Left Control</value>
+  </data>
+  <data name="KeyboardShortcuts_LeftControlDescription" xml:space="preserve">
+    <value>Refreshes the currently connected joystick lists. Newly connected joysticks are not enumerated unless the robot is disabled or the DS is on the gamepad screen. This shortcut allows you to force a reenumeration on any screen on the DS. If on the gamepad screen, enumeration will always occur.</value>
+  </data>
+  <data name="KeyboardShortcuts_ResetEstop" xml:space="preserve">
+    <value>Esc + I</value>
+  </data>
+  <data name="KeyboardShortcuts_ResetEstopDescription" xml:space="preserve">
+    <value>When held for 1 second, resets an E-Stop.</value>
+  </data>
+  <data name="Panel_Control" xml:space="preserve">
+    <value>Control</value>
+  </data>
+  <data name="Panel_Gamepads" xml:space="preserve">
+    <value>Gamepads</value>
+  </data>
+  <data name="Panel_Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Panel_Reporting" xml:space="preserve">
+    <value>Reporting</value>
+  </data>
+  <data name="Panel_Graph" xml:space="preserve">
+    <value>Graph</value>
+  </data>
+  <data name="Panel_Logs" xml:space="preserve">
+    <value>Logs</value>
+  </data>
+  <data name="Panel_Display" xml:space="preserve">
+    <value>Display</value>
+  </data>
+  <data name="Panel_Alerts" xml:space="preserve">
+    <value>Alerts</value>
+  </data>
+  <data name="Panel_DisplayAlerts" xml:space="preserve">
+    <value>Display and Alerts</value>
+  </data>
+  <data name="AndroidControlPanel_ExpandTabPage" xml:space="preserve">
+    <value>Expand tab page</value>
+  </data>
+  <data name="AndroidControlPanel_CollapseTabPage" xml:space="preserve">
+    <value>Collapse tab page</value>
+  </data>
+  <data name="Panel_Camera" xml:space="preserve">
+    <value>Camera</value>
+  </data>
+  <data name="Camera_Title" xml:space="preserve">
+    <value>Available Cameras</value>
+  </data>
+  <data name="Camera_PopOut" xml:space="preserve">
+    <value>Pop out camera</value>
+  </data>
+  <data name="CameraWindow_Title" xml:space="preserve">
+    <value>Camera</value>
+  </data>
+  <data name="Camera_Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="Camera_ViewCamera" xml:space="preserve">
+    <value>View Camera</value>
+  </data>
+  <data name="Camera_NoCameras" xml:space="preserve">
+    <value>No cameras were found.</value>
+  </data>
+  <data name="Camera_SystemcoreUpdateRequired" xml:space="preserve">
+    <value>A newer Systemcore image is required to load cameras.</value>
+  </data>
+  <data name="Camera_StatusLoadingCameras" xml:space="preserve">
+    <value>Loading cameras…</value>
+  </data>
+  <data name="Camera_StatusSelectCamera" xml:space="preserve">
+    <value>Select a camera to view it.</value>
+  </data>
+  <data name="Camera_StatusFindingAddress" xml:space="preserve">
+    <value>Finding a reachable camera address…</value>
+  </data>
+  <data name="Camera_AddressLookupTimedOut" xml:space="preserve">
+    <value>Timed out while looking for a reachable camera address.</value>
+  </data>
+  <data name="Camera_AddressLookupFailedFormat" xml:space="preserve">
+    <value>Could not look up a camera address: {0}</value>
+  </data>
+  <data name="Camera_NoReachableAddress" xml:space="preserve">
+    <value>None of the camera addresses are reachable.</value>
+  </data>
+  <data name="Camera_NoRobotAddress" xml:space="preserve">
+    <value>Connect to a robot before loading cameras.</value>
+  </data>
+  <data name="Camera_RefreshTimedOut" xml:space="preserve">
+    <value>Timed out loading cameras from the robot.</value>
+  </data>
+  <data name="Camera_RefreshFailedFormat" xml:space="preserve">
+    <value>Could not load cameras from the robot: {0}</value>
+  </data>
+  <data name="Camera_NameFallbackFormat" xml:space="preserve">
+    <value>Camera {0}</value>
+  </data>
+  <data name="Camera_InstanceFormat" xml:space="preserve">
+    <value>Instance {0}</value>
+  </data>
+  <data name="Camera_StatusRequestingFrame" xml:space="preserve">
+    <value>Requesting camera frame…</value>
+  </data>
+  <data name="Camera_StatusFrameReady" xml:space="preserve">
+    <value>Frame captured. Select New Frame to update it.</value>
+  </data>
+  <data name="Camera_FrameFailedFormat" xml:space="preserve">
+    <value>Could not retrieve a camera frame: {0}</value>
+  </data>
+  <data name="Camera_FrameErrorTitle" xml:space="preserve">
+    <value>Camera image unavailable</value>
+  </data>
+  <data name="Camera_FrameRetryHint" xml:space="preserve">
+    <value>Select the image to try again.</value>
+  </data>
+  <data name="Camera_NewFrame" xml:space="preserve">
+    <value>New Frame</value>
+  </data>
+  <data name="Camera_UnknownError" xml:space="preserve">
+    <value>Unknown error</value>
+  </data>
+  <data name="AStop" xml:space="preserve">
+    <value>A-Stop</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Exit_ExitTitle" xml:space="preserve">
+    <value>Exit The Driver Station?</value>
+  </data>
+  <data name="Exit_ConfirmYes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="Exit_CancelNo" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="ExitButton_Tip" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="MainWindow_Title" xml:space="preserve">
+    <value>FIRST Robot Simulator</value>
+  </data>
+  <data name="Menu_File" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="Menu_OpenAlertsWindow" xml:space="preserve">
+    <value>Open Alerts Window</value>
+  </data>
+  <data name="Menu_OpenConsoleWindow" xml:space="preserve">
+    <value>Open Console Window</value>
+  </data>
+  <data name="Menu_OpenOpModesWindow" xml:space="preserve">
+    <value>Open Op Modes Window</value>
+  </data>
+  <data name="Menu_SoundTest" xml:space="preserve">
+    <value>Sound Test</value>
+  </data>
+  <data name="Menu_Close" xml:space="preserve">
+    <value>Close FIRST Robot Simulator</value>
+  </data>
+  <data name="Menu_Help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="Menu_About" xml:space="preserve">
+    <value>About FIRST Robot Simulator</value>
+  </data>
+  <data name="MainWindow_Battery" xml:space="preserve">
+    <value>Battery</value>
+  </data>
+  <data name="MainWindow_Team" xml:space="preserve">
+    <value>Team</value>
+  </data>
+  <data name="MainWindow_Location" xml:space="preserve">
+    <value>Location</value>
+  </data>
+  <data name="MainWindow_ReceiveCount" xml:space="preserve">
+    <value>Receive Count</value>
+  </data>
+  <data name="MainWindow_GameData" xml:space="preserve">
+    <value>Game Data</value>
+  </data>
+  <data name="MainWindow_StartRobotCode" xml:space="preserve">
+    <value>Start Robot Code</value>
+  </data>
+  <data name="MainWindow_StopRobotCode" xml:space="preserve">
+    <value>Stop Robot Code</value>
+  </data>
+  <data name="CrashPage_CloseCrashLog" xml:space="preserve">
+    <value>Close Crash Log</value>
+  </data>
+  <data name="CrashPage_PopOut" xml:space="preserve">
+    <value>Pop out crash log</value>
+  </data>
+  <data name="MainWindow_SendTrace" xml:space="preserve">
+    <value>Send Trace</value>
+  </data>
+  <data name="MainWindow_CrashProgram" xml:space="preserve">
+    <value>Crash Program</value>
+  </data>
+  <data name="ConsoleWindow_Title" xml:space="preserve">
+    <value>Robot Console</value>
+  </data>
+  <data name="ConsoleWindow_Description" xml:space="preserve">
+    <value>Send individual or numbered batches of robot console lines and error messages to the connected Driver Station.</value>
+  </data>
+  <data name="ConsoleWindow_Message" xml:space="preserve">
+    <value>Console message:</value>
+  </data>
+  <data name="ConsoleWindow_ErrorDetails" xml:space="preserve">
+    <value>Error details:</value>
+  </data>
+  <data name="ConsoleWindow_ErrorLocation" xml:space="preserve">
+    <value>Error location:</value>
+  </data>
+  <data name="ConsoleWindow_ErrorCode" xml:space="preserve">
+    <value>Error code:</value>
+  </data>
+  <data name="ConsoleWindow_IsError" xml:space="preserve">
+    <value>Error severity (unchecked sends a warning)</value>
+  </data>
+  <data name="ConsoleWindow_LineCount" xml:space="preserve">
+    <value>Spam count:</value>
+  </data>
+  <data name="ConsoleWindow_Delay" xml:space="preserve">
+    <value>Delay per message (ms):</value>
+  </data>
+  <data name="ConsoleWindow_SendLine" xml:space="preserve">
+    <value>Send Console Line</value>
+  </data>
+  <data name="ConsoleWindow_StartSpam" xml:space="preserve">
+    <value>Spam Console</value>
+  </data>
+  <data name="ConsoleWindow_SendError" xml:space="preserve">
+    <value>Send Error</value>
+  </data>
+  <data name="ConsoleWindow_StartErrorSpam" xml:space="preserve">
+    <value>Spam Errors</value>
+  </data>
+  <data name="ConsoleWindow_StopSpam" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="ConsoleWindow_LinesSent" xml:space="preserve">
+    <value>messages sent</value>
+  </data>
+  <data name="AlertsWindow_Title" xml:space="preserve">
+    <value>Alerts</value>
+  </data>
+  <data name="CrashWindow_Title" xml:space="preserve">
+    <value>Crash Log</value>
+  </data>
+  <data name="Alerts_ColGroup" xml:space="preserve">
+    <value>Group</value>
+  </data>
+  <data name="Alerts_ColText" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="Alerts_ColLevel" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="Alerts_ColActive" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="Alerts_LabelGroup" xml:space="preserve">
+    <value>Group:</value>
+  </data>
+  <data name="Alerts_LabelText" xml:space="preserve">
+    <value>Text:</value>
+  </data>
+  <data name="Alerts_LabelLevel" xml:space="preserve">
+    <value>Level:</value>
+  </data>
+  <data name="Alerts_LevelLow" xml:space="preserve">
+    <value>Low</value>
+  </data>
+  <data name="Alerts_LevelMedium" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="Alerts_LevelHigh" xml:space="preserve">
+    <value>High</value>
+  </data>
+  <data name="Alerts_Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Alerts_Remove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="OpModesWindow_Title" xml:space="preserve">
+    <value>Op Modes</value>
+  </data>
+  <data name="OpModes_ColGroup" xml:space="preserve">
+    <value>Group</value>
+  </data>
+  <data name="OpModes_ColName" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="OpModes_ColDescription" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="OpModes_ColMode" xml:space="preserve">
+    <value>Mode</value>
+  </data>
+  <data name="OpModes_ColHash" xml:space="preserve">
+    <value>Hash</value>
+  </data>
+  <data name="OpModes_ColForeground" xml:space="preserve">
+    <value>Foreground</value>
+  </data>
+  <data name="OpModes_ColBackground" xml:space="preserve">
+    <value>Background</value>
+  </data>
+  <data name="OpModes_LabelGroup" xml:space="preserve">
+    <value>Group:</value>
+  </data>
+  <data name="OpModes_LabelName" xml:space="preserve">
+    <value>Name:</value>
+  </data>
+  <data name="OpModes_LabelDescription" xml:space="preserve">
+    <value>Description:</value>
+  </data>
+  <data name="OpModes_LabelMode" xml:space="preserve">
+    <value>Mode:</value>
+  </data>
+  <data name="OpModes_LabelHash" xml:space="preserve">
+    <value>Hash:</value>
+  </data>
+  <data name="OpModes_LabelForeground" xml:space="preserve">
+    <value>Foreground:</value>
+  </data>
+  <data name="OpModes_LabelBackground" xml:space="preserve">
+    <value>Background:</value>
+  </data>
+  <data name="OpModes_Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="OpModes_Remove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="OpModes_SendOpModes" xml:space="preserve">
+    <value>Send Op Modes</value>
+  </data>
+  <data name="RobotMode_Press" xml:space="preserve">
+    <value>Press</value>
+  </data>
+  <data name="RobotMode_Spacebar" xml:space="preserve">
+    <value>Spacebar</value>
+  </data>
+  <data name="RobotMode_Requesting" xml:space="preserve">
+    <value>Requesting</value>
+  </data>
+  <data name="RobotMode_FmsLiteMode" xml:space="preserve">
+    <value>FMS Lite Mode</value>
+  </data>
+  <data name="RobotMode_NoRadio" xml:space="preserve">
+    <value>No Radio</value>
+  </data>
+  <data name="RobotMode_NoRobot" xml:space="preserve">
+    <value>No Robot</value>
+  </data>
+  <data name="RobotMode_Connection" xml:space="preserve">
+    <value>Connection</value>
+  </data>
+  <data name="RobotMode_Communication" xml:space="preserve">
+    <value>Communication</value>
+  </data>
+  <data name="RobotMode_UdpError" xml:space="preserve">
+    <value>UDP Error</value>
+  </data>
+  <data name="RobotMode_UdpErrorCodePrefix" xml:space="preserve">
+    <value>Code </value>
+  </data>
+  <data name="RobotMode_No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="RobotMode_RobotCode" xml:space="preserve">
+    <value>Robot Code</value>
+  </data>
+  <data name="RobotMode_OnBotOverride" xml:space="preserve">
+    <value>OnBot Override</value>
+  </data>
+  <data name="RobotMode_OverrideEnabled" xml:space="preserve">
+    <value>Override Enabled</value>
+  </data>
+  <data name="RobotMode_OverrideDisabled" xml:space="preserve">
+    <value>Override Disabled</value>
+  </data>
+  <data name="RobotMode_DsEnabled" xml:space="preserve">
+    <value>DS Enabled</value>
+  </data>
+  <data name="RobotMode_DsDisabled" xml:space="preserve">
+    <value>DS Disabled</value>
+  </data>
+  <data name="RobotMode_DsEStopped" xml:space="preserve">
+    <value>DS EStopped</value>
+  </data>
+  <data name="RobotMode_WaitingFor" xml:space="preserve">
+    <value>Waiting For</value>
+  </data>
+  <data name="RobotMode_OpModes" xml:space="preserve">
+    <value>Op Modes</value>
+  </data>
+  <data name="RobotMode_HeadRef" xml:space="preserve">
+    <value>Head Ref</value>
+  </data>
+  <data name="RobotMode_EStopped" xml:space="preserve">
+    <value>E-Stopped</value>
+  </data>
+  <data name="RobotMode_ResetEStopTip" xml:space="preserve">
+    <value>Hold Esc + I for 1 second to reset E-Stop</value>
+  </data>
+  <data name="RobotMode_Emergency" xml:space="preserve">
+    <value>Emergency</value>
+  </data>
+  <data name="RobotMode_Stopped" xml:space="preserve">
+    <value>Stopped</value>
+  </data>
+  <data name="RobotMode_RobotShowingEmergencyStopped1" xml:space="preserve">
+    <value>Robot E-Stopped</value>
+  </data>
+  <data name="RobotMode_RobotShowingEmergencyStopped2" xml:space="preserve">
+    <value>Reboot Robot and DS</value>
+  </data>
+  <data name="RobotMode_Robot" xml:space="preserve">
+    <value>Robot</value>
+  </data>
+  <data name="RobotMode_BrownedOut" xml:space="preserve">
+    <value>Browned Out</value>
+  </data>
+  <data name="RobotMode_Watchdog" xml:space="preserve">
+    <value>Watchdog</value>
+  </data>
+  <data name="RobotMode_NotFed" xml:space="preserve">
+    <value>Not Fed</value>
+  </data>
+  <data name="RobotMode_Select" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="RobotMode_MatchTimes" xml:space="preserve">
+    <value>Match Times</value>
+  </data>
+  <data name="RobotMode_SelectUtility" xml:space="preserve">
+    <value>Select Utility</value>
+  </data>
+  <data name="RobotMode_OpMode" xml:space="preserve">
+    <value>Op Mode</value>
+  </data>
+  <data name="RobotMode_SelectAuto" xml:space="preserve">
+    <value>Select Auto</value>
+  </data>
+  <data name="RobotMode_SelectTeleop" xml:space="preserve">
+    <value>Select Teleop</value>
+  </data>
+  <data name="RobotMode_Unknown" xml:space="preserve">
+    <value>Unknown</value>
+  </data>
+  <data name="RobotMode_State" xml:space="preserve">
+    <value>State</value>
+  </data>
+  <data name="RobotMode_Utility" xml:space="preserve">
+    <value>Utility</value>
+  </data>
+  <data name="RobotMode_Autonomous" xml:space="preserve">
+    <value>Autonomous</value>
+  </data>
+  <data name="RobotMode_TeleOperated" xml:space="preserve">
+    <value>TeleOperated</value>
+  </data>
+  <data name="RobotMode_Enabled" xml:space="preserve">
+    <value>Enabled</value>
+  </data>
+  <data name="RobotMode_Disabled" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="RobotMode_Bypassed" xml:space="preserve">
+    <value>Bypassed</value>
+  </data>
+  <data name="RobotMode_Countdown" xml:space="preserve">
+    <value>Countdown</value>
+  </data>
+  <data name="RobotMode_Waiting" xml:space="preserve">
+    <value>Waiting</value>
+  </data>
+  <data name="About_TitleFormat" xml:space="preserve">
+    <value>About - {0}</value>
+  </data>
+  <data name="About_LicenseTitle" xml:space="preserve">
+    <value>License</value>
+  </data>
+  <data name="About_ThirdPartyLicensesTitle" xml:space="preserve">
+    <value>Third Party Licenses</value>
+  </data>
+  <data name="Panel_NoPageSelected" xml:space="preserve">
+    <value>No page selected</value>
+  </data>
+  <data name="Status_NoFms" xml:space="preserve">
+    <value>No FMS</value>
+  </data>
+  <data name="Control_Tele" xml:space="preserve">
+    <value>Tele</value>
+  </data>
+  <data name="Control_Auto" xml:space="preserve">
+    <value>Auto</value>
+  </data>
+  <data name="Control_Util" xml:space="preserve">
+    <value>Util</value>
+  </data>
+  <data name="Control_Match" xml:space="preserve">
+    <value>Match</value>
+  </data>
+  <data name="Control_Simulation" xml:space="preserve">
+    <value>Simulation</value>
+  </data>
+  <data name="Control_UnknownIp" xml:space="preserve">
+    <value>IP: Unknown</value>
+  </data>
+  <data name="Control_NotReady" xml:space="preserve">
+    <value>Not Ready</value>
+  </data>
+  <data name="Control_EnableTele" xml:space="preserve">
+    <value>Enable Tele</value>
+  </data>
+  <data name="Control_Enable" xml:space="preserve">
+    <value>Enable</value>
+  </data>
+  <data name="Control_Enabled" xml:space="preserve">
+    <value>Enabled</value>
+  </data>
+  <data name="Control_Disabled" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="Control_Abort" xml:space="preserve">
+    <value>Tap To Abort</value>
+  </data>
+  <data name="Control_Disable" xml:space="preserve">
+    <value>Tap To Disable</value>
+  </data>
+  <data name="OpMode_Bypass" xml:space="preserve">
+    <value>None (Does Not Enable)</value>
+  </data>
+  <data name="OpMode_BypassDescription" xml:space="preserve">
+    <value>Bypasses autonomous without sending an enable signal or op mode.</value>
+  </data>
+  <data name="RobotMode_EmergencyStopped" xml:space="preserve">
+    <value>Stopped</value>
+  </data>
+  <data name="UdpError_DisableWifi" xml:space="preserve">
+    <value>Disable WiFi</value>
+  </data>
+  <data name="UdpError_PayloadCrc" xml:space="preserve">
+    <value>Payload Crc</value>
+  </data>
+  <data name="UdpError_HeaderCrc" xml:space="preserve">
+    <value>Header Crc</value>
+  </data>
+  <data name="UdpError_BadVersion" xml:space="preserve">
+    <value>Bad Version</value>
+  </data>
+  <data name="UdpError_MultipleDs" xml:space="preserve">
+    <value>Multiple DS's</value>
+  </data>
+  <data name="UdpError_WriteFailure" xml:space="preserve">
+    <value>Write Failure</value>
+  </data>
+  <data name="UdpError_DsBadVersion" xml:space="preserve">
+    <value>DS Bad Version</value>
+  </data>
+  <data name="UdpError_DsPayloadCrc" xml:space="preserve">
+    <value>DS Payload Crc</value>
+  </data>
+  <data name="UdpError_DsHeaderCrc" xml:space="preserve">
+    <value>DS Header Crc</value>
+  </data>
+  <data name="Plot_LostPackets" xml:space="preserve">
+    <value>Lost Pkts</value>
+  </data>
+  <data name="Plot_Delay" xml:space="preserve">
+    <value>Delay</value>
+  </data>
+  <data name="Plot_LoopDelta" xml:space="preserve">
+    <value>Loop D</value>
+  </data>
+  <data name="Plot_UiLoopDelta" xml:space="preserve">
+    <value>UI D</value>
+  </data>
+  <data name="Plot_Loop" xml:space="preserve">
+    <value>Loop</value>
+  </data>
+  <data name="Plot_UiLoop" xml:space="preserve">
+    <value>UI</value>
+  </data>
+  <data name="Settings_DashboardYearFormat" xml:space="preserve">
+    <value>Dashboard (Year: {0})</value>
+  </data>
+  <data name="Settings_DashboardNone" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Settings_DashboardLaunchFailedFormat" xml:space="preserve">
+    <value>Failed to launch dashboard {0} with {1}: {2}</value>
+  </data>
+  <data name="Unknown" xml:space="preserve">
+    <value>Unknown</value>
+  </data>
+  <data name="Version_Unknown" xml:space="preserve">
+    <value>Unknown</value>
+  </data>
+  <data name="JoystickPage_NameFormat" xml:space="preserve">
+    <value>Name: {0}</value>
+  </data>
+  <data name="JoystickPage_SerialFormat" xml:space="preserve">
+    <value>Serial: {0}</value>
+  </data>
+  <data name="JoystickPage_JoystickTypeFormat" xml:space="preserve">
+    <value>JType: {0}</value>
+  </data>
+  <data name="JoystickPage_GamepadTypeFormat" xml:space="preserve">
+    <value>GType: {0}</value>
+  </data>
+  <data name="JoystickPage_OutputsFormat" xml:space="preserve">
+    <value>Outs: {0}</value>
+  </data>
+  <data name="JoystickPage_TypeFormat" xml:space="preserve">
+    <value>Type: {0}</value>
+  </data>
+  <data name="JoystickPage_PathFormat" xml:space="preserve">
+    <value>Path: {0}</value>
+  </data>
+  <data name="JoystickPage_MappingFormat" xml:space="preserve">
+    <value>Map: {0}</value>
+  </data>
+  <data name="JoystickPage_Empty" xml:space="preserve">
+    <value>Empty</value>
+  </data>
+  <data name="JoystickPage_Gamepad" xml:space="preserve">
+    <value>Gamepad</value>
+  </data>
+  <data name="MainWindow_EmergencyStopped" xml:space="preserve">
+    <value>EMERGENCY STOPPED</value>
+  </data>
+  <data name="LogPage_Warning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="Keyboard_Space" xml:space="preserve">
+    <value>Space</value>
+  </data>
+  <data name="Keyboard_CapsOn" xml:space="preserve">
+    <value>ON</value>
+  </data>
+  <data name="Fms_CorrectStation" xml:space="preserve">
+    <value>Correct Station</value>
+  </data>
+  <data name="Fms_UnknownStation" xml:space="preserve">
+    <value>Unknown Station</value>
+  </data>
+  <data name="Fms_MoveToFormat" xml:space="preserve">
+    <value>Move to {0}</value>
+  </data>
+  <data name="Fms_Waiting" xml:space="preserve">
+    <value>Waiting...</value>
+  </data>
+  <data name="Fms_InvalidTeam" xml:space="preserve">
+    <value>Invalid Team Number</value>
+  </data>
+  <data name="Fms_UnexpectedStatus" xml:space="preserve">
+    <value>Unexpected Status</value>
+  </data>
+  <data name="Fms_UnsupportedVersionFormat" xml:space="preserve">
+    <value>Received FMS UDP packet with unsupported communication version {0}.</value>
+  </data>
+  <data name="DeviceStatus_BatteryFormat" xml:space="preserve">
+    <value>BATT: {0}</value>
+  </data>
+  <data name="LogPage_Error" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="LogPage_PingResult" xml:space="preserve">
+    <value>Ping Result: </value>
+  </data>
+  <data name="LogPage_Good" xml:space="preserve">
+    <value>Good</value>
+  </data>
+  <data name="LogPage_Bad" xml:space="preserve">
+    <value>Bad</value>
+  </data>
+  <data name="LogPage_RobotRadio" xml:space="preserve">
+    <value>Robot Radio (.1)</value>
+  </data>
+  <data name="LogPage_FieldAp" xml:space="preserve">
+    <value>Field AP (.4)</value>
+  </data>
+  <data name="LogPage_RobotWifi" xml:space="preserve">
+    <value>Robot WiFi</value>
+  </data>
+  <data name="LogPage_RobotUsb" xml:space="preserve">
+    <value>Robot USB</value>
+  </data>
+  <data name="LogPage_PreferencesNoPath" xml:space="preserve">
+    <value>Failed to save preferences: No safe file path set.</value>
+  </data>
+  <data name="LogPage_PreferencesFailedFormat" xml:space="preserve">
+    <value>Failed to save preferences: {0}</value>
+  </data>
+  <data name="LogPage_OpenFolderFailedFormat" xml:space="preserve">
+    <value>Failed to open logs folder {0}: {1}</value>
+  </data>
+  <data name="LogPage_OpenFolderRejected" xml:space="preserve">
+    <value>the operating system did not accept the request.</value>
+  </data>
+  <data name="LogPage_DisableReasonFormat" xml:space="preserve">
+    <value>Disabled due to {0}</value>
+  </data>
+  <data name="DisableReason_Button" xml:space="preserve">
+    <value>Button</value>
+  </data>
+  <data name="DisableReason_RestartCodeButton" xml:space="preserve">
+    <value>RestartCodeButton</value>
+  </data>
+  <data name="DisableReason_RebootButton" xml:space="preserve">
+    <value>RebootButton</value>
+  </data>
+  <data name="DisableReason_ModeSwitch" xml:space="preserve">
+    <value>ModeSwitch</value>
+  </data>
+  <data name="DisableReason_Keyboard" xml:space="preserve">
+    <value>Keyboard</value>
+  </data>
+  <data name="DisableReason_EStopped" xml:space="preserve">
+    <value>EStopped</value>
+  </data>
+  <data name="DisableReason_FmsConnected" xml:space="preserve">
+    <value>FmsConnected</value>
+  </data>
+  <data name="DisableReason_FmsDisconnected" xml:space="preserve">
+    <value>FmsDisconnected</value>
+  </data>
+  <data name="DisableReason_MatchEnded" xml:space="preserve">
+    <value>MatchEnded</value>
+  </data>
+  <data name="DisableReason_MatchPhaseSwitch" xml:space="preserve">
+    <value>MatchPhaseSwitch</value>
+  </data>
+  <data name="DisableReason_RobotRequest" xml:space="preserve">
+    <value>RobotRequest</value>
+  </data>
+  <data name="DisableReason_AStopped" xml:space="preserve">
+    <value>AStopped</value>
+  </data>
+  <data name="DisableReason_GameBar" xml:space="preserve">
+    <value>GameBar</value>
+  </data>
+  <data name="DisableReason_AutoTimerExpired" xml:space="preserve">
+    <value>AutoTimerExpired</value>
+  </data>
+  <data name="DisableReason_StopCodeButton" xml:space="preserve">
+    <value>StopCodeButton</value>
+  </data>
+  <data name="DisableReason_SimulationConnected" xml:space="preserve">
+    <value>SimulationConnected</value>
+  </data>
+  <data name="DisableReason_SimulationDisconnected" xml:space="preserve">
+    <value>SimulationDisconnected</value>
+  </data>
+  <data name="Gamepad_LeftStick" xml:space="preserve">
+    <value>Left Stick</value>
+  </data>
+  <data name="Gamepad_RightStick" xml:space="preserve">
+    <value>Right Stick</value>
+  </data>
+</root>
