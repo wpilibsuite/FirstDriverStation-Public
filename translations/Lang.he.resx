@@ -21,7 +21,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="About_BuiltWith" xml:space="preserve">
-    <value>מוצר זה פותח בתמיכת WPI ו־FIRST.</value>
+    <value>מוצר זה פותח בתמיכת WPI ו-FIRST.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="About_ThirdPartyLicenses" xml:space="preserve">
@@ -37,7 +37,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardPermissionError_Message" xml:space="preserve">
-    <value>ל־FIRST Driver Station לא ניתנה הרשאה לניטור קלט. הרשאה זו נחוצה לזיהוי לחיצות מקשים בכל המערכת. להנחיות למתן ההרשאה עיינו בתיעוד, או אשרו את הבקשה בפעם הבאה שתופיע.</value>
+    <value>ל-FIRST Driver Station לא ניתנה הרשאה לניטור קלט. הרשאה זו נחוצה לזיהוי לחיצות מקשים בכל המערכת. להנחיות למתן ההרשאה עיינו בתיעוד, או אשרו את הבקשה בפעם הבאה שתופיע.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardMissingError_Message1" xml:space="preserve">
@@ -45,11 +45,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardMissingError_Message2" xml:space="preserve">
-    <value>ייתכן שצריך להוסיף את קובץ ההפעלה לקבוצה input. לשם כך הריצו את הפקודות הבאות.</value>
+    <value>ייתכן שצריך להוסיף את קובץ ההפעלה לקבוצה input. לשם כך הריצו את הפקודות הבאות:</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="AspNetPortInUseError_Message" xml:space="preserve">
-    <value>יציאה 6768 הדרושה לשרת ASP.NET כבר בשימוש. ודאו שאין מופע נוסף של Driver Station או יישום אחר שמשתמש ביציאה זו.</value>
+    <value>פורט 6768 הדרוש לשרת ASP.NET כבר בשימוש. ודאו שאין מופע נוסף של Driver Station או יישום אחר שמשתמש בפורט זה.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="ShuttingDown" xml:space="preserve">
@@ -57,11 +57,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="WaitingForConnection" xml:space="preserve">
-    <value>ממתינים לחיבור</value>
+    <value>בהמתנה לחיבור</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_NotSupported" xml:space="preserve">
-    <value>היישום אינו תומך ב־roboRIO או ב־Control Hub.</value>
+    <value>היישום אינו תומך ב-roboRIO או ב-Control Hub.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_NoFms" xml:space="preserve">
@@ -81,11 +81,11 @@
     <comment>[AI-generated] Fixed width. Keep this brief enough for the narrow FMS panel on the Driver Hub.</comment>
   </data>
   <data name="FmsConnected" xml:space="preserve">
-    <value>חיבור ל־FMS פעיל</value>
+    <value>FMS מחובר</value>
     <comment>[AI-generated] Fixed width. Keep this brief enough for the narrow FMS panel on the Driver Hub.</comment>
   </data>
   <data name="PleaseFmsLiteMode" xml:space="preserve">
-    <value>לשליטה ברובוט יש לאשר את מצב FMS Lite. תחנת הנהג תשלוט בעצירת החירום ובעצירה האוטונומית.</value>
+    <value>לשליטה ברובוט יש לאשר את מצב FMS Lite. ה-DS ישלוט בעצירת החירום ובעצירה האוטונומית.</value>
     <comment>[AI-generated] Fixed width. Keep the full explanation of who controls E-Stop and A-Stops in the narrow FMS panel.</comment>
   </data>
   <data name="AllianceStation" xml:space="preserve">
@@ -141,11 +141,11 @@
     <comment>[AI-generated] Fixed width. Use a short abbreviation for a missing battery reading.</comment>
   </data>
   <data name="DsBattery_ToolTip" xml:space="preserve">
-    <value>סוללת התחנה: {0}</value>
+    <value>סוללת ה-DS: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusDisconnected" xml:space="preserve">
-    <value>אין חיבור ל־Wi-Fi</value>
+    <value>אין חיבור ל-Wi-Fi</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusConnected" xml:space="preserve">
@@ -157,11 +157,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusConnectedSsidFormat" xml:space="preserve">
-    <value>חיבור לרשת Wi-Fi בשם {0}</value>
+    <value>מחובר ל-Wi-Fi: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Wireless_StatusConnectedSsidSignalFormat" xml:space="preserve">
-    <value>חיבור לרשת Wi-Fi בשם {0}, עוצמת אות: {1}%</value>
+    <value>מחובר ל-Wi-Fi: {0}, עוצמת אות: {1}%</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceStatus_CpuNA" xml:space="preserve">
@@ -181,19 +181,19 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Radio" xml:space="preserve">
-    <value>זמן תגובה של הרדיו</value>
+    <value>פינג לרדיו</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Robot" xml:space="preserve">
-    <value>זמן תגובה של הרובוט</value>
+    <value>פינג לרובוט</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_RobotWiFi" xml:space="preserve">
-    <value>זמן תגובה של רשת הרובוט</value>
+    <value>פינג ל-Wi-Fi של הרובוט</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Fms" xml:space="preserve">
-    <value>זמן תגובה של מערכת המגרש. נקודה לבנה מציינת שהתקבלה חבילת UDP.</value>
+    <value>פינג ל-FMS; נקודה לבנה מציינת שהתקבלה חבילת UDP.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Ds" xml:space="preserve">
@@ -241,7 +241,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Guide" xml:space="preserve">
-    <value>מדריך</value>
+    <value>Guide</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Start" xml:space="preserve">
@@ -341,7 +341,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickView_Povs" xml:space="preserve">
-    <value>כיוונים</value>
+    <value>POV</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargingPercent" xml:space="preserve">
@@ -349,7 +349,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargedPercent" xml:space="preserve">
-    <value>נטען ({0}%)</value>
+    <value>טעונה ({0}%)</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Charging" xml:space="preserve">
@@ -381,11 +381,11 @@
     <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_TeleOperated" xml:space="preserve">
-    <value>שליטת הנהג</value>
+    <value>טלאופ</value>
     <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_Utility" xml:space="preserve">
-    <value>כלי עזר</value>
+    <value>שירות</value>
     <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_Header" xml:space="preserve">
@@ -401,7 +401,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ExitDriverStation" xml:space="preserve">
-    <value>יציאה מ־Driver Station</value>
+    <value>יציאה מ-Driver Station</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ExitQuestion" xml:space="preserve">
@@ -461,19 +461,19 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_AllowJoysticksInAuto" xml:space="preserve">
-    <value>מתן אפשרות לשימוש בבקרים במצב אוטונומי</value>
+    <value>שימוש בבקרים באוטונומי</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_EnableGamepadShortcuts" xml:space="preserve">
-    <value>הפעלת קיצורים לבחירת מיקום הבקר</value>
+    <value>קיצורים לבחירת מיקום הבקר</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_UseWiFiStaticAddress" xml:space="preserve">
-    <value>שימוש בכתובת IP קבועה ברשת Wi-Fi</value>
+    <value>כתובת IP קבועה ב-Wi-Fi</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_AutoEnableTeleop" xml:space="preserve">
-    <value>הפעלה אוטומטית של שליטת הנהג במצב משחק</value>
+    <value>הפעלה אוטומטית של טלאופ במצב משחק</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_AutoDisableWhenTimerEnds" xml:space="preserve">
@@ -561,7 +561,7 @@
     <comment>[AI-generated] Fixed width. This is line 2 of a two-line button label. Check both lines together.</comment>
   </data>
   <data name="Settings_RebootRobot" xml:space="preserve">
-    <value>הפעלה מחדש של Systemcore</value>
+    <value>אתחול Systemcore</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough for one of three buttons in a row.</comment>
   </data>
   <data name="Settings_ResetTimesToFtc_1" xml:space="preserve">
@@ -601,15 +601,15 @@
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleDelay" xml:space="preserve">
-    <value>השהיית נהג</value>
+    <value>עיכוב טלאופ</value>
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleTime" xml:space="preserve">
-    <value>זמן נהג</value>
+    <value>זמן טלאופ</value>
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_ShowDebugGraph" xml:space="preserve">
-    <value>הצגת גרף לאיתור תקלות</value>
+    <value>הצגת גרף דיבאג</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_OpenLogViewer" xml:space="preserve">
@@ -621,7 +621,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_SetDeviceClock" xml:space="preserve">
-    <value>כוונון שעון המכשיר</value>
+    <value>כיוון שעון המכשיר</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DeviceTime" xml:space="preserve">
@@ -637,7 +637,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ViewSettings" xml:space="preserve">
-    <value>הצגת הגדרות מ־Systemcore</value>
+    <value>הצגת הגדרות מ-Systemcore</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ApplySettings" xml:space="preserve">
@@ -645,27 +645,27 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ApplySettingsConfirmation" xml:space="preserve">
-    <value>המכשיר יתחבר לרשת ה־Wi-Fi שפרטיה נקראו מ־Systemcore דרך USB. להמשיך?</value>
+    <value>המכשיר יתחבר לרשת ה-Wi-Fi שפרטיה נקראו מ-Systemcore דרך USB. להמשיך?</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ForgetWifiNetworks" xml:space="preserve">
-    <value>שכחת רשתות Wi-Fi</value>
+    <value>מחיקת רשתות Wi-Fi</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworksForgotten" xml:space="preserve">
-    <value>רשתות ה־Wi-Fi השמורות נמחקו.</value>
+    <value>רשתות ה-Wi-Fi השמורות נמחקו.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_SettingsSavedUnplugUsb" xml:space="preserve">
-    <value>נוצר חיבור לרשת ה־Wi-Fi של Systemcore. נתקו את כבל ה־USB.</value>
+    <value>נוצר חיבור לרשת ה-Wi-Fi של Systemcore. נתקו את כבל ה-USB.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworkAlreadyConnectedFormat" xml:space="preserve">
-    <value>כבר קיים חיבור לרשת {0}.</value>
+    <value>כבר מחובר לרשת {0}.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworkNotInRangeFormat" xml:space="preserve">
-    <value>רשת ה־Wi-Fi של Systemcore בשם ״{0}״ מחוץ לטווח.</value>
+    <value>רשת ה-Wi-Fi של Systemcore בשם "{0}" מחוץ לטווח.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiApSsidFormat" xml:space="preserve">
@@ -717,43 +717,43 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_Disconnected" xml:space="preserve">
-    <value>אין חיבור ל־Wi-Fi</value>
+    <value>אין חיבור ל-Wi-Fi</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ConnectedFormat" xml:space="preserve">
-    <value>חיבור לרשת {0}</value>
+    <value>מחובר לרשת {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ConnectedSignalFormat" xml:space="preserve">
-    <value>חיבור לרשת {0}, עוצמת אות: {1}%</value>
+    <value>מחובר לרשת {0}, עוצמת אות: {1}%</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_RefreshTimedOut" xml:space="preserve">
-    <value>תם הזמן הקצוב לרענון פרטי ה־Wi-Fi.</value>
+    <value>תם הזמן הקצוב לרענון פרטי ה-Wi-Fi.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_RefreshFailedFormat" xml:space="preserve">
-    <value>רענון פרטי ה־Wi-Fi נכשל. פרטים: {0}</value>
+    <value>רענון פרטי ה-Wi-Fi נכשל. פרטים: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetWifiNetworks" xml:space="preserve">
-    <value>שכחת כל רשתות ה־Wi-Fi</value>
+    <value>מחיקת כל רשתות ה-Wi-Fi</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetConfirmation" xml:space="preserve">
-    <value>כל רשתות ה־Wi-Fi השמורות במכשיר זה יימחקו. להמשיך?</value>
+    <value>כל רשתות ה-Wi-Fi השמורות במכשיר זה יימחקו. להמשיך?</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetTimedOut" xml:space="preserve">
-    <value>תם הזמן הקצוב למחיקת רשתות ה־Wi-Fi.</value>
+    <value>תם הזמן הקצוב למחיקת רשתות ה-Wi-Fi.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_ForgetFailedFormat" xml:space="preserve">
-    <value>מחיקת רשתות ה־Wi-Fi נכשלה. פרטים: {0}</value>
+    <value>מחיקת רשתות ה-Wi-Fi נכשלה. פרטים: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_WifiNetworksForgotten" xml:space="preserve">
-    <value>רשתות ה־Wi-Fi השמורות נמחקו.</value>
+    <value>רשתות ה-Wi-Fi השמורות נמחקו.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiInformation_SyncSettingsOverUsb" xml:space="preserve">
@@ -797,7 +797,7 @@
     <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
   </data>
   <data name="KnownWifiNetworks_Forget" xml:space="preserve">
-    <value>שכחת הרשת</value>
+    <value>מחיקת הרשת</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
   </data>
   <data name="KnownWifiNetworks_LoadTimedOut" xml:space="preserve">
@@ -877,7 +877,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectConfirmationFormat" xml:space="preserve">
-    <value>חיבור ה־Wi-Fi יעבור לרשת {0}. להמשיך?</value>
+    <value>חיבור ה-Wi-Fi יעבור לרשת {0}. להמשיך?</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Secured" xml:space="preserve">
@@ -897,7 +897,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ScanFailedFormat" xml:space="preserve">
-    <value>סריקת רשתות ה־Wi-Fi נכשלה. פרטים: {0}</value>
+    <value>סריקת רשתות ה-Wi-Fi נכשלה. פרטים: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_ConnectingFormat" xml:space="preserve">
@@ -933,27 +933,27 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetDeviceClock" xml:space="preserve">
-    <value>כוונון שעון המכשיר</value>
+    <value>כיוון שעון המכשיר</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SelectDateTime" xml:space="preserve">
-    <value>לפני כוונון שעון המכשיר יש לבחור תאריך, שעה ואזור זמן.</value>
+    <value>לפני כיוון שעון המכשיר יש לבחור תאריך, שעה ואזור זמן.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetConfirmationFormat" xml:space="preserve">
-    <value>לכוון את שעון המכשיר ל־{0} באזור הזמן {1}?</value>
+    <value>לכוון את שעון המכשיר ל-{0} באזור הזמן {1}?</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetSuccessFormat" xml:space="preserve">
-    <value>שעון המכשיר כוון ל־{0} באזור הזמן {1}.</value>
+    <value>שעון המכשיר כוון ל-{0} באזור הזמן {1}.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetTimedOut" xml:space="preserve">
-    <value>תם הזמן הקצוב לכוונון שעון המכשיר.</value>
+    <value>תם הזמן הקצוב לכיוון שעון המכשיר.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceClock_SetFailedFormat" xml:space="preserve">
-    <value>כוונון שעון המכשיר נכשל. פרטים: {0}</value>
+    <value>כיוון שעון המכשיר נכשל. פרטים: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Confirmation_Title" xml:space="preserve">
@@ -973,19 +973,19 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="AlertsPage_PopOut" xml:space="preserve">
-    <value>פתיחת ההתראות בחלון נפרד</value>
+    <value>פתיחת ההתראות בחלון צף</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisplayPage_PopOut" xml:space="preserve">
-    <value>פתיחת התצוגה בחלון נפרד</value>
+    <value>פתיחת התצוגה בחלון צף</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PopOut" xml:space="preserve">
-    <value>פתיחת יומן המסוף בחלון נפרד</value>
+    <value>פתיחת יומן המסוף בחלון צף</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotLogMessagesSkipped" xml:space="preserve">
-    <value>[תחנת הנהג דילגה על {0:N0} הודעות מיומן הרובוט]</value>
+    <value>[בוצע דילוג על {0:N0} הודעות מיומן הרובוט ב-Driver Station]</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogWindow_Title" xml:space="preserve">
@@ -1005,7 +1005,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_WebpageAvailableAt" xml:space="preserve">
-    <value>כתובת דף האינטרנט</value>
+    <value>כתובת דף האינטרנט:</value>
     <comment>[AI-generated] Fixed width. Leave room for the address on the same line.</comment>
   </data>
   <data name="Settings_EmbeddedWebpageLocation" xml:space="preserve">
@@ -1085,7 +1085,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Description" xml:space="preserve">
-    <value>תחנת הנהג של FIRST תומכת בקיצורי המקשים הבאים. הקיצורים מזוהים גם כשהיישום פועל ברקע.</value>
+    <value>FIRST DS תומך בקיצורי המקשים הבאים. הקיצורים מזוהים גם כשהיישום פועל ברקע.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Key" xml:space="preserve">
@@ -1133,7 +1133,7 @@
     <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_LeftControlDescription" xml:space="preserve">
-    <value>רענון רשימת הבקרים המחוברים. בדרך כלל בקרים חדשים מזוהים רק כשהרובוט מושבת או כשמסך הבקרים פתוח. קיצור זה מאפשר לסרוק מחדש מכל מסך בתחנת הנהג. במסך הבקרים הסריקה מתבצעת תמיד.</value>
+    <value>רענון רשימת הבקרים המחוברים. בדרך כלל בקרים חדשים מזוהים רק כשהרובוט מושבת או כשמסך הבקרים פתוח. קיצור זה מאפשר לסרוק מחדש מכל מסך ב-DS. במסך הבקרים הסריקה מתבצעת תמיד.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_ResetEstop" xml:space="preserve">
@@ -1197,7 +1197,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_PopOut" xml:space="preserve">
-    <value>פתיחת המצלמה בחלון נפרד</value>
+    <value>פתיחת המצלמה בחלון צף</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="CameraWindow_Title" xml:space="preserve">
@@ -1217,7 +1217,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_SystemcoreUpdateRequired" xml:space="preserve">
-    <value>כדי לטעון מצלמות נדרשת גרסה חדשה יותר של תמונת המערכת של Systemcore.</value>
+    <value>כדי לטעון מצלמות נדרשת גרסת מערכת (Image) חדשה יותר ל-Systemcore.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusLoadingCameras" xml:space="preserve">
@@ -1229,11 +1229,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusFindingAddress" xml:space="preserve">
-    <value>מתבצע חיפוש כתובת מצלמה נגישה…</value>
+    <value>מתבצע חיפוש כתובת זמינה למצלמה…</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_AddressLookupTimedOut" xml:space="preserve">
-    <value>תם הזמן הקצוב לחיפוש כתובת מצלמה נגישה.</value>
+    <value>תם הזמן הקצוב לחיפוש כתובת זמינה למצלמה.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_AddressLookupFailedFormat" xml:space="preserve">
@@ -1269,7 +1269,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusFrameReady" xml:space="preserve">
-    <value>התמונה התקבלה. לעדכון בחרו באפשרות ״תמונה חדשה״.</value>
+    <value>התמונה התקבלה. לעדכון בחרו באפשרות "תמונה חדשה".</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_FrameFailedFormat" xml:space="preserve">
@@ -1301,7 +1301,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ExitTitle" xml:space="preserve">
-    <value>לצאת מ־Driver Station?</value>
+    <value>לצאת מ-Driver Station?</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Exit_ConfirmYes" xml:space="preserve">
@@ -1317,7 +1317,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_Title" xml:space="preserve">
-    <value>מדמה הרובוט של FIRST</value>
+    <value>סימולטור הרובוט של FIRST</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_File" xml:space="preserve">
@@ -1341,7 +1341,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_Close" xml:space="preserve">
-    <value>סגירת מדמה הרובוט של FIRST</value>
+    <value>סגירת סימולטור הרובוט של FIRST</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_Help" xml:space="preserve">
@@ -1349,7 +1349,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Menu_About" xml:space="preserve">
-    <value>אודות מדמה הרובוט של FIRST</value>
+    <value>אודות סימולטור הרובוט של FIRST</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_Battery" xml:space="preserve">
@@ -1385,11 +1385,11 @@
     <comment>[AI-generated] Fixed width. Keep this button label short enough to fit next to the icon on the Driver Hub.</comment>
   </data>
   <data name="CrashPage_PopOut" xml:space="preserve">
-    <value>פתיחת יומן הקריסה בחלון נפרד</value>
+    <value>פתיחת יומן הקריסה בחלון צף</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_SendTrace" xml:space="preserve">
-    <value>שליחת עקבה</value>
+    <value>שליחת Trace</value>
     <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_CrashProgram" xml:space="preserve">
@@ -1401,7 +1401,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Description" xml:space="preserve">
-    <value>שלחו לתחנת הנהג המחוברת שורות ממסוף הרובוט והודעות שגיאה, בנפרד או בקבוצות ממוספרות.</value>
+    <value>שלחו אל Driver Station המחובר שורות ממסוף הרובוט והודעות שגיאה, בנפרד או בקבוצות ממוספרות.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Message" xml:space="preserve">
@@ -1429,7 +1429,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Delay" xml:space="preserve">
-    <value>השהיה להודעה (מ״ש):</value>
+    <value>השהיה להודעה (ms):</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_SendLine" xml:space="preserve">
@@ -1533,7 +1533,7 @@
     <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColHash" xml:space="preserve">
-    <value>גיבוב</value>
+    <value>Hash</value>
     <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColForeground" xml:space="preserve">
@@ -1561,7 +1561,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelHash" xml:space="preserve">
-    <value>גיבוב:</value>
+    <value>Hash:</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelForeground" xml:space="preserve">
@@ -1593,7 +1593,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Requesting" xml:space="preserve">
-    <value>נשלחה בקשה למצב</value>
+    <value>בקשה למצב</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_FmsLiteMode" xml:space="preserve">
@@ -1601,11 +1601,11 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_NoRadio" xml:space="preserve">
-    <value>לרדיו</value>
+    <value>רדיו</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_NoRobot" xml:space="preserve">
-    <value>לרובוט</value>
+    <value>רובוט</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Connection" xml:space="preserve">
@@ -1633,7 +1633,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OnBotOverride" xml:space="preserve">
-    <value>עקיפת בקרה ב־OnBot</value>
+    <value>עקיפת בקרה ב-OnBot</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_OverrideEnabled" xml:space="preserve">
@@ -1645,19 +1645,19 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_DsEnabled" xml:space="preserve">
-    <value>תחנת הנהג פעילה</value>
+    <value>DS פעיל</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_DsDisabled" xml:space="preserve">
-    <value>תחנת הנהג מושבתת</value>
+    <value>DS מושבת</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_DsEStopped" xml:space="preserve">
-    <value>עצירת חירום בתחנה</value>
+    <value>עצירת חירום ב-DS</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_WaitingFor" xml:space="preserve">
-    <value>ממתינים לטעינת</value>
+    <value>בהמתנה לטעינת</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OpModes" xml:space="preserve">
@@ -1665,11 +1665,11 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_HeadRef" xml:space="preserve">
-    <value>השופט הראשי</value>
+    <value>שופט ראשי</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_EStopped" xml:space="preserve">
-    <value>הפעיל עצירת חירום</value>
+    <value>עצירת חירום</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_ResetEStopTip" xml:space="preserve">
@@ -1689,7 +1689,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_RobotShowingEmergencyStopped2" xml:space="preserve">
-    <value>אתחלו רובוט ותחנה</value>
+    <value>אתחלו רובוט ו-DS</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Robot" xml:space="preserve">
@@ -1701,7 +1701,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Watchdog" xml:space="preserve">
-    <value>מנגנון הפיקוח</value>
+    <value>Watchdog</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_NotFed" xml:space="preserve">
@@ -1717,19 +1717,19 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectUtility" xml:space="preserve">
-    <value>בחרו תוכנית עזר</value>
+    <value>בחרו שירות</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OpMode" xml:space="preserve">
-    <value>מסוג OpMode</value>
+    <value>OpMode</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectAuto" xml:space="preserve">
-    <value>בחרו תוכנית אוטונומית</value>
+    <value>בחרו אוטונומי</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectTeleop" xml:space="preserve">
-    <value>בחרו תוכנית נהג</value>
+    <value>בחרו טלאופ</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Unknown" xml:space="preserve">
@@ -1741,7 +1741,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Utility" xml:space="preserve">
-    <value>כלי עזר</value>
+    <value>שירות</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Autonomous" xml:space="preserve">
@@ -1749,7 +1749,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_TeleOperated" xml:space="preserve">
-    <value>שליטת הנהג</value>
+    <value>טלאופ</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Enabled" xml:space="preserve">
@@ -1761,7 +1761,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Bypassed" xml:space="preserve">
-    <value>דולג</value>
+    <value>נעקף</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Countdown" xml:space="preserve">
@@ -1793,15 +1793,15 @@
     <comment>[AI-generated] Fixed width. Keep this indicator short so the text stays readable when scaled down.</comment>
   </data>
   <data name="Control_Tele" xml:space="preserve">
-    <value>נהג</value>
+    <value>טלאופ</value>
     <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Auto" xml:space="preserve">
-    <value>אוטו׳</value>
+    <value>אוטונומי</value>
     <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Util" xml:space="preserve">
-    <value>עזר</value>
+    <value>שירות</value>
     <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Match" xml:space="preserve">
@@ -1809,7 +1809,7 @@
     <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Simulation" xml:space="preserve">
-    <value>הדמיה</value>
+    <value>סימולציה</value>
     <comment>[AI-generated] Fixed width. Keep the address status on one line.</comment>
   </data>
   <data name="Control_UnknownIp" xml:space="preserve">
@@ -1821,7 +1821,7 @@
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_EnableTele" xml:space="preserve">
-    <value>הפעל נהיגה</value>
+    <value>הפעל טלאופ</value>
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Enable" xml:space="preserve">
@@ -1861,11 +1861,11 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_PayloadCrc" xml:space="preserve">
-    <value>שגיאת CRC בנתונים</value>
+    <value>CRC בנתונים</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_HeaderCrc" xml:space="preserve">
-    <value>שגיאת CRC בכותרת</value>
+    <value>CRC בכותרת</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_BadVersion" xml:space="preserve">
@@ -1873,7 +1873,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_MultipleDs" xml:space="preserve">
-    <value>מספר תחנות נהג</value>
+    <value>ריבוי חיבורי DS</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_WriteFailure" xml:space="preserve">
@@ -1885,11 +1885,11 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DsPayloadCrc" xml:space="preserve">
-    <value>שגיאת CRC בנתוני DS</value>
+    <value>CRC בנתוני DS</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DsHeaderCrc" xml:space="preserve">
-    <value>שגיאת CRC בכותרת DS</value>
+    <value>CRC בכותרת DS</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="Plot_LostPackets" xml:space="preserve">
@@ -1901,11 +1901,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_LoopDelta" xml:space="preserve">
-    <value>לולאה Δ</value>
+    <value>Δ לולאה</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_UiLoopDelta" xml:space="preserve">
-    <value>ממשק Δ</value>
+    <value>Δ ממשק</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Plot_Loop" xml:space="preserve">
@@ -1917,7 +1917,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DashboardYearFormat" xml:space="preserve">
-    <value>לוח בקרה (שנה: {0})</value>
+    <value>דשבורד (שנה: {0})</value>
     <comment>[AI-generated] Fixed width. Leave room for the dashboard selector next to the year.</comment>
   </data>
   <data name="Settings_DashboardNone" xml:space="preserve">
@@ -1925,7 +1925,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DashboardLaunchFailedFormat" xml:space="preserve">
-    <value>הפעלת לוח הבקרה {0} באמצעות {1} נכשלה: {2}</value>
+    <value>הפעלת הדשבורד {0} באמצעות {1} נכשלה: {2}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Unknown" xml:space="preserve">
@@ -1945,7 +1945,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_JoystickTypeFormat" xml:space="preserve">
-    <value>סוג מוט היגוי: {0}</value>
+    <value>סוג ג'ויסטיק: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_GamepadTypeFormat" xml:space="preserve">
@@ -2017,7 +2017,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_UnsupportedVersionFormat" xml:space="preserve">
-    <value>התקבלה מ־FMS חבילת UDP עם גרסת תקשורת שאינה נתמכת ({0}).</value>
+    <value>התקבלה מ-FMS חבילת UDP עם גרסת תקשורת שאינה נתמכת ({0}).</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceStatus_BatteryFormat" xml:space="preserve">
@@ -2041,11 +2041,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotRadio" xml:space="preserve">
-    <value>רדיו הרובוט (.1)</value>
+    <value>רדיו הרובוט (‎.1)</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_FieldAp" xml:space="preserve">
-    <value>נקודת הגישה במגרש (.4)</value>
+    <value>נקודת הגישה במגרש (‎.4)</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotWifi" xml:space="preserve">
@@ -2101,11 +2101,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_FmsConnected" xml:space="preserve">
-    <value>נוצר חיבור ל־FMS</value>
+    <value>חיבור ל-FMS</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_FmsDisconnected" xml:space="preserve">
-    <value>החיבור ל־FMS נותק</value>
+    <value>ניתוק מ-FMS</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_MatchEnded" xml:space="preserve">
@@ -2125,11 +2125,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_GameBar" xml:space="preserve">
-    <value>סרגל המשחקים</value>
+    <value>Game Bar</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_AutoTimerExpired" xml:space="preserve">
-    <value>תום הזמן האוטונומי</value>
+    <value>תום זמן האוטונומי</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_StopCodeButton" xml:space="preserve">
@@ -2137,19 +2137,19 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_SimulationConnected" xml:space="preserve">
-    <value>נוצר חיבור להדמיה</value>
+    <value>חיבור לסימולציה</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_SimulationDisconnected" xml:space="preserve">
-    <value>החיבור להדמיה נותק</value>
+    <value>ניתוק מהסימולציה</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftStick" xml:space="preserve">
-    <value>מוט שמאלי</value>
+    <value>סטיק שמאלי</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightStick" xml:space="preserve">
-    <value>מוט ימני</value>
+    <value>סטיק ימני</value>
     <comment>[AI-generated]</comment>
   </data>
 </root>

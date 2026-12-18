@@ -17,11 +17,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="AppInitializationError_Message" xml:space="preserve">
-    <value>Uygulama başlatılamadı. Bu genellikle Driver Station zaten çalışıyorsa olur. Hata iletisi aşağıda gösteriliyor.</value>
+    <value>Uygulama başlatılamadı. Bu sorun genellikle başka bir Driver Station zaten çalışıyorken oluşur. Hata mesajı aşağıda gösteriliyor.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="About_BuiltWith" xml:space="preserve">
-    <value>Bu ürün WPI ve FIRST desteğiyle geliştirilmiştir.</value>
+    <value>Bu ürün WPI ve FIRST desteğiyle geliştirildi.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="About_ThirdPartyLicenses" xml:space="preserve">
@@ -37,7 +37,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardPermissionError_Message" xml:space="preserve">
-    <value>FIRST Driver Station için giriş izleme izni verilmedi. Uygulamanın sistem genelinde tuş vuruşlarını algılayabilmesi için bu izin gereklidir. İzni nasıl vereceğinizi öğrenmek için belgelere bakın veya bir sonraki izin isteğini onaylayın.</value>
+    <value>FIRST Driver Station için giriş izleme izni verilmedi. Uygulamanın sistem genelinde tuş vuruşlarını algılayabilmesi için bu izin gerekir. İzni nasıl vereceğinizi öğrenmek için belgelere bakın veya bir sonraki izin isteğini onaylayın.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardMissingError_Message1" xml:space="preserve">
@@ -65,7 +65,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_NoFms" xml:space="preserve">
-    <value>Bu işletim sistemi resmî müsabaka maçlarında kullanılamaz. İzin verilen işletim sistemleri ve cihazlar için oyun kılavuzuna bakın.</value>
+    <value>Bu işletim sistemi resmî yarışma maçlarında kullanılamaz. İzin verilen işletim sistemleri ve cihazlar için oyun kılavuzuna bakın.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_EStop" xml:space="preserve">
@@ -165,7 +165,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="DeviceStatus_CpuNA" xml:space="preserve">
-    <value>CPU: Yok</value>
+    <value>CPU: —</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Comms_ConnectionStatus" xml:space="preserve">
@@ -205,19 +205,19 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadUp" xml:space="preserve">
-    <value>Yön tuşu yukarı</value>
+    <value>Yukarı yön tuşu</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadDown" xml:space="preserve">
-    <value>Yön tuşu aşağı</value>
+    <value>Aşağı yön tuşu</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadLeft" xml:space="preserve">
-    <value>Yön tuşu sol</value>
+    <value>Sol yön tuşu</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadRight" xml:space="preserve">
-    <value>Yön tuşu sağ</value>
+    <value>Sağ yön tuşu</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceUp" xml:space="preserve">
@@ -341,7 +341,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickView_Povs" xml:space="preserve">
-    <value>Yönler</value>
+    <value>POV</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargingPercent" xml:space="preserve">
@@ -349,7 +349,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargedPercent" xml:space="preserve">
-    <value>Şarj edildi (%{0})</value>
+    <value>Şarj oldu (%{0})</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Charging" xml:space="preserve">
@@ -357,7 +357,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_Charged" xml:space="preserve">
-    <value>Şarj edildi</value>
+    <value>Şarj dolu</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_NoBattery" xml:space="preserve">
@@ -381,7 +381,7 @@
     <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_TeleOperated" xml:space="preserve">
-    <value>Sürücü modu</value>
+    <value>Teleop</value>
     <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_Utility" xml:space="preserve">
@@ -421,7 +421,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Control_RenewDhcpLease" xml:space="preserve">
-    <value>DHCP kirasını yenile</value>
+    <value>DHCP kiralamasını yenile</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_GeneralTab" xml:space="preserve">
@@ -465,7 +465,7 @@
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_EnableGamepadShortcuts" xml:space="preserve">
-    <value>Oyun kolu yuva kısayollarını etkinleştir</value>
+    <value>Oyun kolu yuva kısayolları</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_UseWiFiStaticAddress" xml:space="preserve">
@@ -473,7 +473,7 @@
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_AutoEnableTeleop" xml:space="preserve">
-    <value>Maçta sürücü kontrolünü otomatik başlat</value>
+    <value>Maçta teleop'u otomatik etkinleştir</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_AutoDisableWhenTimerEnds" xml:space="preserve">
@@ -485,11 +485,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_Windowed" xml:space="preserve">
-    <value>Pencerede</value>
+    <value>Pencereli</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_Dock" xml:space="preserve">
-    <value>Sabitle</value>
+    <value>Sabit</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_Mini" xml:space="preserve">
@@ -605,19 +605,19 @@
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleTime" xml:space="preserve">
-    <value>Tele süresi</value>
+    <value>Teleop süresi</value>
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_ShowDebugGraph" xml:space="preserve">
-    <value>Hata ayıklama grafiğini göster</value>
+    <value>Hata ayıklama grafiği</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_OpenLogViewer" xml:space="preserve">
-    <value>Günlükleri tarayıcıda aç</value>
+    <value>Logları tarayıcıda aç</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_OpenLogsFolder" xml:space="preserve">
-    <value>Günlük klasörünü aç</value>
+    <value>Log klasörünü aç</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_SetDeviceClock" xml:space="preserve">
@@ -661,11 +661,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworkAlreadyConnectedFormat" xml:space="preserve">
-    <value>Zaten bağlı olunan ağ: {0}.</value>
+    <value>{0} ağına zaten bağlısınız.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworkNotInRangeFormat" xml:space="preserve">
-    <value>Systemcore Wi-Fi ağı “{0}” kapsama alanı dışında.</value>
+    <value>“{0}” Systemcore Wi-Fi ağı kapsama alanı dışında.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiApSsidFormat" xml:space="preserve">
@@ -969,7 +969,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_ClearLogs" xml:space="preserve">
-    <value>Günlükleri temizle</value>
+    <value>Logları temizle</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="AlertsPage_PopOut" xml:space="preserve">
@@ -981,15 +981,15 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PopOut" xml:space="preserve">
-    <value>Konsol günlüğünü ayrı pencerede aç</value>
+    <value>Konsol logunu ayrı pencerede aç</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotLogMessagesSkipped" xml:space="preserve">
-    <value>[Driver Station, robot günlüğündeki {0:N0} iletiyi atladı]</value>
+    <value>[Driver Station, robot logundaki {0:N0} mesajı atladı]</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogWindow_Title" xml:space="preserve">
-    <value>Konsol günlüğü</value>
+    <value>Konsol logu</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisplayWindow_Title" xml:space="preserve">
@@ -1001,7 +1001,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_WebServerApiKey_Tip" xml:space="preserve">
-    <value>Web sunucusuna tarayıcıdan erişmek için gereklidir. Bu anahtarı Override Files web arayüzüne kopyalayın.</value>
+    <value>Web sunucusuna tarayıcıdan erişmek için gerekir. Bu anahtarı Override Files web arayüzüne kopyalayın.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_WebpageAvailableAt" xml:space="preserve">
@@ -1109,7 +1109,7 @@
     <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_BackspaceDescription" xml:space="preserve">
-    <value>Robotu A-Stop ile durdurur. Maç modunda robot otonom dönemin sonuna kadar devre dışı kalır. Otonom modda robotu devre dışı bırakır.</value>
+    <value>Robotu A-Stop ile durdurur. Maç modunda robot otonom süresinin sonuna kadar devre dışı kalır. Otonom modda robotu devre dışı bırakır.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Enter" xml:space="preserve">
@@ -1141,7 +1141,7 @@
     <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_ResetEstopDescription" xml:space="preserve">
-    <value>E-Stop'u sıfırlamak için 1 saniye basılı tutun.</value>
+    <value>1 saniye basılı tutulduğunda E-Stop'u sıfırlar.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Control" xml:space="preserve">
@@ -1165,7 +1165,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Logs" xml:space="preserve">
-    <value>Günlükler</value>
+    <value>Loglar</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Display" xml:space="preserve">
@@ -1217,7 +1217,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_SystemcoreUpdateRequired" xml:space="preserve">
-    <value>Kameraları yüklemek için daha yeni bir Systemcore sistem görüntüsü gerekiyor.</value>
+    <value>Kameraları yüklemek için daha yeni bir Systemcore imajı gerekiyor.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusLoadingCameras" xml:space="preserve">
@@ -1381,15 +1381,15 @@
     <comment>[AI-generated] Fixed width. Keep this button label short enough to fit next to the icon on the Driver Hub.</comment>
   </data>
   <data name="CrashPage_CloseCrashLog" xml:space="preserve">
-    <value>Çökme günlüğünü kapat</value>
+    <value>Çökme logunu kapat</value>
     <comment>[AI-generated] Fixed width. Keep this button label short enough to fit next to the icon on the Driver Hub.</comment>
   </data>
   <data name="CrashPage_PopOut" xml:space="preserve">
-    <value>Çökme günlüğünü ayrı pencerede aç</value>
+    <value>Çökme logunu ayrı pencerede aç</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_SendTrace" xml:space="preserve">
-    <value>İz gönder</value>
+    <value>Trace gönder</value>
     <comment>[AI-generated] Fixed width. Keep this label within one of four columns in the simulator.</comment>
   </data>
   <data name="MainWindow_CrashProgram" xml:space="preserve">
@@ -1401,11 +1401,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Description" xml:space="preserve">
-    <value>Bağlı Driver Station'a robot konsolu satırlarını ve hata iletilerini tek tek veya numaralı gruplar hâlinde gönderin.</value>
+    <value>Bağlı Driver Station'a robot konsolu satırlarını ve hata mesajlarını tek tek veya numaralı gruplar hâlinde gönderin.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Message" xml:space="preserve">
-    <value>Konsol iletisi:</value>
+    <value>Konsol mesajı:</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_ErrorDetails" xml:space="preserve">
@@ -1425,11 +1425,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_LineCount" xml:space="preserve">
-    <value>İleti sayısı:</value>
+    <value>Mesaj sayısı:</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Delay" xml:space="preserve">
-    <value>İleti başına gecikme (ms):</value>
+    <value>Mesaj başına gecikme (ms):</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_SendLine" xml:space="preserve">
@@ -1453,7 +1453,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_LinesSent" xml:space="preserve">
-    <value>ileti gönderildi</value>
+    <value>mesaj gönderildi</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="AlertsWindow_Title" xml:space="preserve">
@@ -1461,7 +1461,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="CrashWindow_Title" xml:space="preserve">
-    <value>Çökme günlüğü</value>
+    <value>Çökme logu</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_ColGroup" xml:space="preserve">
@@ -1533,7 +1533,7 @@
     <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColHash" xml:space="preserve">
-    <value>Özet</value>
+    <value>Hash</value>
     <comment>[AI-generated] Fixed width. Keep this heading on one line in the simulator table.</comment>
   </data>
   <data name="OpModes_ColForeground" xml:space="preserve">
@@ -1561,7 +1561,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelHash" xml:space="preserve">
-    <value>Özet:</value>
+    <value>Hash:</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_LabelForeground" xml:space="preserve">
@@ -1637,11 +1637,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_OverrideEnabled" xml:space="preserve">
-    <value>OnBot devrede</value>
+    <value>Denetim etkin</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OverrideDisabled" xml:space="preserve">
-    <value>OnBot devre dışı</value>
+    <value>Denetim devre dışı</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_DsEnabled" xml:space="preserve">
@@ -1729,7 +1729,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectTeleop" xml:space="preserve">
-    <value>Sürüş OpMode'u</value>
+    <value>Teleop OpMode'u</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Unknown" xml:space="preserve">
@@ -1749,7 +1749,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_TeleOperated" xml:space="preserve">
-    <value>Sürücü kontrolü</value>
+    <value>Teleop</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Enabled" xml:space="preserve">
@@ -1793,15 +1793,15 @@
     <comment>[AI-generated] Fixed width. Keep this indicator short so the text stays readable when scaled down.</comment>
   </data>
   <data name="Control_Tele" xml:space="preserve">
-    <value>Sürüş</value>
+    <value>Teleop</value>
     <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Auto" xml:space="preserve">
-    <value>Oto</value>
+    <value>Otonom</value>
     <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Util" xml:space="preserve">
-    <value>Araç</value>
+    <value>Yardımcı</value>
     <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Match" xml:space="preserve">
@@ -1821,7 +1821,7 @@
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_EnableTele" xml:space="preserve">
-    <value>Sürüşü aç</value>
+    <value>Teleop'u aç</value>
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Enable" xml:space="preserve">
@@ -1849,7 +1849,7 @@
     <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_BypassDescription" xml:space="preserve">
-    <value>Etkinleştirme sinyali veya OpMode göndermeden otonom dönemi atlar.</value>
+    <value>Etkinleştirme sinyali veya OpMode göndermeden otonomu atlar.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_EmergencyStopped" xml:space="preserve">
@@ -1917,7 +1917,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DashboardYearFormat" xml:space="preserve">
-    <value>Panel (yıl: {0})</value>
+    <value>Dashboard (yıl: {0})</value>
     <comment>[AI-generated] Fixed width. Leave room for the dashboard selector next to the year.</comment>
   </data>
   <data name="Settings_DashboardNone" xml:space="preserve">
@@ -1925,7 +1925,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DashboardLaunchFailedFormat" xml:space="preserve">
-    <value>{0} paneli {1} ile başlatılamadı: {2}</value>
+    <value>{0} dashboard'u {1} ile başlatılamadı: {2}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Unknown" xml:space="preserve">
@@ -1949,7 +1949,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_GamepadTypeFormat" xml:space="preserve">
-    <value>Kol türü: {0}</value>
+    <value>Oyun kolu türü: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_OutputsFormat" xml:space="preserve">
@@ -2001,7 +2001,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_MoveToFormat" xml:space="preserve">
-    <value>Şuraya geçin: {0}</value>
+    <value>{0} istasyonuna geçin</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_Waiting" xml:space="preserve">
@@ -2057,7 +2057,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PreferencesNoPath" xml:space="preserve">
-    <value>Tercihler kaydedilemedi. Güvenli bir dosya yolu ayarlanmadı.</value>
+    <value>Tercihler kaydedilemedi: Güvenli bir dosya yolu belirlenmemiş.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PreferencesFailedFormat" xml:space="preserve">
@@ -2065,7 +2065,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_OpenFolderFailedFormat" xml:space="preserve">
-    <value>{0} günlük klasörü açılamadı: {1}</value>
+    <value>{0} log klasörü açılamadı: {1}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_OpenFolderRejected" xml:space="preserve">
@@ -2125,11 +2125,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_GameBar" xml:space="preserve">
-    <value>Oyun çubuğu</value>
+    <value>Game Bar</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_AutoTimerExpired" xml:space="preserve">
-    <value>Otonom süre doldu</value>
+    <value>Otonom süresi doldu</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_StopCodeButton" xml:space="preserve">
