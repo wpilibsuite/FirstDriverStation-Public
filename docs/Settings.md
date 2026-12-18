@@ -25,6 +25,7 @@ The current settings file can also be downloaded and viewed in the overrides pag
   },
   "TeamNumber": "1",
   "TeamNumberRequired": false,
+  "ForceEnglish": false,
   "AllianceStation": 0,
   "TeleOpModeHash": 144115188075855873,
   "AutoOpModeHash": 72057594037927937,
@@ -67,6 +68,12 @@ The FRC team number used by the DS to connect to the robot. This value is stored
 **Type**: boolean
 
 When `true`, the DS requires a team number to be set before it will attempt to connect to the robot. When `false`, the DS will connect even if the team number is not configured.
+
+### `ForceEnglish`
+
+**Type**: boolean
+
+When `true`, the DS displays its interface in English. When `false` (the default), the DS follows the system language. Restart the DS to apply a change. [Dashboards](DashboardInterface.md#force-english) can read the new preference immediately.
 
 ### `AllianceStation`
 
