@@ -29,7 +29,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="About_AppLicense" xml:space="preserve">
-    <value>Licencia de la aplicación</value>
+    <value>Licencia</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="MissingInstructionsError_Message" xml:space="preserve">
@@ -601,7 +601,7 @@
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleDelay" xml:space="preserve">
-    <value>Pausa Teleop</value>
+    <value>Pausa Tele</value>
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleTime" xml:space="preserve">
@@ -869,7 +869,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_PasswordWatermark" xml:space="preserve">
-    <value>Dejar en blanco para redes abiertas</value>
+    <value>Vacío si la red es abierta</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Connect" xml:space="preserve">
@@ -1829,11 +1829,11 @@
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Enabled" xml:space="preserve">
-    <value>Habilitado</value>
+    <value>Activo</value>
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Disabled" xml:space="preserve">
-    <value>Deshabilitado</value>
+    <value>Inactivo</value>
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Abort" xml:space="preserve">

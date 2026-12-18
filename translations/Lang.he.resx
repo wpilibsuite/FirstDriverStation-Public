@@ -593,7 +593,7 @@
     <comment>[AI-generated] Fixed width. Keep this label short enough for one of two buttons in a row.</comment>
   </data>
   <data name="Settings_StartDelay" xml:space="preserve">
-    <value>השהיית התחלה</value>
+    <value>עיכוב זינוק</value>
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_AutoTime" xml:space="preserve">
@@ -601,7 +601,7 @@
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleDelay" xml:space="preserve">
-    <value>השהיית טלאופ</value>
+    <value>עיכוב טלאופ</value>
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleTime" xml:space="preserve">
@@ -1821,7 +1821,7 @@
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_EnableTele" xml:space="preserve">
-    <value>הפעלת טלאופ</value>
+    <value>הפעל טלאופ</value>
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Enable" xml:space="preserve">
