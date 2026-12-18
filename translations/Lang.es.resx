@@ -29,7 +29,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="About_AppLicense" xml:space="preserve">
-    <value>Licencia de la app</value>
+    <value>Licencia de la aplicación</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="MissingInstructionsError_Message" xml:space="preserve">
@@ -37,7 +37,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardPermissionError_Message" xml:space="preserve">
-    <value>FIRST Driver Station necesita permiso de monitorización de entrada para detectar las pulsaciones de teclas en todo el sistema. Consulta la documentación para saber cómo concederlo o acepta la solicitud la próxima vez que aparezca.</value>
+    <value>FIRST Driver Station necesita permiso de monitoreo de entrada para detectar las pulsaciones de teclas en todo el sistema. Consulta la documentación para saber cómo concederlo o acepta la solicitud la próxima vez que aparezca.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardMissingError_Message1" xml:space="preserve">
@@ -45,11 +45,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardMissingError_Message2" xml:space="preserve">
-    <value>Es posible que debas añadir el ejecutable al grupo «input». Para ello, ejecuta los siguientes comandos</value>
+    <value>Es posible que debas agregar el ejecutable al grupo "input". Para ello, ejecuta los siguientes comandos</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="AspNetPortInUseError_Message" xml:space="preserve">
-    <value>El puerto que necesita el servidor ASP.NET (6768) está ocupado. Comprueba que ninguna otra instancia de Driver Station ni otra aplicación lo esté usando.</value>
+    <value>El puerto que necesita el servidor ASP.NET (6768) está ocupado. Verifica que ninguna otra instancia de Driver Station ni otra aplicación lo esté usando.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="ShuttingDown" xml:space="preserve">
@@ -65,11 +65,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_NoFms" xml:space="preserve">
-    <value>Este sistema operativo no se admite en partidas oficiales. Consulta los sistemas y dispositivos permitidos en el manual del juego.</value>
+    <value>Este sistema operativo no se admite en partidos oficiales. Consulta los sistemas y dispositivos permitidos en el manual del juego.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Startup_EStop" xml:space="preserve">
-    <value>La barra espaciadora activa la parada de emergencia. Púlsala para comprobar que funciona.</value>
+    <value>La barra espaciadora activa la parada de emergencia. Presiónala para verificar que funciona.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Versions" xml:space="preserve">
@@ -85,7 +85,7 @@
     <comment>[AI-generated] Fixed width. Keep this brief enough for the narrow FMS panel on the Driver Hub.</comment>
   </data>
   <data name="PleaseFmsLiteMode" xml:space="preserve">
-    <value>Acepta el modo FMS Lite para controlar el robot. La DS gestionará las paradas E-Stop y A-Stop.</value>
+    <value>Acepta el modo FMS Lite para controlar el robot. La DS controlará las paradas E-Stop y A-Stop.</value>
     <comment>[AI-generated] Fixed width. Keep the full explanation of who controls E-Stop and A-Stops in the narrow FMS panel.</comment>
   </data>
   <data name="AllianceStation" xml:space="preserve">
@@ -177,7 +177,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Comms_GamepadStatus" xml:space="preserve">
-    <value>Estado de conexión del mando</value>
+    <value>Estado de conexión del control</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_Radio" xml:space="preserve">
@@ -201,7 +201,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Ping_DsNoTeam" xml:space="preserve">
-    <value>DS (indica el número de equipo)</value>
+    <value>DS (ingresa el número de equipo)</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadUp" xml:space="preserve">
@@ -213,11 +213,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadLeft" xml:space="preserve">
-    <value>Cruceta izq.</value>
+    <value>Cruceta izquierda</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_DPadRight" xml:space="preserve">
-    <value>Cruceta der.</value>
+    <value>Cruceta derecha</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceUp" xml:space="preserve">
@@ -229,11 +229,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceLeft" xml:space="preserve">
-    <value>Botón izq.</value>
+    <value>Botón izquierdo</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_FaceRight" xml:space="preserve">
-    <value>Botón der.</value>
+    <value>Botón derecho</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Back" xml:space="preserve">
@@ -253,7 +253,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftBumper" xml:space="preserve">
-    <value>Lateral izq.</value>
+    <value>Bumper izquierdo</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftTrigger" xml:space="preserve">
@@ -261,7 +261,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightBumper" xml:space="preserve">
-    <value>Lateral der.</value>
+    <value>Bumper derecho</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightTrigger" xml:space="preserve">
@@ -269,19 +269,19 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftPaddle1" xml:space="preserve">
-    <value>Paleta izq. 1</value>
+    <value>Paleta izquierda 1</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftPaddle2" xml:space="preserve">
-    <value>Paleta izq. 2</value>
+    <value>Paleta izquierda 2</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightPaddle1" xml:space="preserve">
-    <value>Paleta der. 1</value>
+    <value>Paleta derecha 1</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightPaddle2" xml:space="preserve">
-    <value>Paleta der. 2</value>
+    <value>Paleta derecha 2</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_Misc1" xml:space="preserve">
@@ -313,7 +313,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_MonoLedIndicator" xml:space="preserve">
-    <value>Indicador LED monocromo</value>
+    <value>Indicador LED monocromático</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftRumble" xml:space="preserve">
@@ -345,7 +345,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargingPercent" xml:space="preserve">
-    <value>Cargando al {0}%</value>
+    <value>Cargando ({0}%)</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickBattery_ChargedPercent" xml:space="preserve">
@@ -429,7 +429,7 @@
     <comment>[AI-generated] Fixed width. The three Settings tabs share one row. Keep this tab name short.</comment>
   </data>
   <data name="Settings_MatchAndTimingTab" xml:space="preserve">
-    <value>Partida y tiempos</value>
+    <value>Partido y tiempos</value>
     <comment>[AI-generated] Fixed width. The three Settings tabs share one row. Keep this tab name short.</comment>
   </data>
   <data name="Settings_MoreTab" xml:space="preserve">
@@ -461,11 +461,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_AllowJoysticksInAuto" xml:space="preserve">
-    <value>Permitir joysticks en modo autónomo</value>
+    <value>Permitir joysticks en Auto</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_EnableGamepadShortcuts" xml:space="preserve">
-    <value>Activar atajos para asignar mandos</value>
+    <value>Activar atajos para asignar controles</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_UseWiFiStaticAddress" xml:space="preserve">
@@ -473,11 +473,11 @@
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_AutoEnableTeleop" xml:space="preserve">
-    <value>Activar TeleOp automáticamente en partida</value>
+    <value>Habilitar Teleop automáticamente en partido</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_AutoDisableWhenTimerEnds" xml:space="preserve">
-    <value>Detener el modo autónomo al agotarse el tiempo</value>
+    <value>Deshabilitar Auto al terminar el tiempo</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_WindowMode" xml:space="preserve">
@@ -505,7 +505,7 @@
     <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
   <data name="Settings_MatchNumber" xml:space="preserve">
-    <value>Número de partida</value>
+    <value>Número de partido</value>
     <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
   <data name="Settings_ApplyMatchInfo" xml:space="preserve">
@@ -513,7 +513,7 @@
     <comment>[AI-generated] Fixed width. Keep this button label short enough to fit next to the match type selector.</comment>
   </data>
   <data name="Settings_MatchType" xml:space="preserve">
-    <value>Tipo de partida</value>
+    <value>Tipo de partido</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_MatchType_Practice" xml:space="preserve">
@@ -525,7 +525,7 @@
     <comment>[AI-generated] Fixed width. Keep the selected match type visible in the dropdown.</comment>
   </data>
   <data name="Settings_MatchType_Playoff" xml:space="preserve">
-    <value>Eliminatoria</value>
+    <value>Eliminación</value>
     <comment>[AI-generated] Fixed width. Keep the selected match type visible in the dropdown.</comment>
   </data>
   <data name="Settings_MatchType_Test" xml:space="preserve">
@@ -533,15 +533,15 @@
     <comment>[AI-generated] Fixed width. Keep the selected match type visible in the dropdown.</comment>
   </data>
   <data name="Settings_DisplayFontSize" xml:space="preserve">
-    <value>Letra de pantalla</value>
+    <value>Fuente de pantalla</value>
     <comment>[AI-generated] Fixed width. Three font size labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_ConsoleFontSize" xml:space="preserve">
-    <value>Letra de consola</value>
+    <value>Fuente de consola</value>
     <comment>[AI-generated] Fixed width. Three font size labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_AlertsFontSize" xml:space="preserve">
-    <value>Letra de alertas</value>
+    <value>Fuente de alertas</value>
     <comment>[AI-generated] Fixed width. Three font size labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_RestartRobotCode_1" xml:space="preserve">
@@ -601,15 +601,15 @@
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleDelay" xml:space="preserve">
-    <value>Pausa Tele</value>
+    <value>Pausa Teleop</value>
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_TeleTime" xml:space="preserve">
-    <value>TeleOp</value>
+    <value>Teleop</value>
     <comment>[AI-generated] Fixed width. Four timing labels share one row. Keep this label on one line.</comment>
   </data>
   <data name="Settings_ShowDebugGraph" xml:space="preserve">
-    <value>Mostrar gráfica de depuración</value>
+    <value>Mostrar gráfico de depuración</value>
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="Settings_OpenLogViewer" xml:space="preserve">
@@ -645,7 +645,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ApplySettingsConfirmation" xml:space="preserve">
-    <value>Se usará la red Wi-Fi que Systemcore indicó por USB. ¿Continuar?</value>
+    <value>Se conectará a la red Wi-Fi obtenida de Systemcore por USB. ¿Continuar?</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_ForgetWifiNetworks" xml:space="preserve">
@@ -657,15 +657,15 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_SettingsSavedUnplugUsb" xml:space="preserve">
-    <value>Conexión al Wi-Fi de Systemcore establecida. Desconecta el cable USB.</value>
+    <value>Conectado al Wi-Fi de Systemcore. Desconecta el cable USB.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworkAlreadyConnectedFormat" xml:space="preserve">
-    <value>Ya hay conexión a {0}.</value>
+    <value>Ya estás conectado a {0}.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiNetworkNotInRangeFormat" xml:space="preserve">
-    <value>La red Wi-Fi «{0}» de Systemcore está fuera de alcance.</value>
+    <value>La red Wi-Fi "{0}" de Systemcore está fuera de alcance.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="SettingsSync_WifiApSsidFormat" xml:space="preserve">
@@ -817,15 +817,15 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ActivationTimedOut" xml:space="preserve">
-    <value>Se agotó el tiempo para activar la conexión Wi-Fi guardada.</value>
+    <value>Se agotó el tiempo para conectarse a la red Wi-Fi guardada.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ActivationFailedFormat" xml:space="preserve">
-    <value>No se pudo activar la conexión Wi-Fi guardada. Detalles: {0}</value>
+    <value>No se pudo conectar a la red Wi-Fi guardada. Detalles: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgetConfirmationFormat" xml:space="preserve">
-    <value>Se olvidará la conexión Wi-Fi guardada de {0} ({1}). ¿Continuar?</value>
+    <value>Se olvidará la red Wi-Fi guardada {0} ({1}). ¿Continuar?</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgettingFormat" xml:space="preserve">
@@ -833,15 +833,15 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgottenFormat" xml:space="preserve">
-    <value>Se olvidó la conexión Wi-Fi de {0}.</value>
+    <value>Se olvidó la red Wi-Fi {0}.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgetTimedOut" xml:space="preserve">
-    <value>Se agotó el tiempo para olvidar la conexión Wi-Fi.</value>
+    <value>Se agotó el tiempo para olvidar la red Wi-Fi.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KnownWifiNetworks_ForgetFailedFormat" xml:space="preserve">
-    <value>No se pudo olvidar la conexión Wi-Fi. Detalles: {0}</value>
+    <value>No se pudo olvidar la red Wi-Fi. Detalles: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_RefreshNetworks" xml:space="preserve">
@@ -869,7 +869,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_PasswordWatermark" xml:space="preserve">
-    <value>Vacío si la red es abierta</value>
+    <value>Dejar en blanco para redes abiertas</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="WifiSettings_Connect" xml:space="preserve">
@@ -973,15 +973,15 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="AlertsPage_PopOut" xml:space="preserve">
-    <value>Abrir alertas en otra ventana</value>
+    <value>Separar alertas</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisplayPage_PopOut" xml:space="preserve">
-    <value>Abrir pantalla en otra ventana</value>
+    <value>Separar pantalla</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PopOut" xml:space="preserve">
-    <value>Abrir consola en otra ventana</value>
+    <value>Separar registro de consola</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_RobotLogMessagesSkipped" xml:space="preserve">
@@ -1017,11 +1017,11 @@
     <comment>[AI-generated] Fixed width. Keep this label short enough to fit beside the switch.</comment>
   </data>
   <data name="JoystickPage_GamepadIdentifiable" xml:space="preserve">
-    <value>El mando tiene un identificador único</value>
+    <value>El control tiene un identificador único</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_ExpandNames" xml:space="preserve">
-    <value>Ampliar nombres</value>
+    <value>Expandir nombres</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_MoveUp" xml:space="preserve">
@@ -1033,19 +1033,19 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_RenameGamepad" xml:space="preserve">
-    <value>Cambiar nombre del mando</value>
+    <value>Cambiar nombre del control</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_ResetGamepadName" xml:space="preserve">
-    <value>Restablecer nombre del mando</value>
+    <value>Restablecer nombre del control</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_GamepadName" xml:space="preserve">
-    <value>Nombre del mando</value>
+    <value>Nombre del control</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_SaveGamepadName" xml:space="preserve">
-    <value>Guardar nombre del mando</value>
+    <value>Guardar nombre del control</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_CancelGamepadRename" xml:space="preserve">
@@ -1101,7 +1101,7 @@
     <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_SpacebarDescription" xml:space="preserve">
-    <value>Activa la parada de emergencia (E-Stop). Solo funciona si el robot está activo.</value>
+    <value>Activa la parada de emergencia (E-Stop). Solo funciona si el robot está habilitado.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Backspace" xml:space="preserve">
@@ -1109,15 +1109,15 @@
     <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_BackspaceDescription" xml:space="preserve">
-    <value>Activa la parada autónoma (A-Stop). En modo de partida, desactiva el robot durante el resto de la fase autónoma. En modo autónomo, desactiva el robot.</value>
+    <value>Activa la parada autónoma (A-Stop). En modo de partido, deshabilita el robot durante el resto de la fase autónoma. En modo autónomo, deshabilita el robot.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Enter" xml:space="preserve">
-    <value>Intro</value>
+    <value>Enter</value>
     <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_EnterDescription" xml:space="preserve">
-    <value>Desactiva el robot. En modo de partida, también detiene la partida.</value>
+    <value>Deshabilita el robot. En modo de partido, también detiene el partido.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_Enable" xml:space="preserve">
@@ -1125,7 +1125,7 @@
     <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_EnableDescription" xml:space="preserve">
-    <value>Activa el robot. En modo de partida, inicia la partida.</value>
+    <value>Habilita el robot. En modo de partido, inicia el partido.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_LeftControl" xml:space="preserve">
@@ -1133,7 +1133,7 @@
     <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_LeftControlDescription" xml:space="preserve">
-    <value>Actualiza la lista de joysticks desde cualquier pantalla de la DS. Normalmente, la DS solo detecta nuevos joysticks cuando el robot está desactivado o la pantalla de mandos está abierta. En esa pantalla, la detección es continua.</value>
+    <value>Actualiza la lista de joysticks desde cualquier pantalla de la DS. Normalmente, la DS solo detecta nuevos joysticks cuando el robot está deshabilitado o la pantalla de controles está abierta. En esa pantalla, la detección es continua.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardShortcuts_ResetEstop" xml:space="preserve">
@@ -1141,7 +1141,7 @@
     <comment>[AI-generated] Fixed width. Keep this in the key column of the keyboard shortcuts table.</comment>
   </data>
   <data name="KeyboardShortcuts_ResetEstopDescription" xml:space="preserve">
-    <value>Mantén pulsadas ambas teclas durante un segundo para restablecer la parada de emergencia (E-Stop).</value>
+    <value>Mantén presionadas ambas teclas durante un segundo para restablecer la parada de emergencia (E-Stop).</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Control" xml:space="preserve">
@@ -1149,7 +1149,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Gamepads" xml:space="preserve">
-    <value>Mandos</value>
+    <value>Controles</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Settings" xml:space="preserve">
@@ -1161,7 +1161,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Graph" xml:space="preserve">
-    <value>Gráfica</value>
+    <value>Gráfico</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Panel_Logs" xml:space="preserve">
@@ -1181,7 +1181,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="AndroidControlPanel_ExpandTabPage" xml:space="preserve">
-    <value>Ampliar pestaña</value>
+    <value>Expandir pestaña</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="AndroidControlPanel_CollapseTabPage" xml:space="preserve">
@@ -1197,7 +1197,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_PopOut" xml:space="preserve">
-    <value>Abrir cámara en otra ventana</value>
+    <value>Separar cámara</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="CameraWindow_Title" xml:space="preserve">
@@ -1233,7 +1233,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_AddressLookupTimedOut" xml:space="preserve">
-    <value>Se agotó el tiempo para buscar una dirección de cámara accesible.</value>
+    <value>Se agotó el tiempo al buscar una dirección de cámara accesible.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_AddressLookupFailedFormat" xml:space="preserve">
@@ -1269,7 +1269,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_StatusFrameReady" xml:space="preserve">
-    <value>Imagen capturada. Pulsa «Nueva imagen» para actualizarla.</value>
+    <value>Imagen capturada. Selecciona "Nueva imagen" para actualizarla.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Camera_FrameFailedFormat" xml:space="preserve">
@@ -1385,7 +1385,7 @@
     <comment>[AI-generated] Fixed width. Keep this button label short enough to fit next to the icon on the Driver Hub.</comment>
   </data>
   <data name="CrashPage_PopOut" xml:space="preserve">
-    <value>Abrir registro de fallos en otra ventana</value>
+    <value>Separar registro de fallos</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_SendTrace" xml:space="preserve">
@@ -1401,7 +1401,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Description" xml:space="preserve">
-    <value>Envía líneas de consola y mensajes de error del robot a la Driver Station conectada, uno por uno o en lotes numerados.</value>
+    <value>Envía líneas de consola y mensajes de error del robot a la Driver Station conectada, de forma individual o en lotes numerados.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_Message" xml:space="preserve">
@@ -1421,7 +1421,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_IsError" xml:space="preserve">
-    <value>Error (si se desmarca, se envía un aviso)</value>
+    <value>Error (si se desmarca, se envía una advertencia)</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="ConsoleWindow_LineCount" xml:space="preserve">
@@ -1505,7 +1505,7 @@
     <comment>[AI-generated] Fixed width. Keep this level name short enough for the alert dropdown.</comment>
   </data>
   <data name="Alerts_Add" xml:space="preserve">
-    <value>Añadir</value>
+    <value>Agregar</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Alerts_Remove" xml:space="preserve">
@@ -1573,7 +1573,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_Add" xml:space="preserve">
-    <value>Añadir</value>
+    <value>Agregar</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="OpModes_Remove" xml:space="preserve">
@@ -1585,7 +1585,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_Press" xml:space="preserve">
-    <value>Pulsa la barra</value>
+    <value>Presiona la barra</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Spacebar" xml:space="preserve">
@@ -1637,11 +1637,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_OverrideEnabled" xml:space="preserve">
-    <value>OnBot activo</value>
+    <value>OnBot habilitado</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_OverrideDisabled" xml:space="preserve">
-    <value>OnBot inactivo</value>
+    <value>OnBot deshabilitado</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_DsEnabled" xml:space="preserve">
@@ -1673,7 +1673,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_ResetEStopTip" xml:space="preserve">
-    <value>Mantén pulsadas Esc + I durante un segundo para restablecer el E-Stop</value>
+    <value>Mantén presionadas Esc + I durante un segundo para restablecer el E-Stop</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_Emergency" xml:space="preserve">
@@ -1705,7 +1705,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_NotFed" xml:space="preserve">
-    <value>sin respuesta</value>
+    <value>sin alimentar</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Select" xml:space="preserve">
@@ -1713,7 +1713,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_MatchTimes" xml:space="preserve">
-    <value>tiempos de partida</value>
+    <value>tiempos de partido</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectUtility" xml:space="preserve">
@@ -1729,7 +1729,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_SelectTeleop" xml:space="preserve">
-    <value>Elige TeleOp</value>
+    <value>Elige Teleop</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Unknown" xml:space="preserve">
@@ -1753,11 +1753,11 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Enabled" xml:space="preserve">
-    <value>Activado</value>
+    <value>Habilitado</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Disabled" xml:space="preserve">
-    <value>Desactivado</value>
+    <value>Deshabilitado</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Bypassed" xml:space="preserve">
@@ -1765,7 +1765,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Countdown" xml:space="preserve">
-    <value>Cuenta atrás</value>
+    <value>Cuenta regresiva</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="RobotMode_Waiting" xml:space="preserve">
@@ -1805,7 +1805,7 @@
     <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Match" xml:space="preserve">
-    <value>Partida</value>
+    <value>Partido</value>
     <comment>[AI-generated] Fixed width. Keep this mode name short so it stays readable in the two-column selector.</comment>
   </data>
   <data name="Control_Simulation" xml:space="preserve">
@@ -1821,19 +1821,19 @@
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_EnableTele" xml:space="preserve">
-    <value>Activar Tele</value>
+    <value>Habilitar Tele</value>
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Enable" xml:space="preserve">
-    <value>Activar</value>
+    <value>Habilitar</value>
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Enabled" xml:space="preserve">
-    <value>Activo</value>
+    <value>Habilitado</value>
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Disabled" xml:space="preserve">
-    <value>Inactivo</value>
+    <value>Deshabilitado</value>
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Abort" xml:space="preserve">
@@ -1841,15 +1841,15 @@
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="Control_Disable" xml:space="preserve">
-    <value>Desactivar</value>
+    <value>Deshabilitar</value>
     <comment>[AI-generated] Fixed width. Keep this robot control button label short enough to fit with its icon.</comment>
   </data>
   <data name="OpMode_Bypass" xml:space="preserve">
-    <value>Omitir (sin activar)</value>
+    <value>Omitir (sin habilitar)</value>
     <comment>[AI-generated] Fixed width. Keep the selected mode visible in the dropdown.</comment>
   </data>
   <data name="OpMode_BypassDescription" xml:space="preserve">
-    <value>Omite la fase autónoma sin enviar una señal de activación ni un OpMode.</value>
+    <value>Omite la fase autónoma sin enviar una señal de habilitación ni un OpMode.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="RobotMode_EmergencyStopped" xml:space="preserve">
@@ -1857,7 +1857,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DisableWifi" xml:space="preserve">
-    <value>Desactiva el Wi-Fi</value>
+    <value>Desactiva Wi-Fi</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_PayloadCrc" xml:space="preserve">
@@ -1865,7 +1865,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_HeaderCrc" xml:space="preserve">
-    <value>CRC de cabecera</value>
+    <value>CRC de encabezado</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_BadVersion" xml:space="preserve">
@@ -1889,7 +1889,7 @@
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="UdpError_DsHeaderCrc" xml:space="preserve">
-    <value>CRC de cabecera DS</value>
+    <value>CRC encabezado DS</value>
     <comment>[AI-generated] Fixed width. Keep this to one line of the two-line robot status display.</comment>
   </data>
   <data name="Plot_LostPackets" xml:space="preserve">
@@ -1917,7 +1917,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DashboardYearFormat" xml:space="preserve">
-    <value>Panel (año: {0})</value>
+    <value>Dashboard (año: {0})</value>
     <comment>[AI-generated] Fixed width. Leave room for the dashboard selector next to the year.</comment>
   </data>
   <data name="Settings_DashboardNone" xml:space="preserve">
@@ -1925,7 +1925,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_DashboardLaunchFailedFormat" xml:space="preserve">
-    <value>No se pudo abrir el panel {0} con {1}: {2}</value>
+    <value>No se pudo abrir el dashboard {0} con {1}: {2}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Unknown" xml:space="preserve">
@@ -1949,7 +1949,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_GamepadTypeFormat" xml:space="preserve">
-    <value>Tipo de mando: {0}</value>
+    <value>Tipo de control: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_OutputsFormat" xml:space="preserve">
@@ -1973,7 +1973,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="JoystickPage_Gamepad" xml:space="preserve">
-    <value>Mando</value>
+    <value>Control</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="MainWindow_EmergencyStopped" xml:space="preserve">
@@ -1981,7 +1981,7 @@
     <comment>[AI-generated] Fixed width. Keep this status on one line in the simulator.</comment>
   </data>
   <data name="LogPage_Warning" xml:space="preserve">
-    <value>Aviso</value>
+    <value>Advertencia</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Keyboard_Space" xml:space="preserve">
@@ -1989,7 +1989,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Keyboard_CapsOn" xml:space="preserve">
-    <value>SÍ</value>
+    <value>ON</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Fms_CorrectStation" xml:space="preserve">
@@ -2057,7 +2057,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PreferencesNoPath" xml:space="preserve">
-    <value>No se guardaron las preferencias porque no hay una ruta segura definida.</value>
+    <value>No se pudieron guardar las preferencias porque no hay una ruta segura definida.</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_PreferencesFailedFormat" xml:space="preserve">
@@ -2073,11 +2073,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="LogPage_DisableReasonFormat" xml:space="preserve">
-    <value>Motivo de desactivación: {0}</value>
+    <value>Deshabilitado por: {0}</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_Button" xml:space="preserve">
-    <value>botón de desactivación</value>
+    <value>botón Deshabilitar</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_RestartCodeButton" xml:space="preserve">
@@ -2109,11 +2109,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_MatchEnded" xml:space="preserve">
-    <value>fin de la partida</value>
+    <value>fin del partido</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_MatchPhaseSwitch" xml:space="preserve">
-    <value>cambio de fase de la partida</value>
+    <value>cambio de fase del partido</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_RobotRequest" xml:space="preserve">
@@ -2129,7 +2129,7 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_AutoTimerExpired" xml:space="preserve">
-    <value>fin del tiempo autónomo</value>
+    <value>fin del tiempo de autónomo</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="DisableReason_StopCodeButton" xml:space="preserve">
@@ -2145,11 +2145,11 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_LeftStick" xml:space="preserve">
-    <value>Palanca izq.</value>
+    <value>Palanca izquierda</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Gamepad_RightStick" xml:space="preserve">
-    <value>Palanca der.</value>
+    <value>Palanca derecha</value>
     <comment>[AI-generated]</comment>
   </data>
 </root>
