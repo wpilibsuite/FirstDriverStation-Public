@@ -31,7 +31,37 @@
     <value>Your CPU is too old to run this application, and is missing critical instructions.</value>
   </data>
   <data name="KeyboardPermissionError_Message" xml:space="preserve">
-    <value>Error: Input Monitoring Permissions for FIRST Driver Station not granted. These permissions must be granted to enable global keyboard hooks. Please refer to the documentation on how to grant the necessary permissions for keyboard input to work properly, or click yes the next time the prompt appears.</value>
+    <value>Driver Station lost keyboard access. Check that your keyboard is connected, then quit and reopen Driver Station.</value>
+  </data>
+  <data name="KeyboardPermissionError_Title" xml:space="preserve">
+    <value>Allow Input Monitoring</value>
+  </data>
+  <data name="KeyboardPermissionError_Reason" xml:space="preserve">
+    <value>Driver Station needs keyboard access for the spacebar emergency stop, even when another app is active.</value>
+  </data>
+  <data name="KeyboardPermissionError_SettingsPath" xml:space="preserve">
+    <value>System Settings → Privacy &amp; Security → Input Monitoring</value>
+  </data>
+  <data name="KeyboardPermissionError_EnableFormat" xml:space="preserve">
+    <value>Turn on {0}. If it’s missing, click Add (+) and select it from Applications.</value>
+  </data>
+  <data name="KeyboardPermissionError_AlreadyEnabled" xml:space="preserve">
+    <value>If access is already on after an update</value>
+  </data>
+  <data name="KeyboardPermissionError_RemoveFormat" xml:space="preserve">
+    <value>1. Select {0} in the list and click Remove (−).</value>
+  </data>
+  <data name="KeyboardPermissionError_RequestAgain" xml:space="preserve">
+    <value>2. Quit and reopen Driver Station to request access again.</value>
+  </data>
+  <data name="KeyboardPermissionError_Allow" xml:space="preserve">
+    <value>3. Allow access when prompted, or use Add (+) in Input Monitoring.</value>
+  </data>
+  <data name="KeyboardPermissionError_Restart" xml:space="preserve">
+    <value>Quit and reopen Driver Station after granting access.</value>
+  </data>
+  <data name="KeyboardPermissionError_Quit" xml:space="preserve">
+    <value>Quit Driver Station</value>
   </data>
   <data name="KeyboardMissingError_Message1" xml:space="preserve">
     <value>The keyboard is missing. Please ensure a keyboard is connected and try again. Note that some virtual machines may not support keyboard input, and are not supported.</value>

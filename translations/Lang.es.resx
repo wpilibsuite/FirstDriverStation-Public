@@ -37,7 +37,47 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardPermissionError_Message" xml:space="preserve">
-    <value>FIRST Driver Station necesita permiso de monitoreo de entrada para detectar las pulsaciones de teclas en todo el sistema. Consulta la documentación para saber cómo concederlo o acepta la solicitud la próxima vez que aparezca.</value>
+    <value>Driver Station perdió el acceso al teclado. Verifica que el teclado esté conectado, cierra Driver Station y vuelve a abrirlo.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_Title" xml:space="preserve">
+    <value>Permitir la monitorización de entrada</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_Reason" xml:space="preserve">
+    <value>Driver Station necesita acceso al teclado para que la barra espaciadora active la parada de emergencia incluso cuando otra aplicación está activa.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_SettingsPath" xml:space="preserve">
+    <value>Configuración del Sistema → Privacidad y seguridad → Monitorización de entrada</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_EnableFormat" xml:space="preserve">
+    <value>Activa el permiso para {0}. Si no aparece en la lista, haz clic en Agregar (+) y selecciónalo en Aplicaciones.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_AlreadyEnabled" xml:space="preserve">
+    <value>Si el permiso ya está activado después de una actualización</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_RemoveFormat" xml:space="preserve">
+    <value>1. Selecciona {0} en la lista y haz clic en Eliminar (−).</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_RequestAgain" xml:space="preserve">
+    <value>2. Cierra Driver Station y vuelve a abrirlo para solicitar el permiso de nuevo.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_Allow" xml:space="preserve">
+    <value>3. Concede el permiso cuando se te solicite o usa Agregar (+) en Monitorización de entrada.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_Restart" xml:space="preserve">
+    <value>Después de conceder el permiso, cierra Driver Station y vuelve a abrirlo.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_Quit" xml:space="preserve">
+    <value>Salir de Driver Station</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardMissingError_Message1" xml:space="preserve">
