@@ -37,7 +37,47 @@
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardPermissionError_Message" xml:space="preserve">
-    <value>ל-FIRST Driver Station לא ניתנה הרשאה לניטור קלט. הרשאה זו נחוצה לזיהוי לחיצות מקשים בכל המערכת. להנחיות למתן ההרשאה עיינו בתיעוד, או אשרו את הבקשה בפעם הבאה שתופיע.</value>
+    <value>הגישה של Driver Station למקלדת אבדה. ודאו שהמקלדת מחוברת, סגרו את Driver Station ופתחו אותו מחדש.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_Title" xml:space="preserve">
+    <value>מתן הרשאה לניטור קלט</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_Reason" xml:space="preserve">
+    <value>ל-Driver Station דרושה גישה למקלדת כדי שמקש הרווח יפעיל עצירת חירום גם כשיישום אחר פעיל.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_SettingsPath" xml:space="preserve">
+    <value>הגדרות המערכת ← פרטיות ואבטחה ← ניטור קלט</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_EnableFormat" xml:space="preserve">
+    <value>הפעילו את ההרשאה עבור {0}. אם היישום לא מופיע ברשימה, לחצו על הוספה (+) ובחרו אותו בתיקייה ״יישומים״.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_AlreadyEnabled" xml:space="preserve">
+    <value>אם ההרשאה כבר מופעלת לאחר עדכון</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_RemoveFormat" xml:space="preserve">
+    <value>שלב 1 – בחרו את {0} ברשימה ולחצו על הסרה (−).</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_RequestAgain" xml:space="preserve">
+    <value>שלב 2 – סגרו את Driver Station ופתחו אותו מחדש כדי לבקש שוב הרשאה.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_Allow" xml:space="preserve">
+    <value>שלב 3 – אשרו את הבקשה כשתופיע או לחצו על הוספה (+) בהגדרות ״ניטור קלט״.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_Restart" xml:space="preserve">
+    <value>לאחר מתן ההרשאה, סגרו את Driver Station ופתחו אותו מחדש.</value>
+    <comment>[AI-generated]</comment>
+  </data>
+  <data name="KeyboardPermissionError_Quit" xml:space="preserve">
+    <value>יציאה מ-Driver Station</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="KeyboardMissingError_Message1" xml:space="preserve">
