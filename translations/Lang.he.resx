@@ -541,7 +541,7 @@
     <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
   <data name="Settings_PopOutGameData" xml:space="preserve">
-    <value>פתיחת נתוני המשחק בחלון צף</value>
+    <value>פתיחת נתוני המשחק בחלון נפרד</value>
     <comment>[AI-generated]</comment>
   </data>
   <data name="Settings_EventName" xml:space="preserve">
