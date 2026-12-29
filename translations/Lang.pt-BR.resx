@@ -31,7 +31,37 @@
     <value>Sua CPU é muito antiga para rodar este aplicativo e não tem instruções essenciais.</value>
   </data>
   <data name="KeyboardPermissionError_Message" xml:space="preserve">
-    <value>Erro: A FIRST Driver Station precisa de permissão de monitoramento de entrada para detectar teclas pressionadas em todo o sistema, mas essa permissão não foi concedida. Consulte a documentação para saber como concedê-la ou clique em Sim quando a solicitação aparecer novamente.</value>
+    <value>A Driver Station perdeu o acesso ao teclado. Verifique se o teclado está conectado e reinicie o aplicativo.</value>
+  </data>
+  <data name="KeyboardPermissionError_Title" xml:space="preserve">
+    <value>Permitir Monitoração de Entrada</value>
+  </data>
+  <data name="KeyboardPermissionError_Reason" xml:space="preserve">
+    <value>A Driver Station precisa de acesso ao teclado para a parada de emergência pela barra de espaço, mesmo com outro app ativo.</value>
+  </data>
+  <data name="KeyboardPermissionError_SettingsPath" xml:space="preserve">
+    <value>Ajustes do Sistema → Privacidade e Segurança → Monitoração de Entrada</value>
+  </data>
+  <data name="KeyboardPermissionError_EnableFormat" xml:space="preserve">
+    <value>Ative {0}. Se não aparecer, clique em Adicionar (+) e escolha em Aplicativos.</value>
+  </data>
+  <data name="KeyboardPermissionError_AlreadyEnabled" xml:space="preserve">
+    <value>Se o acesso já está ativo após atualizar</value>
+  </data>
+  <data name="KeyboardPermissionError_RemoveFormat" xml:space="preserve">
+    <value>1. Selecione {0} e clique em Remover (−).</value>
+  </data>
+  <data name="KeyboardPermissionError_RequestAgain" xml:space="preserve">
+    <value>2. Reinicie a Driver Station para solicitar o acesso novamente.</value>
+  </data>
+  <data name="KeyboardPermissionError_Allow" xml:space="preserve">
+    <value>3. Permita quando solicitado ou use Adicionar (+) em Monitoração de Entrada.</value>
+  </data>
+  <data name="KeyboardPermissionError_Restart" xml:space="preserve">
+    <value>Reinicie a Driver Station após conceder o acesso.</value>
+  </data>
+  <data name="KeyboardPermissionError_Quit" xml:space="preserve">
+    <value>Encerrar Driver Station</value>
   </data>
   <data name="KeyboardMissingError_Message1" xml:space="preserve">
     <value>Teclado não detectado. Verifique se há um teclado conectado e tente novamente. Algumas máquinas virtuais não aceitam entrada por teclado e não são compatíveis.</value>
@@ -655,7 +685,7 @@
     <value>Senha</value>
   </data>
   <data name="WifiSettings_PasswordWatermark" xml:space="preserve">
-    <value>Deixe em branco para redes abertas</value>
+    <value>Deixe vazio em redes abertas</value>
   </data>
   <data name="WifiSettings_Connect" xml:space="preserve">
     <value>Conectar</value>
@@ -1204,16 +1234,16 @@
     <value>Modo FMS Lite</value>
   </data>
   <data name="RobotMode_NoRadio" xml:space="preserve">
-    <value>Sem rádio</value>
+    <value>Rádio</value>
   </data>
   <data name="RobotMode_NoRobot" xml:space="preserve">
-    <value>Sem robô</value>
+    <value>Robô</value>
   </data>
   <data name="RobotMode_Connection" xml:space="preserve">
-    <value>Conexão</value>
+    <value>Sem conexão</value>
   </data>
   <data name="RobotMode_Communication" xml:space="preserve">
-    <value>Comunicação</value>
+    <value>Sem comunicação</value>
   </data>
   <data name="RobotMode_UdpError" xml:space="preserve">
     <value>Erro UDP</value>
@@ -1261,7 +1291,7 @@
     <value>Mantenha Esc + I pressionadas por 1 segundo para redefinir o E-Stop</value>
   </data>
   <data name="RobotMode_Emergency" xml:space="preserve">
-    <value>Emergência</value>
+    <value>Parada de</value>
   </data>
   <data name="RobotMode_Stopped" xml:space="preserve">
     <value>Parado</value>
@@ -1282,7 +1312,7 @@
     <value>Watchdog</value>
   </data>
   <data name="RobotMode_NotFed" xml:space="preserve">
-    <value>Sem alimentação</value>
+    <value>Sem atualização</value>
   </data>
   <data name="RobotMode_Select" xml:space="preserve">
     <value>Selecionar</value>
@@ -1303,10 +1333,10 @@
     <value>Selecionar Teleop</value>
   </data>
   <data name="RobotMode_Unknown" xml:space="preserve">
-    <value>Desconhecido</value>
+    <value>Estado</value>
   </data>
   <data name="RobotMode_State" xml:space="preserve">
-    <value>Estado</value>
+    <value>desconhecido</value>
   </data>
   <data name="RobotMode_Utility" xml:space="preserve">
     <value>Utilitário</value>
@@ -1393,7 +1423,7 @@
     <value>Ignora o modo autônomo sem enviar sinal de habilitação nem OpMode.</value>
   </data>
   <data name="RobotMode_EmergencyStopped" xml:space="preserve">
-    <value>Parado</value>
+    <value>emergência</value>
   </data>
   <data name="UdpError_DisableWifi" xml:space="preserve">
     <value>Desativar Wi-Fi</value>
@@ -1423,7 +1453,7 @@
     <value>DS Header CRC</value>
   </data>
   <data name="Plot_LostPackets" xml:space="preserve">
-    <value>Pacotes perdidos</value>
+    <value>Perdas</value>
   </data>
   <data name="Plot_Delay" xml:space="preserve">
     <value>Atraso</value>
