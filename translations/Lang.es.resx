@@ -540,6 +540,10 @@
     <value>Datos del juego</value>
     <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
   </data>
+  <data name="Settings_PopOutGameData" xml:space="preserve">
+    <value>Separar datos del juego</value>
+    <comment>[AI-generated]</comment>
+  </data>
   <data name="Settings_EventName" xml:space="preserve">
     <value>Nombre del evento</value>
     <comment>[AI-generated] Fixed width. Keep the label on one line above its field.</comment>
