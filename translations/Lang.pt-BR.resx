@@ -408,6 +408,10 @@
   <data name="Settings_GameData" xml:space="preserve">
     <value>Dados do jogo</value>
   </data>
+  <data name="Settings_PopOutGameData" xml:space="preserve">
+    <value>Destacar dados do jogo</value>
+    <comment>[AI-generated]</comment>
+  </data>
   <data name="Settings_EventName" xml:space="preserve">
     <value>Nome do evento</value>
   </data>

@@ -408,6 +408,9 @@
   <data name="Settings_GameData" xml:space="preserve">
     <value>Game Data</value>
   </data>
+  <data name="Settings_PopOutGameData" xml:space="preserve">
+    <value>Pop out game data</value>
+  </data>
   <data name="Settings_EventName" xml:space="preserve">
     <value>Event Name</value>
   </data>
