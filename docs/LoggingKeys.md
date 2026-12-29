@@ -53,6 +53,7 @@ Several topics use protobuf payloads. They appear as raw NetworkTables values, b
 | `/Dscomm/Control/Settings/TeamNumber` | String | Selected team number or robot address. |
 | `/Dscomm/Control/Settings/RequireTeamNumberMatch` | Boolean | Whether robot connections must match the configured team number. |
 | `/Dscomm/Control/Settings/UseWiFiStaticAddress` | Boolean | Whether to use the robot Wi-Fi static-address behavior. |
+| `/Dscomm/Control/Settings/ForceEnglish` | Boolean | Whether [Force English](DashboardInterface.md#force-english) is enabled. The value updates immediately. The DS applies the language change on restart. |
 | `/Dscomm/Control/Settings/TimeZone` | String | Local DS time zone as an IANA time-zone ID, for example `America/New_York`. Falls back to `UTC`. |
 | `/Dscomm/Control/Settings/DockedHeight` | Integer | Docked Driver Station window height. This key may be absent from logs; dashboard docked height is also available through the dashboard interface. |
 
