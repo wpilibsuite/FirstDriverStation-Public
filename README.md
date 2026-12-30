@@ -37,7 +37,8 @@ If Local Network access still does not work after re-enabling it there, see [mac
 The following packages must be installed in order for Linux to work.
 
 ```
-TODO
+glibc 2.41 or newer
+and more to be added
 ```
 
 Additionally, the app needs to be a part of the input group in order to have input access. That can be done with the following commands:
