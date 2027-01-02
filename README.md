@@ -59,7 +59,7 @@ sudo udevadm control --reload-rules && sudo udevadm trigger
 
 ## Reviewing translations
 
-If you speak [Spanish](translations/Lang.es.resx), [Hebrew](translations/Lang.he.resx), or [Turkish](translations/Lang.tr.resx), you can help review AI-generated translations. Pull requests for even one string are welcome.
+If you speak [Spanish](translations/Lang.es.resx), [French](translations/Lang.fr.resx), [Hebrew](translations/Lang.he.resx), or [Turkish](translations/Lang.tr.resx), you can help review AI-generated translations. Pull requests for even one string are welcome.
 
 > [!NOTE]
 > Some buttons, status displays, and table columns have a fixed width. Keep translations concise and check that the full text fits without clipping, overlapping nearby text, or wrapping onto extra lines. Look for `Fixed width.` in the resource comments for guidance on specific labels.
@@ -79,6 +79,7 @@ python3 translations/lookup.py Panel_Settings
 ```text
 en  Settings
 es  Ajustes
+fr  Paramètres
 he  הגדרות
 tr  Ayarlar
 ```
