@@ -2056,6 +2056,10 @@
     <value>Número de equipo no válido</value>
     <comment>[AI-generated]</comment>
   </data>
+  <data name="Fms_UnsupportedProtocolVersion" xml:space="preserve">
+    <value>Versión del protocolo de la DS no compatible</value>
+    <comment>[AI-generated]</comment>
+  </data>
   <data name="Fms_UnexpectedStatus" xml:space="preserve">
     <value>Estado inesperado</value>
     <comment>[AI-generated]</comment>

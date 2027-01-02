@@ -2056,6 +2056,10 @@
     <value>מספר קבוצה שגוי</value>
     <comment>[AI-generated]</comment>
   </data>
+  <data name="Fms_UnsupportedProtocolVersion" xml:space="preserve">
+    <value>גרסת הפרוטוקול של ה-DS אינה נתמכת</value>
+    <comment>[AI-generated]</comment>
+  </data>
   <data name="Fms_UnexpectedStatus" xml:space="preserve">
     <value>מצב בלתי צפוי</value>
     <comment>[AI-generated]</comment>

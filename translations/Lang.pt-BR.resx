@@ -1546,6 +1546,10 @@
   <data name="Fms_InvalidTeam" xml:space="preserve">
     <value>Número de equipe inválido</value>
   </data>
+  <data name="Fms_UnsupportedProtocolVersion" xml:space="preserve">
+    <value>Versão do protocolo da DS não suportada</value>
+    <comment>[AI-generated]</comment>
+  </data>
   <data name="Fms_UnexpectedStatus" xml:space="preserve">
     <value>Status inesperado</value>
   </data>

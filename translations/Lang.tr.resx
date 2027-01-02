@@ -2056,6 +2056,10 @@
     <value>Geçersiz takım no.</value>
     <comment>[AI-generated]</comment>
   </data>
+  <data name="Fms_UnsupportedProtocolVersion" xml:space="preserve">
+    <value>Desteklenmeyen DS protokol sürümü</value>
+    <comment>[AI-generated]</comment>
+  </data>
   <data name="Fms_UnexpectedStatus" xml:space="preserve">
     <value>Beklenmeyen durum</value>
     <comment>[AI-generated]</comment>

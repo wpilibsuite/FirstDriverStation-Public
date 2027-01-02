@@ -1545,6 +1545,9 @@
   <data name="Fms_InvalidTeam" xml:space="preserve">
     <value>Invalid Team Number</value>
   </data>
+  <data name="Fms_UnsupportedProtocolVersion" xml:space="preserve">
+    <value>Unsupported DS Protocol Version</value>
+  </data>
   <data name="Fms_UnexpectedStatus" xml:space="preserve">
     <value>Unexpected Status</value>
   </data>
